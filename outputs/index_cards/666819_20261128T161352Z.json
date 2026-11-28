@@ -1,0 +1,99 @@
+{
+  "card_id": "666819_20261128T161352Z",
+  "card_version": "v1",
+  "card_hash": "bba510dde08e0ce70ad3b1f2813e09fad86675602d23303838e57441bf615a9a",
+  "do_not_revise": true,
+  "created_time_utc": "2026-11-28T16:13:52Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666819",
+    "market_slug": "us-agrees-to-a-new-trade-deal-with-canada-before-2027",
+    "market_name": "U.S. agrees to a new trade deal with \"Canada\" before 2027?",
+    "market_url": "https://polymarket.com/market/us-agrees-to-a-new-trade-deal-with-canada-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. agrees to a new trade deal with \"Canada\" before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Canadian dollar (CAD) vs USD",
+      "ticker": "FXC",
+      "tradable_instrument_name": "Invesco CurrencyShares Canadian Dollar Trust",
+      "asset_class": "fx_proxy",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 60.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -40.0,
+        180.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether any Reuters/Bloomberg headline on US-Canada trade talks coincides with the market move; confirm USDCAD spot direction.",
+        "1h": "Compare FXC move to broad DXY to isolate CAD-specific vs USD-wide drivers.",
+        "2h": "Watch for official statements from USTR, PMO, or White House confirming negotiation progress.",
+        "6h": "Reassess whether move persisted or reverted; check oil (CAD correlation) as confound.",
+        "12h": "Evaluate net CAD move vs prediction; note if the probability shift was news-driven or noise."
+      },
+      "reasoning": "A sharp rise in the implied probability of a new US-Canada free-trade agreement becoming law would signal easing bilateral trade tension (tariff removal, cross-border certainty), which is CAD-positive. Reduced tariff risk supports Canadian export competitiveness and reduces risk premium on the loonie. However, FX is a liquid but low-beta proxy to a long-dated (by 2026) legislative question, so realistic 12h moves are small \u2014 far below the 700bps tradable bar."
+    },
+    {
+      "asset": "Canadian equity broad market",
+      "ticker": "EWC",
+      "tradable_instrument_name": "iShares MSCI Canada ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 50.0,
+      "confidence": 0.25,
+      "confidence_interval_bps": [
+        -60.0,
+        160.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm whether Canadian equity futures/EWC premarket reacts alongside the probability shift.",
+        "1h": "Separate sector drivers (energy/oil vs trade-sensitive names) in the EWC move.",
+        "2h": "Scan for concrete legislative or negotiation headlines justifying any move.",
+        "6h": "Check persistence vs S&P 500 beta to rule out general risk-on.",
+        "12h": "Compare realized EWC move to prediction and log weak-proxy caveat."
+      },
+      "reasoning": "A higher probability of a ratified US-Canada trade deal reduces tariff/trade-war overhang on Canadian exporters, modestly supporting Canadian equities. But EWC is dominated by financials and energy whose sensitivity to a long-dated legislative outcome is diffuse, and USD-denominated returns blend FX and equity effects. The signal is weak and well below the tradable threshold."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns a US-Canada FTA becoming US law by Dec 31 2026",
+    "Primary topic: trade_policy; region: united_states",
+    "CAD (FXC) and Canadian equities (EWC) are the most direct liquid proxies to US-Canada trade outcomes",
+    "Trade-deal resolution has a long (end-2026) horizon, diluting 12h asset sensitivity"
+  ],
+  "uncertainty_notes": [
+    "A long-dated 2026 legislative resolution maps weakly to 12h asset moves",
+    "Probability shifts may reflect market noise or thin liquidity rather than real information",
+    "CAD and EWC are heavily driven by oil prices and broad USD, confounding attribution",
+    "Tariff headlines, not FTA ratification odds, are the dominant short-term CAD driver"
+  ],
+  "llm_justification": {
+    "summary": "The market asks whether a US-Canada free-trade agreement becomes US law by end-2026. A sharp rise in its implied probability would signal easing bilateral trade tensions, modestly supporting the Canadian dollar (FXC) and Canadian equities (EWC). However, the question is long-dated and the proxies are low-beta and confounded by oil and broad USD moves, so realistic 12h magnitudes are small and well below the 700bps tradable threshold. Both predictions are low-confidence, non-tradable research signals.",
+    "key_assumptions": [
+      "A rising probability reflects genuine progress toward reducing US-Canada trade friction",
+      "CAD and Canadian equities benefit from reduced tariff/trade-war risk",
+      "No offsetting macro shock (oil crash, USD spike) dominates the window"
+    ],
+    "failure_modes": [
+      "Move was already public (news-driven) and priced before the anomaly",
+      "Long horizon means near-zero 12h transmission to asset prices",
+      "FXC/EWC moves dominated by oil and DXY, swamping any trade-deal signal",
+      "Probability shift is thin-market noise with no informational content",
+      "Direction could reverse if deal odds rose on terms unfavorable to Canada (e.g., concessions)"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "card_id": "666827_20261128T161352Z",
+  "card_version": "v1",
+  "card_hash": "ef0aef97df90d6c15f0078e11fe30af82e474c376d19bca4133151b9881308e9",
+  "do_not_revise": true,
+  "created_time_utc": "2026-11-28T16:13:52Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666827",
+    "market_slug": "us-agrees-to-a-new-trade-deal-with-south-korea-before-2027",
+    "market_name": "U.S. agrees to a new trade deal with \"South Korea\" before 2027?",
+    "market_url": "https://polymarket.com/market/us-agrees-to-a-new-trade-deal-with-south-korea-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. agrees to a new trade deal with \"South Korea\" before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "South Korea equity (large-cap, export-heavy)",
+      "ticker": "EWY",
+      "tradable_instrument_name": "iShares MSCI South Korea ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 150.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -150.0,
+        500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether any trade-deal headline (USTR, Blue House/Yongsan, White House) accompanies the probability move; confirm it's news, not noise.",
+        "1h": "Compare EWY and Korea ADR moves (e.g., Korean autos/semis) against broader EM/Asia ETFs to isolate Korea-specific signal from beta.",
+        "2h": "Reassess whether the probability shift is sustained; watch KRW and KOSPI futures for confirmation.",
+        "6h": "Check Asian cash session open (KOSPI) reaction and whether institutional flow confirms the leak thesis.",
+        "12h": "Evaluate realized EWY move vs. forecast; mark whether signal was tradable (>=700bps) \u2014 likely not; log for calibration."
+      },
+      "reasoning": "A sharp rise in the implied probability of a new/expanded US-Korea trade deal being enacted would reduce tariff/trade-barrier risk for Korea's export-heavy economy (autos, semis, steel). EWY is the most liquid single proxy for Korean equity and would plausibly rally on confirmed tariff relief. However, the US and Korea already have KORUS FTA in force, so the marginal value of a 'new' deal is uncertain, and the market resolves at end-2026 \u2014 any 12h move reflects headline/probability shifts, not law enactment, so magnitude is likely well below the 700bps tradable threshold."
+    },
+    {
+      "asset": "Korean won (USD/KRW)",
+      "ticker": "KRW=X",
+      "tradable_instrument_name": "USD/KRW spot (won strengthens = pair down)",
+      "asset_class": "fx_proxy",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 80.0,
+      "confidence": 0.25,
+      "confidence_interval_bps": [
+        -120.0,
+        350.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check DXY and broad USD/Asia FX to separate KRW-specific move from dollar beta.",
+        "1h": "Look for BOK or MOEF commentary and cross-check with KRW NDF moves.",
+        "2h": "Reassess whether won move tracks the equity signal or is just dollar-driven.",
+        "6h": "Watch onshore KRW session for follow-through.",
+        "12h": "Compare realized USD/KRW move to forecast; mark non-tradable if under threshold and log calibration."
+      },
+      "reasoning": "Reduced trade friction and improved Korean export outlook would tend to strengthen KRW (risk-on, better terms of trade). 'Up' here denotes won strengthening. But FX is dominated by rate differentials, DXY, and broad risk sentiment; a long-dated trade-deal probability shift is a weak, second-order driver over 12h and well below the 700bps bar."
+    }
+  ],
+  "evidence_used": [
+    "Polymarket question on US-South Korea trade deal enacted into law before 2027",
+    "Primary topic trade_policy, region united_states",
+    "South Korea is an export-heavy economy already covered by the KORUS FTA",
+    "Most liquid Korea proxies: EWY ETF and USD/KRW"
+  ],
+  "uncertainty_notes": [
+    "Market resolves end-2026; a 12h probability move is a weak, forward signal, not an enactment event",
+    "Existing KORUS FTA reduces the marginal informational value of a 'new' deal",
+    "Proxies (EWY, KRW) are heavily driven by global risk/USD/semiconductor cycle, diluting Korea-trade-specific signal",
+    "Thin Polymarket liquidity on long-dated political questions makes probability moves noisy"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of a new US-South Korea trade deal would modestly favor Korean equities (EWY) and the won via reduced tariff/trade-barrier risk. But the market resolves at end-2026, Korea already has the KORUS FTA, and the chosen proxies are dominated by global beta \u2014 so any 12h move is likely small and below the 700bps tradable threshold. Directionally up for EWY and KRW, but low confidence and not tradable.",
+    "key_assumptions": [
+      "A probability increase reflects genuine progress on tariff relief / trade liberalization beneficial to Korean exporters",
+      "EWY and KRW are the cleanest liquid proxies for Korea trade sentiment",
+      "Markets price trade-deal optimism as risk-on for Korea"
+    ],
+    "failure_modes": [
+      "Move already public \u2014 any trade-deal headline would be widely reported, leaving no leak edge",
+      "Weak proxy exposure \u2014 EWY/KRW dominated by semiconductors, Fed/DXY, and global EM flows, swamping the trade signal",
+      "Long resolution horizon (end-2026) means a probability blip need not move spot assets at all",
+      "Direction could reverse if the 'deal' implies concessions harmful to specific Korean sectors (e.g., agriculture, autos quota) or if it's merely a renegotiation of existing KORUS",
+      "Polymarket probability move may be noise/illiquidity, not information"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

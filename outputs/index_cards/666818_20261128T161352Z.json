@@ -1,0 +1,100 @@
+{
+  "card_id": "666818_20261128T161352Z",
+  "card_version": "v1",
+  "card_hash": "46daeb7f23369932f170a100023a04ef58050a67c009bb8baa35aeb6e24cd7f5",
+  "do_not_revise": true,
+  "created_time_utc": "2026-11-28T16:13:52Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666818",
+    "market_slug": "us-agrees-to-a-new-trade-deal-with-india-before-2027",
+    "market_name": "U.S. agrees to a new trade deal with \"India\" before 2027?",
+    "market_url": "https://polymarket.com/market/us-agrees-to-a-new-trade-deal-with-india-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. agrees to a new trade deal with \"India\" before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "India equity (large-cap)",
+      "ticker": "INDA",
+      "tradable_instrument_name": "iShares MSCI India ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 60.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -80.0,
+        250.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability move coincides with headline reporting (USTR, Indian commerce ministry); if already public, fade the thesis.",
+        "1h": "Compare INDA/EPI premarket or intraday vs broad EM (EEM) to isolate India-specific move.",
+        "2h": "Watch INR (USDINR) and Nifty futures for corroboration of a genuine India-specific repricing.",
+        "6h": "Reassess whether move persists or mean-reverts; check for official denials or clarifications.",
+        "12h": "Evaluate close-of-window performance vs EM beta; log whether the market led or lagged public news."
+      },
+      "reasoning": "A sharp rise in the implied probability of a US-India trade agreement would be read as reduced tariff/trade friction and improved export access for Indian goods, supporting Indian equities. INDA is the most liquid broad proxy for Indian equity risk accessible to US traders. However, the actual path to a law-enacted FTA by end-2026 is long and legislatively complex, so even a probability jump maps weakly to near-term index moves. US-India negotiations have been ongoing publicly, so much is already priced."
+    },
+    {
+      "asset": "Indian rupee",
+      "ticker": "INR",
+      "tradable_instrument_name": "WisdomTree Indian Rupee Strategy (or USDINR spot proxy)",
+      "asset_class": "fx_proxy",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 40.0,
+      "confidence": 0.25,
+      "confidence_interval_bps": [
+        -60.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm whether USDINR offshore (NDF) moved alongside the prediction-market shift.",
+        "1h": "Check RBI intervention signals that could cap any appreciation.",
+        "2h": "Cross-check with INDA move for internal consistency of the India-bullish read.",
+        "6h": "Reassess if DXY/broad-dollar moves are the real driver rather than India-specific news.",
+        "12h": "Log net INR move vs EM FX basket; determine if signal was idiosyncratic or macro-driven."
+      },
+      "reasoning": "A credible trade-deal signal would modestly support INR via improved trade/capital-flow expectations. But INR is heavily managed by the RBI, dampening FX responsiveness, and the rupee-proxy ETFs are thinly traded with wide spreads. The linkage from a long-dated legislative outcome to a 12h FX move is tenuous."
+    }
+  ],
+  "evidence_used": [
+    "Market question: US-India FTA becoming US law before 2027",
+    "Resolution requires enacted law (Senate ratification or Congressional-Executive Agreement), a high and slow bar",
+    "Primary topic trade_policy, region united_states",
+    "INDA/EPI and INR are the most direct liquid proxies for India trade optimism"
+  ],
+  "uncertainty_notes": [
+    "Long-dated (end-2026) resolution means probability moves map weakly to 12h asset moves",
+    "US-India trade talks are publicly ongoing; information may already be priced",
+    "Legislative enactment of an FTA is rare and slow, so probability moves may reflect noise rather than real news",
+    "700bps threshold is far above plausible 12h moves for these diversified proxies \u2014 likely NOT tradable"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of a US-India trade deal would modestly favor Indian equity (INDA) and the rupee via reduced trade friction and improved flow expectations. But the outcome is long-dated and legislatively demanding, negotiations are already public, and the proxies are broad/managed, so expected 12h moves are small (tens of bps) and well below the 700bps tradable threshold. Direction is up but confidence is low.",
+    "key_assumptions": [
+      "A probability jump reflects genuine new information about trade-deal progress",
+      "INDA and INR respond positively to India trade optimism",
+      "The move is India-specific rather than driven by broad EM or dollar dynamics"
+    ],
+    "failure_modes": [
+      "The news is already public and fully priced, so no asset follow-through",
+      "The probability move is noise/low-liquidity in the prediction market",
+      "FTA enactment is legally remote, so even higher odds barely shift fundamentals",
+      "Broad EM or USD moves dominate, making India proxies a weak attribution",
+      "INR is RBI-managed and barely moves; rupee ETFs are illiquid",
+      "Expected magnitude far below the 700bps tradable bar \u2014 not actionable"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

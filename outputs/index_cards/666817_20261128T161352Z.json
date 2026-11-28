@@ -1,0 +1,99 @@
+{
+  "card_id": "666817_20261128T161352Z",
+  "card_version": "v1",
+  "card_hash": "eb85be07e6efc75200c7e1eb627014b9462dd760ebd1719c00a724ddb2943fa8",
+  "do_not_revise": true,
+  "created_time_utc": "2026-11-28T16:13:52Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666817",
+    "market_slug": "us-agrees-to-a-new-trade-deal-with-european-union-before-2027-711",
+    "market_name": "U.S. agrees to a new trade deal with \"European Union\" before 2027?",
+    "market_url": "https://polymarket.com/market/us-agrees-to-a-new-trade-deal-with-european-union-before-2027-711",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. agrees to a new trade deal with \"European Union\" before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "European (German) equity risk",
+      "ticker": "EWG",
+      "tradable_instrument_name": "iShares MSCI Germany ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 60.0,
+      "confidence": 0.32,
+      "confidence_interval_bps": [
+        -120.0,
+        250.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check for any Reuters/Bloomberg headlines on US-EU trade talks or a USTR/Commerce statement that would explain a Polymarket move; confirm EWG premarket/intraday tick.",
+        "1h": "Compare EWG move vs SPY and broad EU ETF (VGK) to isolate EU-specific vs global beta; watch EUR/USD for corroboration.",
+        "2h": "Reassess whether any auto names (VWAGY, BMW) or EU auto basket are leading; fade if move is pure noise with no news.",
+        "6h": "Check whether European cash-session close confirmed or reversed the direction; look for official trade-negotiation calendar items.",
+        "12h": "Evaluate whether the probability shift persisted and whether EWG held any gain; log as weak/no signal if sub-100bps drift."
+      },
+      "reasoning": "A sharp rise in the implied probability of a US-EU free trade agreement would reduce tariff/trade-war risk premia on EU exporters (autos, industrials, chemicals), which dominate the German index. A deal removing tariff threats is incrementally bullish for export-heavy German equities. However, this is a long-dated market (resolves end-2026), so even a probability jump reflects distant, uncertain policy rather than imminent cash-flow impact \u2014 the 12h public-market reaction would be muted and far below the 700bps tradable threshold."
+    },
+    {
+      "asset": "Euro FX",
+      "ticker": "FXE",
+      "tradable_instrument_name": "Invesco CurrencyShares Euro Trust",
+      "asset_class": "fx_proxy",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 30.0,
+      "confidence": 0.28,
+      "confidence_interval_bps": [
+        -80.0,
+        120.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Scan for trade-deal headlines and check EUR/USD spot vs the Polymarket probability move for coincidence.",
+        "1h": "Separate EUR move from broad USD (DXY) action \u2014 if it's dollar-wide, the trade signal is not the driver.",
+        "2h": "Check rates (Bund-Treasury spread) for any corroborating repricing.",
+        "6h": "Review whether EUR strength held through the US session; discount if driven by unrelated macro data.",
+        "12h": "Log net EUR move and whether it tracked the prediction-market shift; mark as noise if negligible."
+      },
+      "reasoning": "Reduced transatlantic trade friction is modestly EUR-supportive via improved EU export outlook and risk sentiment. But EUR/USD is dominated by rate differentials, ECB/Fed policy, and macro flows; a distant trade-deal probability shift is a third-order driver. Expected 12h move is tiny and well below the tradable threshold \u2014 included to flag the direction, not as an actionable trade."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns a US-EU free trade agreement becoming law by end-2026 (long horizon)",
+    "Trade-policy topic, US region",
+    "EU equities and EUR are the most direct liquid proxies for US-EU trade-friction risk",
+    "Tradable threshold is 700bps over 12h"
+  ],
+  "uncertainty_notes": [
+    "The market resolves at end-2026, so probability moves reflect distant policy odds, not imminent events \u2014 weak 12h asset linkage",
+    "US-EU comprehensive FTAs have repeatedly stalled (e.g., TTIP), so credibility of any probability jump is questionable",
+    "A probability move may itself be driven by a public headline already priced into equities/FX, leaving no leak to exploit",
+    "Broad ETF/FX proxies have diffuse exposure; genuine beneficiaries (autos, agriculture) are narrower"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied odds of a US-EU free trade deal would, in theory, modestly lift EU export-heavy equities (EWG) and the euro (FXE) by cutting tariff-war risk premia. But because the market resolves at end-2026, any 12h public-market reaction is small and far below the 700bps tradable bar. Both mappings are directionally plausible but low-confidence and non-tradable; treat as research, not signal.",
+    "key_assumptions": [
+      "A probability jump reflects genuine new information about trade-deal likelihood rather than noise or thin liquidity",
+      "EU exporters and EUR benefit from reduced transatlantic tariff risk",
+      "No offsetting macro shock dominates the 12h window"
+    ],
+    "failure_modes": [
+      "Long-dated resolution means even a large probability move has minimal 12h cash-market impact \u2014 the move simply doesn't propagate",
+      "Any catalyst is likely already public (headline-driven), so no exploitable leak exists",
+      "Proxies (EWG, FXE) are dominated by rates/macro beta, diluting trade-specific signal to near zero",
+      "Historical pattern of failed US-EU FTAs makes probability spikes prone to reversal",
+      "Direction could invert if the 'deal' is perceived as imposing concessions harmful to specific EU sectors"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}
