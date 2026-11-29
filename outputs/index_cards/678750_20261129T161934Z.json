@@ -1,0 +1,97 @@
+{
+  "card_id": "678750_20261129T161934Z",
+  "card_version": "v1",
+  "card_hash": "0d869b1a264cd61b1c816280554844308935da6d51e922d2f72b38acc874630c",
+  "do_not_revise": true,
+  "created_time_utc": "2026-11-29T16:19:34Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "678750",
+    "market_slug": "will-israel-strike-7-countries-in-2026",
+    "market_name": "Will Israel strike 7 countries in 2026?",
+    "market_url": "https://polymarket.com/market/will-israel-strike-7-countries-in-2026",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Israel strike 7 countries in 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -150.0,
+        500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether crude futures and USO are moving alongside any concrete news headline (strike reports, OPEC, inventory data) rather than just the prediction-market tick.",
+        "1h": "Compare Brent vs WTI spread and front-month structure for a genuine risk premium build vs noise.",
+        "2h": "Look at whether tanker/freight and Gulf FX (e.g. regional risk) corroborate an escalation narrative.",
+        "6h": "Reassess if any official Israeli or regional statement has emerged confirming wider operations; fade if purely speculative.",
+        "12h": "Mark-to-market: did oil hold a premium or mean-revert? Record whether the prediction-market move preceded any public strike news."
+      },
+      "reasoning": "A sharp rise in the implied probability that Israel strikes seven different countries in 2026 signals expectations of a broadening regional war across the Middle East, which threatens oil supply and transit chokepoints (Strait of Hormuz, Red Sea). Oil is the most direct macro beneficiary of Middle East escalation premia. However this is a year-long, multi-country resolution window, so any single 12h probability shift is a weak, diffuse signal for intraday oil and the magnitude is likely small."
+    },
+    {
+      "asset": "Defense sector equity",
+      "ticker": "ITA",
+      "tradable_instrument_name": "iShares U.S. Aerospace & Defense ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 60.0,
+      "confidence": 0.25,
+      "confidence_interval_bps": [
+        -120.0,
+        350.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check ITA price action and whether it diverges from the broad market (SPY) on a risk-off tilt.",
+        "1h": "See if European defense names (Rheinmetall, BAE) moved overnight, confirming a cross-market escalation read.",
+        "2h": "Assess whether VIX and safe havens (gold, USD) corroborate a genuine risk regime shift.",
+        "6h": "Re-evaluate against concrete headlines; discount if move is isolated to the prediction market.",
+        "12h": "Mark-to-market and log whether the defense move tracked any emerging public escalation news."
+      },
+      "reasoning": "A higher probability of multi-country Israeli strikes implies elevated, prolonged regional conflict and higher defense spending/munitions demand expectations, modestly supportive of defense names. But this is a long-dated scenario with little direct 12h catalyst; defense stocks respond slowly to broad conflict probability and the proxy is only weakly exposed to a single prediction-market shift."
+    }
+  ],
+  "evidence_used": [
+    "Market resolves on Israel initiating strikes on 7 distinct countries' soil in 2026 \u2014 a broad regional escalation indicator",
+    "Primary topic military_conflict, region middle_east",
+    "Established macro link: Middle East escalation -> oil risk premium, defense demand, safe-haven bid"
+  ],
+  "uncertainty_notes": [
+    "This is a year-long, 7-country threshold market; intraday probability shifts map only weakly to 12h asset moves",
+    "No specific country or timing is implied, so the asset signal is diffuse",
+    "Prediction markets here are thin and noisy; a tick may reflect liquidity, not information"
+  ],
+  "llm_justification": {
+    "summary": "The market tracks a broad Israeli regional-escalation scenario for 2026. A sharp rise in its implied probability would nudge expectations of wider Middle East conflict, modestly favoring crude oil (supply/transit risk premium) and defense equities, with safe havens also plausibly bid. But because resolution spans a full year across multiple countries, any single 12h probability move is a weak and diffuse signal; expected magnitudes are small and well below the 700bps tradable threshold, so neither prediction is tradable.",
+    "key_assumptions": [
+      "A rising implied probability reflects genuine escalation expectations, not market noise",
+      "Oil and defense proxies respond to broad Middle East conflict risk",
+      "No immediate concrete strike already fully priced into assets"
+    ],
+    "failure_modes": [
+      "The probability move is noise/low-liquidity and assets do not react",
+      "Escalation expectations were already public and priced, so no fresh move",
+      "Oil may fall instead if escalation is contained or demand-side factors dominate",
+      "Proxies (USO, ITA) are only weakly and indirectly exposed to this specific long-horizon scenario",
+      "Move could reverse quickly if de-escalation headlines emerge"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

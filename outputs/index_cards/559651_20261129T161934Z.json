@@ -1,0 +1,97 @@
+{
+  "card_id": "559651_20261129T161934Z",
+  "card_version": "v1",
+  "card_hash": "d4a678149568ed2e17fd419954c783d9aa7c895ef35d6dd5d403463b87d833fd",
+  "do_not_revise": true,
+  "created_time_utc": "2026-11-29T16:19:34Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "559651",
+    "market_slug": "xi-jinping-out-before-2027",
+    "market_name": "Xi Jinping out before 2027?",
+    "market_url": "https://polymarket.com/market/xi-jinping-out-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Xi Jinping out before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "China large-cap equity",
+      "ticker": "FXI",
+      "tradable_instrument_name": "iShares China Large-Cap ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -900.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -2500.0,
+        400.0
+      ],
+      "trade_eligibility": {
+        "eligible": true,
+        "reason": "Meets minimum expected move.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether FXI/KWEB are gapping and whether any credible wire (Reuters, Bloomberg) corroborates CCP leadership news; distinguish genuine signal from thin-market noise on Polymarket.",
+        "1h": "Compare offshore yuan (USDCNH) move and Hang Seng futures to confirm a coherent risk-off China complex rather than an idiosyncratic ETF print.",
+        "2h": "Reassess whether probability spike persists or mean-reverts; look for official Xinhua/state-media denials or confirmations and any trading halts in HK/A-shares.",
+        "6h": "Evaluate whether global risk (gold, UST, VIX) is responding, which would validate a systemic China shock versus a localized rumor.",
+        "12h": "Mark final FXI return vs entry; determine if the political signal was corroborated publicly or faded, and log whether the 700bp threshold was met."
+      },
+      "reasoning": "A sharp rise in the implied probability that Xi Jinping is removed from power would signal acute political instability at the top of the CCP \u2014 leadership succession risk, factional conflict, or a coup/detention scenario. Such regime uncertainty in the world's second-largest economy is a classic risk-off trigger for Chinese risk assets. FXI concentrates in Chinese large caps (banks, tech, SOEs) most sensitive to governance and policy continuity, so a credible destabilization signal would drive an immediate repricing lower. The move could be large and discontinuous given how thinly such a tail is normally priced."
+    },
+    {
+      "asset": "Offshore Chinese yuan (USD strength vs CNH)",
+      "ticker": "CYB",
+      "tradable_instrument_name": "WisdomTree Chinese Yuan Strategy Fund",
+      "asset_class": "fx_proxy",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -500.0,
+      "confidence": 0.38,
+      "confidence_interval_bps": [
+        -1500.0,
+        300.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check USDCNH spot and whether the move is orderly or a fast break; watch for PBOC fixing signals.",
+        "1h": "Confirm CNH weakness is tracking the equity risk-off and not an isolated print; check CNH-CNY spread widening.",
+        "2h": "Assess PBOC intervention footprints (state-bank USD selling) that could cap the move.",
+        "6h": "Re-evaluate whether broad EM/Asia FX is weakening in sympathy, indicating contagion.",
+        "12h": "Mark CYB return; note that managed-float dynamics likely kept the move under threshold."
+      },
+      "reasoning": "Leadership removal risk in China would pressure the yuan via capital-flight fears and loss of policy-continuity confidence; USDCNH typically spikes on Chinese political stress. A weaker CNH means CYB (a long-yuan proxy) falls. FX is a cleaner macro barometer than equities but the PBOC heavily manages the yuan, which dampens and delays moves, likely keeping magnitude below the 700bp tradable bar."
+    }
+  ],
+  "evidence_used": [
+    "Market question implies a discrete, high-impact tail: removal of China's paramount leader before 2027",
+    "Primary topic tagged trade_policy, region china_taiwan \u2014 leadership change would carry large policy-continuity implications",
+    "General market behavior: Chinese political instability historically triggers risk-off in China equities and yuan"
+  ],
+  "uncertainty_notes": [
+    "Direction is genuinely ambiguous over longer horizons \u2014 some investors could view a post-Xi transition as bullish for reform/relations, but the immediate 12h reaction to instability is almost always risk-off",
+    "Polymarket on this question is thin and speculative; probability spikes are often rumor-driven noise with no real information",
+    "If the move is already public and widely reported, assets will have repriced before any signal is actionable"
+  ],
+  "llm_justification": {
+    "summary": "A sharp upward move in the implied probability that Xi Jinping is removed from power would most plausibly map to near-term risk-off in Chinese risk assets: FXI (China large-cap equities) down and the offshore yuan weaker (CYB down). The dominant 12-hour reaction to abrupt top-leadership instability is selling of China exposure and a flight from the yuan, though PBOC management likely limits FX magnitude. Confidence is modest because the market is noisy and the longer-run directional interpretation of a leadership change is contested.",
+    "key_assumptions": [
+      "A probability spike reflects genuine new information about CCP leadership rather than pure speculation",
+      "Immediate market reaction to political instability is risk-off, not relief",
+      "FXI and CYB are reasonably exposed proxies to China political risk"
+    ],
+    "failure_modes": [
+      "The probability move is noise/manipulation on a thin market with no underlying event \u2014 assets do not move",
+      "The development is already public and fully priced before the signal",
+      "Markets interpret potential leadership change as reform-positive, reversing the risk-off thesis",
+      "PBOC intervention and state support of equities blunt or reverse the expected moves, keeping magnitude below the 700bp tradable threshold",
+      "Correlation breaks: FXI moves on unrelated US-listed ADR or tech-specific catalysts rather than the political signal"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "card_id": "666821_20261129T161934Z",
+  "card_version": "v1",
+  "card_hash": "c9fd1af2d7afa5ec22f846d483fb7e010204d0a2df75db948651c113e1a45ba2",
+  "do_not_revise": true,
+  "created_time_utc": "2026-11-29T16:19:34Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666821",
+    "market_slug": "us-agrees-to-a-new-trade-deal-with-japan-before-2027",
+    "market_name": "U.S. agrees to a new trade deal with \"Japan\" before 2027?",
+    "market_url": "https://polymarket.com/market/us-agrees-to-a-new-trade-deal-with-japan-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. agrees to a new trade deal with \"Japan\" before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Japanese equities",
+      "ticker": "EWJ",
+      "tradable_instrument_name": "iShares MSCI Japan ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 60.0,
+      "confidence": 0.28,
+      "confidence_interval_bps": [
+        -80.0,
+        250.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether any credible headline on US-Japan trade negotiations has crossed the wire that could corroborate the probability move; note EWJ/NKY futures reaction.",
+        "1h": "Compare EWJ move to broad risk (SPY) to isolate Japan-specific signal vs global beta.",
+        "2h": "Reassess USD/JPY and Japanese auto ADRs (TM, HMC) for confirming cross-asset direction.",
+        "6h": "Check Tokyo cash session open and Nikkei futures for follow-through once Japan is live.",
+        "12h": "Evaluate whether the probability shift persisted and whether any public confirmation emerged; mark thesis correct/incorrect."
+      },
+      "reasoning": "A sharp rise in the implied probability of a US-Japan trade deal becoming law would signal reduced tariff risk and improved export access for Japanese exporters (autos, machinery, electronics). EWJ is the most liquid broad proxy for Japanese corporate earnings exposure to US trade terms. However, the market resolves over a multi-year horizon (through end-2026), so a probability move carries little information about the next 12 hours of price action, and any realized move would be far below the 700bps tradable threshold."
+    },
+    {
+      "asset": "Japanese yen",
+      "ticker": "FXY",
+      "tradable_instrument_name": "Invesco CurrencyShares Japanese Yen Trust",
+      "asset_class": "fx_proxy",
+      "expected_direction": "unclear",
+      "expected_return_12h_bps": 0.0,
+      "confidence": 0.15,
+      "confidence_interval_bps": [
+        -120.0,
+        120.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check USD/JPY spot and whether any BOJ/MOF or trade-policy headline is driving FX independently.",
+        "1h": "Look for divergence between FXY and broad DXY to detect JPY-specific flows.",
+        "2h": "Reassess rate differentials (US 10y vs JGB) as the dominant JPY driver vs trade news.",
+        "6h": "Review Tokyo session FX flows and any official commentary.",
+        "12h": "Determine if any directional edge materialized; likely mark as noise."
+      },
+      "reasoning": "A trade deal could cut both ways for the yen: improved trade balance and capital flows could support JPY, but risk-on sentiment from a deal often drives yen weakness as a funding currency. The directional mapping is genuinely ambiguous, and the long resolution horizon means a probability move gives almost no 12-hour FX signal. Not tradable."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns a US-Japan free trade agreement becoming US law by end-2026",
+    "Resolution requires formal legislative/executive enactment, a slow, multi-year process",
+    "EWJ and FXY are the most liquid broad proxies for Japan trade exposure",
+    "Trade deals typically benefit exporter equities while FX impact is ambiguous"
+  ],
+  "uncertainty_notes": [
+    "The resolution horizon (through 2026) is far longer than the 12h prediction window, severely weakening any short-term asset mapping",
+    "A probability move may reflect political/legislative handicapping rather than imminent tradable news",
+    "Enactment into US law is a high bar that rarely moves on single-day news, so leakage is unlikely to produce large intraday moves"
+  ],
+  "llm_justification": {
+    "summary": "The market asks whether a US-Japan trade agreement becomes US law by end-2026. If its implied probability jumped sharply, the cleanest downstream proxies are Japanese equities (EWJ, mildly positive on reduced tariff risk) and the yen (FXY, direction ambiguous). But the multi-year resolution horizon means any 12-hour move would be small and far below the 700bps tradable threshold. This is a weak, non-tradable mapping offered with low confidence.",
+    "key_assumptions": [
+      "A sharp probability move reflects genuine new information about trade-deal prospects",
+      "Reduced US-Japan tariff risk is net positive for Japanese exporter equities",
+      "EWJ and FXY adequately proxy the economic exposure"
+    ],
+    "failure_modes": [
+      "The long resolution horizon decouples probability moves from any near-term price action",
+      "The information may already be public (negotiation headlines are widely reported)",
+      "FX direction is genuinely ambiguous, so the yen prediction could reverse",
+      "Broad ETF proxies are too diversified to show a Japan-trade-specific signal within 12h",
+      "A probability move could be liquidity noise on a thin long-dated market rather than real signal"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

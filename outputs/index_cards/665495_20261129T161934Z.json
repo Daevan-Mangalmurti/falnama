@@ -1,0 +1,97 @@
+{
+  "card_id": "665495_20261129T161934Z",
+  "card_version": "v1",
+  "card_hash": "d304e303f9b43a879429d727fd4c65ce489dd94141f3ab76125bb90fad9f6bf4",
+  "do_not_revise": true,
+  "created_time_utc": "2026-11-29T16:19:34Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665495",
+    "market_slug": "ukraine-joins-nato-before-2027",
+    "market_name": "Ukraine joins NATO before 2027?",
+    "market_url": "https://polymarket.com/market/ukraine-joins-nato-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Ukraine joins NATO before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Defense sector equities",
+      "ticker": "ITA",
+      "tradable_instrument_name": "iShares U.S. Aerospace & Defense ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.22,
+      "confidence_interval_bps": [
+        -150.0,
+        500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the Polymarket probability move coincides with a concrete headline (summit, Article 5 debate, ceasefire leak) or is thin/illiquid noise.",
+        "1h": "Compare ITA move vs broad market (SPY) to isolate defense-specific beta from macro risk.",
+        "2h": "Watch European defense names (Rheinmetall, BAE) and NATO official statements for confirmation.",
+        "6h": "Reassess whether the narrative is escalation (risk-off) vs settlement (risk-on); defense can rise in both but for different reasons.",
+        "12h": "Evaluate if move persisted or reverted; close position thesis if no corroborating public source emerged."
+      },
+      "reasoning": "A sharp rise in the implied probability of Ukraine joining NATO would most plausibly signal a dramatic geopolitical regime change \u2014 either an escalation that pulls the alliance toward direct commitment, or a settlement framework involving security guarantees. Either path tends to raise expected defense spending and alliance expansion, a tailwind for defense primes. The move is small and uncertain because the base rate of membership during an active war is near zero, so even a probability jump is likely interpreted as a long-dated/symbolic shift rather than imminent."
+    },
+    {
+      "asset": "European natural gas / energy security risk",
+      "ticker": "UNG",
+      "tradable_instrument_name": "United States Natural Gas Fund",
+      "asset_class": "etf",
+      "expected_direction": "unclear",
+      "expected_return_12h_bps": 0.0,
+      "confidence": 0.12,
+      "confidence_interval_bps": [
+        -600.0,
+        700.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Identify which scenario (escalation vs settlement) the probability move reflects via accompanying news flow.",
+        "1h": "Check European TTF futures and EU equity (VGK) reaction as cleaner tells than UNG.",
+        "2h": "Monitor Russian official response and any Kremlin red-line rhetoric.",
+        "6h": "Reassess whether energy risk premium is building or fading; only act if direction becomes clear.",
+        "12h": "Close research view; document whether the market move preceded any public confirmation."
+      },
+      "reasoning": "NATO membership implies a fundamental reordering of the Russia-Ukraine conflict. Escalation (Russia reacting militarily) would spike European energy risk premia and gas prices; a peace/settlement path would collapse them. Because the two scenarios push gas in opposite directions, the net direction is genuinely ambiguous, and UNG (US Henry Hub) is only a weak proxy for the European TTF exposure that would actually react. Low confidence and unclear direction are the honest call."
+    }
+  ],
+  "evidence_used": [
+    "Polymarket market on Ukraine NATO membership before 2027",
+    "Base rate: no country has joined NATO during an active full-scale invasion; Article 5 implications make near-term membership extremely unlikely",
+    "Defense ETFs (ITA) historically bid on NATO-expansion and escalation narratives",
+    "European energy (gas) is the primary asset channel for Russia-Ukraine shocks"
+  ],
+  "uncertainty_notes": [
+    "A probability move in this market could reflect either escalation or settlement \u2014 opposite asset implications.",
+    "Membership during active war is near-impossible, so even a sharp probability move may be low-information noise on a thinly traded contract.",
+    "US-listed proxies (ITA, UNG) are imperfect for a European/NATO-centric geopolitical shock."
+  ],
+  "llm_justification": {
+    "summary": "The Ukraine-joins-NATO market is a weak, ambiguous sensor: near-term full membership is practically impossible, so a sharp implied-probability move most likely signals a broader geopolitical regime change (escalation or settlement). Defense equities (ITA) have a mild upward tilt under either interpretation, while European energy/gas is directionally ambiguous because escalation and settlement push prices opposite ways. Both mappings are low-confidence and below a clean tradable threshold; this is monitoring, not conviction.",
+    "key_assumptions": [
+      "A sharp market move reflects genuine new information rather than illiquid noise.",
+      "Defense spending expectations rise under both escalation and alliance-expansion narratives.",
+      "US-listed ETFs capture some of the geopolitical signal despite European epicenter."
+    ],
+    "failure_modes": [
+      "The probability move is driven by thin liquidity or speculation, with no real-world information content.",
+      "The shift already reflects public news (summit statement, ceasefire reports) and is fully priced before any asset trade.",
+      "Direction is genuinely two-sided (escalation vs settlement), so a directional bet is a coin flip.",
+      "Chosen proxies (ITA, UNG) are weakly exposed to a European/NATO-specific shock; TTF, VGK, or EU defense names would react more."
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}
