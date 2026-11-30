@@ -1,0 +1,97 @@
+{
+  "card_id": "677404_20261130T201850Z",
+  "card_version": "v1",
+  "card_hash": "66fdd31a84787fcadaa9c38323ec6cc274339c3b44e4f711ef5a82d95bfcf61c",
+  "do_not_revise": true,
+  "created_time_utc": "2026-11-30T20:18:50Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "677404",
+    "market_slug": "china-x-india-military-clash-by-december-31-2026",
+    "market_name": "China x India military clash by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/china-x-india-military-clash-by-december-31-2026",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "China x India military clash by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "India equity risk",
+      "ticker": "INDA",
+      "tradable_instrument_name": "iShares MSCI India ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -120.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -600.0,
+        80.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability move coincides with concrete LAC/border headlines or is just market noise; confirm INDA/EPI pre-market and USD/INR direction.",
+        "1h": "Compare INDA move vs broader EM (EEM) to isolate India-specific risk vs global risk-off.",
+        "2h": "Look for official MEA/PLA statements or wire confirmation of any physical incident; reassess if move is holding.",
+        "6h": "Re-evaluate whether equity weakness persists into cash session; check Nifty futures and INR NDFs.",
+        "12h": "Assess whether the probability spike reverted (false alarm) or sustained with corroborating reporting; mark INDA realized move vs forecast."
+      },
+      "reasoning": "A sharp upward move in the implied probability of an active China-India military clash would signal rising border-conflict risk. Indian equities are the most directly exposed liquid proxy: a confirmed violent clash (Galwan-style) would hit sentiment, trigger risk-off in EM Asia, and pressure the rupee and Indian stocks. INDA is a broad, liquid proxy for Indian equity beta. Direction is clearly negative on escalation, but historic clashes (2020, 2022) produced only modest, short-lived equity reactions because neither side sought full war \u2014 so magnitude is likely well under the 700bps tradable threshold absent a major escalation."
+    },
+    {
+      "asset": "Safe-haven gold",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "commodity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 60.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -60.0,
+        350.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check gold spot and DXY reaction alongside the probability move.",
+        "1h": "Determine whether any gold bid is clash-driven or coincidental with macro flows.",
+        "2h": "Reassess if corroborating conflict reporting emerges.",
+        "6h": "Check whether safe-haven bid persists or fades as details clarify scope.",
+        "12h": "Mark realized GLD move; note whether geopolitics or macro dominated."
+      },
+      "reasoning": "Escalation risk between two nuclear-armed Asian powers typically produces a modest safe-haven bid in gold. GLD is highly liquid. However, a localized border clash is a weak driver of global gold relative to Fed/dollar dynamics, so the exposure is diffuse and the expected move is small and below the tradable threshold."
+    }
+  ],
+  "evidence_used": [
+    "Market definition requiring actual use of force (not warning shots), referencing 2020 Galwan and 2022 Yangtse as qualifying events",
+    "Historical precedent: past China-India clashes caused only brief, modest market reactions, not sustained selloffs",
+    "India equity (INDA/EPI) and INR are the most directly exposed liquid instruments to India-specific geopolitical risk",
+    "Gold as a general safe-haven proxy for nuclear-dyad escalation"
+  ],
+  "uncertainty_notes": [
+    "A probability move in this long-dated (through end-2026) market may reflect slow repricing rather than an imminent event, limiting any 12h asset reaction",
+    "Border skirmishes historically do not escalate to markets-moving conflict; magnitude likely far below 700bps",
+    "Proxy exposure is diffuse \u2014 India equities respond more to domestic/Fed/EM-flow factors than to LAC tensions"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of a China-India military clash maps most directly to downside in Indian equities (INDA) and a smaller safe-haven bid in gold. However, both links are weak over a 12h window: this is a long-dated market, past clashes caused only brief market reactions, and neither side has historically sought escalation. Expected moves are below the 700bps tradable threshold, so this is a low-confidence, non-tradable research signal rather than an actionable edge.",
+    "key_assumptions": [
+      "A probability spike reflects genuine new escalation risk rather than noise or liquidity in a thin long-dated market",
+      "Indian equities and gold respond to India-China border risk in the conventional risk-off direction",
+      "No immediate full-scale conflict (which would produce much larger moves)"
+    ],
+    "failure_modes": [
+      "The move was already public \u2014 border tensions are widely covered, so any clash news is likely priced within minutes, not leaked",
+      "Mean reversion: long-dated markets drift and spikes often revert without any real-world event",
+      "Weak proxy: INDA is driven mostly by global/EM flows and the rupee, so border risk may be swamped by unrelated macro",
+      "Magnitude overstated: historic clashes (2020/2022) produced sub-300bps, short-lived equity reactions, far below the tradable threshold"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

@@ -5,7 +5,7 @@
     "anomaly_trigger_time_utc": "2026-11-21T22:00:00Z",
     "lookback_hours": 48.0,
     "public_information_score": 2.0,
-    "residual_anomaly_score": 92.7,
+    "residual_anomaly_score": 92.5,
     "information_state": "none",
     "evidence": [
       {
@@ -27,7 +27,7 @@
     "anomaly_trigger_time_utc": "2026-11-26T17:00:00Z",
     "lookback_hours": 48.0,
     "public_information_score": 85.0,
-    "residual_anomaly_score": 14.1,
+    "residual_anomaly_score": 14.0,
     "information_state": "official_announcement",
     "evidence": [
       {
@@ -77,19 +77,5 @@
     "mode": "live",
     "news_source_status": "ok",
     "reused_from_run_id": "20261128T161352Z"
-  },
-  {
-    "market_name": "U.S. agrees to a new trade deal with \"Vietnam\" before 2027?",
-    "market_id": "666824",
-    "anomaly_trigger_time_utc": "2026-11-16T01:00:00Z",
-    "lookback_hours": 48.0,
-    "public_information_score": 0.0,
-    "residual_anomaly_score": 87.4,
-    "information_state": "none",
-    "evidence": [],
-    "uncertainty_note": "No relevant pre-trigger coverage found \u2014 this is weak evidence (retrieval may be incomplete), not proof the move was non-public.",
-    "mode": "live",
-    "news_source_status": "ok",
-    "reused_from_run_id": "20261126T174601Z"
   }
 ]

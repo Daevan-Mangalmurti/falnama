@@ -1,0 +1,99 @@
+{
+  "card_id": "560317_20261130T201850Z",
+  "card_version": "v1",
+  "card_hash": "56d3a2a1bae5c491a05746c78372e48ec755ccda9d8b92db398958cce943f1ac",
+  "do_not_revise": true,
+  "created_time_utc": "2026-11-30T20:18:50Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "560317",
+    "market_slug": "putin-out-before-2027-346",
+    "market_name": "Putin out as President of Russia by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/putin-out-before-2027-346",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Putin out as President of Russia by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Crude oil (geopolitical risk premium)",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 600.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -600.0,
+        1500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the Polymarket move is corroborated by any newswire (Reuters/TASS) or is isolated speculative flow; watch Brent/WTI front-month tick reaction.",
+        "1h": "Compare oil move vs gold and the ruble (if quotable) to distinguish chaos-premium (oil+gold up) from peace-dividend (oil down).",
+        "2h": "Reassess whether the prediction-market spike held or reverted; a revert argues the signal was noise.",
+        "6h": "Look for official Russian government statements; absence of confirmation after hours weakens the thesis materially.",
+        "12h": "Mark final 12h oil return, note whether direction matched the risk-premium hypothesis or the peace-dividend alternative."
+      },
+      "reasoning": "A sharp upward move in the implied probability that Putin leaves office would signal elevated odds of sudden Russian political instability (coup, incapacitation, forced removal). Russia is a top-3 global oil exporter; abrupt leadership uncertainty raises the risk of disrupted export flows and sanctions chaos, which historically adds a geopolitical risk premium to crude. However, direction is genuinely two-sided: if the market reads a Putin exit as a path to ending the Ukraine war and unwinding sanctions, oil could instead fall on improved supply expectations. Hence low confidence and a wide, sign-ambiguous interval."
+    },
+    {
+      "asset": "Safe-haven / gold",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 250.0,
+      "confidence": 0.33,
+      "confidence_interval_bps": [
+        -200.0,
+        800.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Verify any news corroboration; watch gold spot and Treasury futures for simultaneous bid.",
+        "1h": "Check whether gold and oil are both rising (confirms broad risk-off) vs diverging.",
+        "2h": "Reassess if prediction-market probability sustained; fade view if it reverts.",
+        "6h": "Scan for official confirmation/denial from Kremlin; a denial would unwind safe-haven bid.",
+        "12h": "Record final gold move and whether it behaved as a tail hedge."
+      },
+      "reasoning": "Sudden uncertainty about control of a nuclear-armed state tends to push capital into safe havens regardless of whether the ultimate outcome is escalatory or de-escalatory, because the transition period itself is high-variance. Gold is the cleanest, most liquid hedge for that tail. Move likely smaller than oil and below the 700bps tradable bar, so treated as corroborating signal rather than a standalone trade."
+    }
+  ],
+  "evidence_used": [
+    "Market question: probability Putin ceases to be Russian president by end-2026",
+    "Resolution triggers on resignation, removal, detention, or incapacitation",
+    "Russia's structural role as a major oil/gas exporter and nuclear-armed state",
+    "Historical pattern of oil and gold risk premia during Russian geopolitical shocks"
+  ],
+  "uncertainty_notes": [
+    "Direction of oil is genuinely ambiguous: instability (up) vs peace/sanctions-relief hopes (down).",
+    "A single long-dated probability market moving is a weak and noisy sensor; most moves are speculation, not leaked information.",
+    "Proxies (USO, GLD) have many unrelated drivers (USD, rates, OPEC, broad macro) that can swamp this signal in a 12h window.",
+    "If any move were real news it would likely already be public and priced within minutes, eroding edge."
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of Putin leaving office would most plausibly transmit to markets as a Russia-centric geopolitical risk event, lifting the oil risk premium and safe-haven gold during the high-variance transition. But the sign on oil is two-sided (chaos premium vs peace/sanctions-relief), and a long-dated political market is a noisy sensor, so confidence is low and only oil plausibly clears the 700bps tradable threshold under an escalatory interpretation.",
+    "key_assumptions": [
+      "A material, sustained upward move in the market's implied probability (not idle noise).",
+      "No immediate official confirmation that resolves ambiguity in the first minutes.",
+      "Russian leadership uncertainty still carries meaningful oil-supply and nuclear-tail risk premia."
+    ],
+    "failure_modes": [
+      "The probability spike reverts quickly, revealing it as speculative noise with no asset impact.",
+      "Markets interpret a Putin exit as de-escalation, sending oil DOWN rather than up \u2014 opposite of the stated direction.",
+      "The event, if real, is already public and fully priced before the window, leaving no move.",
+      "Oil and gold moves are dominated by unrelated macro drivers (USD, Fed, OPEC), making the proxy linkage spurious.",
+      "12h window too short for a slow-moving political transition to produce a clean, attributable asset move."
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

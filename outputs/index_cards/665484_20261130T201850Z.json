@@ -1,0 +1,99 @@
+{
+  "card_id": "665484_20261130T201850Z",
+  "card_version": "v1",
+  "card_hash": "7d35682751a8b13be56ab8b8ba22074260037631b808293acd276a22250ff597",
+  "do_not_revise": true,
+  "created_time_utc": "2026-11-30T20:18:50Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665484",
+    "market_slug": "israel-x-turkey-military-clash-before-2027",
+    "market_name": "Israel x Turkey military clash before 2027?",
+    "market_url": "https://polymarket.com/market/israel-x-turkey-military-clash-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Israel x Turkey military clash before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Turkey equity risk",
+      "ticker": "TUR",
+      "tradable_instrument_name": "iShares MSCI Turkey ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -250.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -900.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether any concrete headline (Syria airspace incident, naval confrontation) accompanies the probability move; distinguish rumor from reporting.",
+        "1h": "Watch USDTRY and Turkish CDS for corroboration; if lira is stable, discount the equity signal.",
+        "2h": "Reassess TUR intraday vs broader EM ETF (EEM) to isolate Turkey-specific stress.",
+        "6h": "Check official statements from Ankara/Jerusalem and whether the Polymarket move persisted or faded.",
+        "12h": "Evaluate whether TUR move exceeded EM beta; close research note on whether the market led or lagged public reporting."
+      },
+      "reasoning": "A sharp rise in implied probability of a direct Israel-Turkey military clash would raise Turkish geopolitical and currency risk premia. Turkish assets (already fragile via the lira and high rates) are highly sensitive to escalation headlines; TUR is the most liquid pure proxy and would sell off on genuine escalation. But a long-dated 'before 2027' market moving is a weak, noisy signal versus an actual kinetic event."
+    },
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "commodity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 180.0,
+      "confidence": 0.25,
+      "confidence_interval_bps": [
+        -150.0,
+        700.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check Brent/WTI tape for immediate risk-premium reaction coincident with the probability move.",
+        "1h": "Look for supply-relevant detail (Strait, shipping, Gulf involvement) that would justify a durable premium.",
+        "2h": "Compare oil move to gold/VIX to confirm it is risk-driven rather than idiosyncratic.",
+        "6h": "Reassess whether premium holds or mean-reverts absent an actual incident.",
+        "12h": "Close note on whether oil retained any geopolitical premium tied to this market."
+      },
+      "reasoning": "A new Middle East escalation axis (two major regional militaries) would add a geopolitical risk premium to oil, especially given eastern Mediterranean gas routes and broader regional contagion fears. However, neither Israel nor Turkey is a major crude producer, so the direct supply link is weak; the move would be sentiment/risk-premium driven and easily dominated by inventory and macro flows."
+    }
+  ],
+  "evidence_used": [
+    "Market defines a direct kinetic Israel-Turkey engagement with a high bar (hull damage, direct fire), making 'Yes' a tail event",
+    "Long resolution horizon (end-2026) means probability shifts are diffuse signals, not imminent-event signals",
+    "Turkish assets are historically sensitive to geopolitical and currency stress",
+    "Neither country is a major oil producer, limiting direct commodity transmission"
+  ],
+  "uncertainty_notes": [
+    "A long-dated war-risk market rarely moves liquid ETFs 700bps within 12h absent an actual incident",
+    "Turkey ETF moves are often dominated by lira and EM macro flows, not single geopolitical headlines",
+    "Oil link is indirect; move could reverse quickly",
+    "If the probability shift reflects already-public reporting, no tradable edge remains"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of a direct Israel-Turkey military clash would plausibly pressure Turkish equity/currency risk (TUR lower) and add a modest geopolitical premium to oil (USO higher). Both links are real but weak over a 12h window given the market's long horizon and high kinetic bar; absent an actual incident, moves are unlikely to clear the 700bps tradable threshold, so confidence is low.",
+    "key_assumptions": [
+      "The probability move reflects genuinely new escalation information rather than noise or already-public news",
+      "Turkish and oil markets would interpret Israel-Turkey tension as risk-negative/risk-premium-raising respectively",
+      "No offsetting macro force dominates the 12h window"
+    ],
+    "failure_modes": [
+      "The long-dated market move is noise and ETFs do not react, yielding sub-threshold moves",
+      "Information is already public, so proxies have priced it and no edge exists",
+      "TUR move is driven by lira/EM beta, not Turkey-specific geopolitics, breaking the mapping",
+      "Oil is weakly exposed since neither party is a major producer; premium reverses fast",
+      "Escalation fears could paradoxically prompt diplomatic de-escalation headlines that reverse the move"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "card_id": "677407_20261130T201850Z",
+  "card_version": "v1",
+  "card_hash": "b41f5fcd1596d23bf154fe832bc9cde0405544ab7184f6410352fea300b3f994",
+  "do_not_revise": true,
+  "created_time_utc": "2026-11-30T20:18:50Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "677407",
+    "market_slug": "china-x-taiwan-military-clash-before-2027",
+    "market_name": "China x Taiwan military clash before 2027?",
+    "market_url": "https://polymarket.com/market/china-x-taiwan-military-clash-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "China x Taiwan military clash before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Taiwan equity risk",
+      "ticker": "EWT",
+      "tradable_instrument_name": "iShares MSCI Taiwan ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -750.0,
+      "confidence": 0.5,
+      "confidence_interval_bps": [
+        -2000.0,
+        100.0
+      ],
+      "trade_eligibility": {
+        "eligible": true,
+        "reason": "Meets minimum expected move.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability move is a sustained repricing or a thin-liquidity blip; scan newswires for any Strait incident, PLA activity, or official statements.",
+        "1h": "Compare EWT/TSM ADR pre-market or intraday move vs. broad EM (EEM) to isolate Taiwan-specific risk vs. macro beta.",
+        "2h": "Look for corroboration in FX (TWD, JPY safe-haven bid) and VIX; confirm whether semis (SMH) are also selling off.",
+        "6h": "Reassess whether an actual incident has been reported publicly; if nothing concrete surfaces, fade the thesis toward mean reversion.",
+        "12h": "Evaluate close-of-window move vs. prediction; note whether the signal preceded any public headline (leakage test) or dissipated."
+      },
+      "reasoning": "A sharp rise in the implied probability of an actual China-Taiwan military clash is the most direct geopolitical tail risk for Taiwanese equities. EWT concentrates exposure to TSMC and the island's tech complex, which sit squarely in the blast radius of any kinematic escalation in the Strait. If the market leaks escalation risk, EWT should gap down as investors price war-risk premia, capital flight, and disruption to semiconductor supply chains. The 700bps bar is only cleared in a genuine escalation scenario \u2014 a modest probability drift would move it far less."
+    },
+    {
+      "asset": "Safe-haven gold",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "commodity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 250.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -100.0,
+        900.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Verify gold is moving with a genuine risk-off tone (USD up, yields down) rather than idiosyncratic flows.",
+        "1h": "Cross-check with other havens \u2014 JPY, CHF, Treasuries \u2014 to confirm a coordinated risk-off move.",
+        "2h": "Assess whether gold's move is proportionate to the equity/FX risk-off signal or an unrelated rate story.",
+        "6h": "Re-evaluate if any public escalation is confirmed; absent that, expect gold gains to fade.",
+        "12h": "Compare realized move to forecast and document whether gold led or lagged the equity risk signal."
+      },
+      "reasoning": "A credible jump in Taiwan-conflict probability typically drives a flight to safe havens. Gold is a classic geopolitical hedge and would catch a bid alongside the US dollar and Treasuries. However gold's response to any single regional risk event is diluted by many competing macro drivers (rates, inflation, dollar), so the magnitude is usually modest and rarely clears 700bps on this catalyst alone \u2014 hence lower confidence and a wide interval skewed to the upside."
+    }
+  ],
+  "evidence_used": [
+    "Market question tracks probability of an actual kinematic China-Taiwan military clash before 2027",
+    "Taiwan hosts TSMC and the global semiconductor supply chain, making its equities acutely sensitive to Strait conflict risk",
+    "Geopolitical tail-risk events historically trigger safe-haven flows into gold, USD, JPY, and Treasuries",
+    "EWT and SMH are liquid, broadly-traded proxies for Taiwan/semiconductor exposure"
+  ],
+  "uncertainty_notes": [
+    "A probability drift without a concrete incident rarely moves cash equities 700+ bps within 12h",
+    "Prediction-market moves on long-dated binary conflict markets are noisy and often driven by thin liquidity or unrelated news",
+    "The 12h window may close before any confirming public reporting emerges",
+    "Gold's response is confounded by rates and dollar dynamics that can dominate the geopolitical signal"
+  ],
+  "llm_justification": {
+    "summary": "This market measures the probability of a real China-Taiwan military clash. A sharp upward repricing would most directly threaten Taiwanese equities (EWT) and the semiconductor complex via war-risk premia and supply-chain disruption, while driving modest safe-haven demand into gold. Both mappings are directionally clean but magnitude-sensitive: only a genuine escalation (not mere probability drift) clears the 700bps tradable bar, so confidence is moderate at best.",
+    "key_assumptions": [
+      "A sharp move in this market reflects new information about escalation risk rather than noise",
+      "EWT and the semiconductor complex retain their strong sensitivity to Strait conflict risk",
+      "Safe-haven flows behave conventionally in a Taiwan-risk shock"
+    ],
+    "failure_modes": [
+      "The probability move is thin-liquidity noise on a long-dated binary and reverses within hours",
+      "Any escalation is already public and priced, so assets do not move on the signal",
+      "A probability drift without an actual incident produces sub-700bps moves, making the prediction non-tradable",
+      "Gold is weakly exposed and dominated by rate/dollar dynamics, breaking the safe-haven mapping",
+      "Macro beta (broad EM/semis selloff) masks Taiwan-specific signal, confounding attribution"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

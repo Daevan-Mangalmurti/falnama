@@ -1,0 +1,71 @@
+{
+  "card_id": "666829_20261130T201850Z",
+  "card_version": "v1",
+  "card_hash": "07999e8966f187137148a22d2a027e74cfd3748176bc1165ca488ffdf3d931f2",
+  "do_not_revise": true,
+  "created_time_utc": "2026-11-30T20:18:50Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666829",
+    "market_slug": "us-agrees-to-a-new-trade-deal-with-pakistan-before-2027",
+    "market_name": "U.S. agrees to a new trade deal with \"Pakistan\" before 2027?",
+    "market_url": "https://polymarket.com/market/us-agrees-to-a-new-trade-deal-with-pakistan-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. agrees to a new trade deal with \"Pakistan\" before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Pakistan equity risk",
+      "ticker": null,
+      "tradable_instrument_name": "Global X MSCI Pakistan ETF (delisted/illiquid)",
+      "asset_class": "etf",
+      "expected_direction": "unclear",
+      "expected_return_12h_bps": 0.0,
+      "confidence": 0.12,
+      "confidence_interval_bps": [
+        -150.0,
+        250.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether any credible newswire (Reuters, Bloomberg) is reporting US-Pakistan trade negotiations; if silent, treat the market move as noise.",
+        "1h": "Scan for official USTR or White House statements and any Pakistani government commentary that could explain a probability shift.",
+        "2h": "Look for movement in Pakistan sovereign dollar bonds or the PKR as a cleaner read-through than any equity proxy.",
+        "6h": "Reassess whether the market move persisted or mean-reverted; if reverted, discard the signal.",
+        "12h": "Close the window; log whether any public confirmation emerged and whether any identifiable liquid proxy actually moved."
+      },
+      "reasoning": "A US-Pakistan free trade agreement would nominally favor Pakistani exporters and equities, but there is no liquid, US-accessible Pakistan proxy (the Global X MSCI Pakistan ETF was liquidated in 2022). A full FTA becoming US law by end-2026 is a very low-base-rate event requiring Congressional action, and a shift in the Polymarket implied probability over a 12h window carries little verifiable information about near-term US-listed asset prices. Mapping is weak; direction is genuinely unclear."
+    }
+  ],
+  "evidence_used": [
+    "Market question: US-Pakistan free trade agreement becoming US law before 2027",
+    "Resolution requires enactment via ratification or Congressional-Executive Agreement \u2014 a high bar",
+    "No liquid US-listed Pakistan equity ETF currently trades (Global X MSCI Pakistan ETF liquidated 2022)",
+    "Primary topic: trade_policy; region: united_states"
+  ],
+  "uncertainty_notes": [
+    "No liquid public-market proxy with clean exposure to a US-Pakistan FTA exists",
+    "FTA enactment by end-2026 is a very low-probability event; small probability moves imply negligible expected asset impact",
+    "Any 12h probability change could be low-liquidity Polymarket noise rather than information"
+  ],
+  "llm_justification": {
+    "summary": "The question maps to Pakistan trade/export sentiment, but there is no liquid, broadly-traded US-market proxy with meaningful exposure to a US-Pakistan free trade agreement, and the underlying event has a very low base rate. The best-fit instruments (a delisted Pakistan ETF, PKR, or Pakistani sovereign bonds) are illiquid or inaccessible, so the mapping is weak. We assign unclear direction, low confidence, and a sub-threshold expected move \u2014 this is not a tradable signal.",
+    "key_assumptions": [
+      "A US-Pakistan FTA would modestly favor Pakistani exporters/assets if it materialized",
+      "No single liquid US-listed instrument cleanly captures this exposure",
+      "12h window is too short for a legislative/trade-policy outcome to crystallize"
+    ],
+    "failure_modes": [
+      "Weak proxy: no liquid instrument tracks Pakistan FTA exposure, so even a correct directional call is untradeable",
+      "Noise: Polymarket probability shifts on this thin market likely reflect low liquidity, not leaked information",
+      "Already public: any genuine negotiation news would appear in mainstream reporting before the market leads",
+      "Reversal: low-base-rate political events frequently see probability spikes that fade without resolution"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}
