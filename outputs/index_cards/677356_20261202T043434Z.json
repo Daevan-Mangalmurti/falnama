@@ -1,0 +1,99 @@
+{
+  "card_id": "677356_20261202T043434Z",
+  "card_version": "v1",
+  "card_hash": "15ece23302aa4257b457c6f1f232301f071e98290034b02bc9dab49f3265aee2",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-02T04:34:34Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "677356",
+    "market_slug": "will-india-strike-pakistan-by-december-31-2026",
+    "market_name": "Will India strike Pakistan by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/will-india-strike-pakistan-by-december-31-2026",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will India strike Pakistan by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "India equity",
+      "ticker": "INDA",
+      "tradable_instrument_name": "iShares MSCI India ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -120.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -600.0,
+        80.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability jump is corroborated by news wires (PTI, Reuters) or is isolated market noise; watch INDA/overnight Nifty futures for initial reaction.",
+        "1h": "Compare INDA move to EEM to isolate India-specific vs broad EM risk-off; check INR (USD/INR) and oil for confirmation.",
+        "2h": "Reassess if implied prob holds its higher level or mean-reverts; look for official statements from either government.",
+        "6h": "Evaluate whether escalation narrative is building (troop movements, airspace closures) or fading; adjust magnitude expectation.",
+        "12h": "Mark final INDA return vs baseline; judge whether move exceeded noise and whether the market leaked anything ahead of public reporting."
+      },
+      "reasoning": "A sharp rise in the implied probability of India striking Pakistani territory would signal escalating South Asia conflict risk, raising the geopolitical risk premium on Indian assets and triggering risk-off flows out of Indian equities. INDA is the most liquid broad proxy. However, historical precedent (2019 Balakot) shows Indian equities largely shrugged off cross-border strikes within days, so magnitude is likely modest and well below the 700bps tradable threshold unless a full-scale war is implied."
+    },
+    {
+      "asset": "Gold (safe haven)",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "commodity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 40.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -60.0,
+        250.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check spot gold vs DXY and real yields to separate conflict bid from macro drivers.",
+        "1h": "Confirm whether broader risk-off (equities down, VIX up) accompanies any gold bid.",
+        "2h": "Reassess whether escalation headlines are materializing; weak proxy so keep expectations low.",
+        "6h": "Check if gold holds any gains or reverts with macro flows.",
+        "12h": "Mark final GLD return; likely conclude signal is weak/noisy for this proxy."
+      },
+      "reasoning": "Rising probability of a regional military strike between two nuclear-armed states can add a modest safe-haven bid to gold. But gold is driven overwhelmingly by rates, the dollar, and global macro; a regional South Asia conflict is a weak, diffuse input, so any effect is small and easily drowned out."
+    }
+  ],
+  "evidence_used": [
+    "Market question implies escalation risk between India and Pakistan, two nuclear-armed neighbors",
+    "Historical precedent: 2019 Balakot airstrike caused only transient, modest Indian equity weakness",
+    "Long resolution window (through Dec 31 2026) means a probability move need not imply imminent action",
+    "INDA is the most liquid US-listed broad India equity proxy; GLD is the most liquid safe-haven proxy"
+  ],
+  "uncertainty_notes": [
+    "A probability shift over a 14-month-horizon market may reflect slow-building risk rather than imminent strikes, muting 12h asset impact",
+    "Indian markets have historically been resilient to cross-border strikes short of full war",
+    "No clean, highly liquid Pakistan or INR ETF for US-hours trading reduces proxy quality",
+    "The 700bps tradable threshold is very unlikely to be met absent a dramatic war-scale escalation"
+  ],
+  "llm_justification": {
+    "summary": "A sharp increase in the implied probability of India striking Pakistan maps most directly to a geopolitical risk premium on Indian equities (INDA down) and a minor safe-haven bid in gold (GLD up). But the long market horizon, historically muted equity reactions to prior strikes, and weak proxy exposure mean expected 12h moves are small and below the tradable threshold. This is a low-confidence, 'watch not trade' mapping.",
+    "key_assumptions": [
+      "A probability jump reflects genuine escalation information rather than pure noise",
+      "Escalation is read as risk-off for Indian assets and mildly supportive of safe havens",
+      "No immediate full-scale war is priced, keeping magnitudes modest"
+    ],
+    "failure_modes": [
+      "The probability move reverses quickly as a false alarm, leaving INDA flat",
+      "Escalation news is already public, so INDA has already repriced before the signal",
+      "Indian equities ignore the event entirely (as in 2019), making the proxy exposure effectively zero",
+      "Gold's macro drivers (rates/dollar) overwhelm any conflict bid, giving wrong sign",
+      "A long-horizon market move carries little information about the next 12 hours"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

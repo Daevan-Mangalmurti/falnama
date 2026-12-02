@@ -1,0 +1,99 @@
+{
+  "card_id": "665480_20261202T043434Z",
+  "card_version": "v1",
+  "card_hash": "244259dfa78b6708dc2876e93e22618479c0e318c99f09aea9f191ce74083da7",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-02T04:34:34Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665480",
+    "market_slug": "will-us-withdraw-from-nato-before-2027-348-975-598-224-737",
+    "market_name": "Will US withdraw from NATO before 2027?",
+    "market_url": "https://polymarket.com/market/will-us-withdraw-from-nato-before-2027-348-975-598-224-737",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will US withdraw from NATO before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "European defense equities",
+      "ticker": "EUAD",
+      "tradable_instrument_name": "Select STOXX Europe Aerospace & Defense ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 300.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -200.0,
+        900.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability move is accompanied by credible headlines (official notice, admin statements) vs pure market noise.",
+        "1h": "Compare EUAD/European defense names pre-market or intraday vs broad European index to isolate defense-specific bid.",
+        "2h": "Watch for confirmation/denial from US administration or NATO officials that would reverse the move.",
+        "6h": "Reassess whether defense outperformance persists or fades as the probability normalizes.",
+        "12h": "Mark final move; judge whether the market leaked a real policy signal or was noise."
+      },
+      "reasoning": "A sharp rise in the implied probability of US NATO withdrawal would force European governments to accelerate indigenous defense spending and reduce reliance on US security guarantees. That is structurally bullish for European prime defense contractors (Rheinmetall, BAE, Thales, Leonardo), captured by a European defense ETF. The signal is an expectations shift, not the physical event, so the magnitude is likely muted over a 12h window and below the 700bps tradable bar unless the probability move is extreme."
+    },
+    {
+      "asset": "Gold (safe haven)",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "commodity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 150.0,
+      "confidence": 0.35,
+      "confidence_interval_bps": [
+        -150.0,
+        600.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check if risk-off is broad (USD, Treasuries, VIX) or isolated to this market.",
+        "1h": "Verify gold move is not dominated by unrelated macro data (CPI, Fed speak).",
+        "2h": "Look for official confirmation that would sustain a safe-haven bid.",
+        "6h": "Reassess whether gold's move correlates with the probability shift or diverges.",
+        "12h": "Mark final move and attribute to NATO channel vs background macro."
+      },
+      "reasoning": "A credible jump in US-NATO-withdrawal probability is a major geopolitical/alliance-stability shock that would raise demand for safe havens and uncertainty hedges, supporting gold. But gold responds to many macro drivers (rates, USD, real yields), so the NATO channel is a weak, diffuse proxy and the 12h move would likely be small and well under the tradable threshold."
+    }
+  ],
+  "evidence_used": [
+    "Market question on US formal NATO withdrawal/denunciation notice by end-2026",
+    "Resolution hinges on formal Article 13 notice, a discrete high-impact policy act",
+    "Historical response of European defense stocks to US security-commitment doubts",
+    "Safe-haven behavior of gold during alliance/geopolitical stress"
+  ],
+  "uncertainty_notes": [
+    "A probability move in a prediction market is a noisy sensor, not the event itself",
+    "Magnitude over 12h is likely well below the 700bps tradable threshold absent an actual official notice",
+    "US defense contractors (ITA) could move ambiguously \u2014 withdrawal could hurt (less multilateral) or help (unilateral buildup)",
+    "EUR direction is ambiguous: higher European defense spending (fiscal) vs loss of US security umbrella (risk-off)"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of US NATO withdrawal most cleanly implies upside for European defense equities (accelerated indigenous rearmament) and a modest safe-haven bid for gold. Both are plausible but diffuse channels; over a 12h window the moves are likely small and below the tradable bar unless accompanied by an actual official notice. This is a low-to-moderate confidence mapping on a noisy signal.",
+    "key_assumptions": [
+      "A probability spike reflects genuine incremental information about US policy, not noise",
+      "European defense primes are the primary beneficiaries of reduced US guarantees",
+      "Markets price the alliance-stability shock into risk-off/safe-haven flows"
+    ],
+    "failure_modes": [
+      "The move is pure prediction-market noise with no underlying news and reverses quickly",
+      "The scenario is already widely discussed/public, so no fresh asset reaction",
+      "European defense ETF is a weak/laggy proxy intraday and dominated by macro beta",
+      "Gold is driven by unrelated rates/USD moves, swamping the NATO channel",
+      "Direction could invert if markets read US unilateralism as bullish US defense spend or if European equities sell off broadly, dragging defense names with them"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

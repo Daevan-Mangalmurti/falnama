@@ -1,0 +1,19 @@
+{
+  "run_id": "20261202T043434Z",
+  "run_time_utc": "2026-12-02T04:34:34Z",
+  "card_mode": "live",
+  "stages": {
+    "select": true,
+    "screen": true,
+    "wallets": true,
+    "anomaly": true,
+    "cards": true,
+    "recommend": true,
+    "execution": true,
+    "newslag": true
+  },
+  "success": true,
+  "warnings": [],
+  "errors": [],
+  "last_updated_utc": "2026-12-02T04:40:28Z"
+}

@@ -1,0 +1,73 @@
+{
+  "card_id": "665475_20261202T043434Z",
+  "card_version": "v1",
+  "card_hash": "d01bbe3eab4fcd069d62382c9bc2382f7c6801ccc1e0953479615bfbb40cef28",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-02T04:34:34Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665475",
+    "market_slug": "will-azerbaijan-join-the-abraham-accords-before-2027",
+    "market_name": "Will Azerbaijan join the Abraham Accords before 2027?",
+    "market_url": "https://polymarket.com/market/will-azerbaijan-join-the-abraham-accords-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Azerbaijan join the Abraham Accords before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Israel equity risk",
+      "ticker": "EIS",
+      "tradable_instrument_name": "iShares MSCI Israel ETF",
+      "asset_class": "etf",
+      "expected_direction": "unclear",
+      "expected_return_12h_bps": 15.0,
+      "confidence": 0.2,
+      "confidence_interval_bps": [
+        -120.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether any credible diplomatic headline (Baku/Jerusalem statements) accompanies the probability move; without a wire story treat as noise.",
+        "1h": "Compare EIS/TA-35 move versus broad EM and global equity beta to isolate any Israel-specific component.",
+        "2h": "Look for confirmation from Israeli/Azeri official channels or Reuters/AP; re-rate confidence if a concrete signing timeline emerges.",
+        "6h": "Reassess against overriding Middle East security news (Iran, Gaza) that would dominate Israeli assets.",
+        "12h": "Mark whether the prediction-market move persisted or reverted; log whether any EIS move exceeded normal daily noise."
+      },
+      "reasoning": "An Azerbaijan-Israel normalization under the Abraham Accords would be a mild diplomatic positive for Israel, reinforcing its regional integration. But Azerbaijan and Israel already maintain deep de facto ties (energy, defense, intelligence), so a formal accord is largely incremental and symbolic rather than a new economic opening. A sharp move in the implied probability would be only weakly transmitted to broad Israeli equities, which are driven far more by the Gaza/Lebanon/Iran security situation, rates, and global tech beta. Direction is genuinely unclear over a 12h window."
+    }
+  ],
+  "evidence_used": [
+    "Market question on Azerbaijan joining Abraham Accords by end-2026",
+    "Azerbaijan and Israel already have extensive existing energy, defense and intelligence ties",
+    "Abraham Accords are primarily diplomatic/symbolic events with limited direct cash-flow impact on liquid Israeli equities",
+    "Israeli asset prices dominated by regional security, rates and global tech beta"
+  ],
+  "uncertainty_notes": [
+    "Mapping diplomacy_treaty events to tradable 12h asset moves is inherently weak",
+    "Azerbaijan is not independently tradable in liquid Western instruments",
+    "A probability shift may reflect rumor/noise rather than leaked fact",
+    "Existing deep ties mean formalization is marginal economically"
+  ],
+  "llm_justification": {
+    "summary": "A move in the probability of Azerbaijan formally joining the Abraham Accords is a mild diplomatic positive for Israel but economically incremental given already-deep Azeri-Israeli ties. The only reasonably liquid proxy is the Israel equity ETF (EIS), and even there the exposure is weak and dominated by unrelated security and macro factors. This is a low-conviction, non-tradable mapping: expected 12h move is well below the 700bps threshold, and direction is unclear.",
+    "key_assumptions": [
+      "Broad Israeli equities are the closest liquid proxy",
+      "Normalization is symbolic given pre-existing cooperation",
+      "No overriding security shock dominates the window"
+    ],
+    "failure_modes": [
+      "The probability move is pure prediction-market noise with no underlying information",
+      "Normalization is already effectively public knowledge, so no fresh asset impact",
+      "EIS is a weak proxy \u2014 its price is driven by factors unrelated to Azerbaijan diplomacy",
+      "Any move could reverse quickly absent official confirmation",
+      "Even on a real signing, the economic content is too small to move liquid assets 700bps"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

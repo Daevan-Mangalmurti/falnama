@@ -1,0 +1,97 @@
+{
+  "card_id": "666661_20261202T043434Z",
+  "card_version": "v1",
+  "card_hash": "5ae1d10c621f316c5621c6f67679a46d47d9e0f53038c0a9b94fde85ae4e83fe",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-02T04:34:34Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666661",
+    "market_slug": "will-scott-bessent-leave-the-trump-administration-before-2027",
+    "market_name": "Will Scott Bessent leave the Trump administration before 2027?",
+    "market_url": "https://polymarket.com/market/will-scott-bessent-leave-the-trump-administration-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Scott Bessent leave the Trump administration before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "US Dollar Index proxy",
+      "ticker": "UUP",
+      "tradable_instrument_name": "Invesco DB US Dollar Index Bullish Fund",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -40.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -150.0,
+        40.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether any credible resignation/removal headline has hit official channels or major wires; confirm the Polymarket probability spike is real and not thin-book noise.",
+        "1h": "Compare DXY and UUP move versus intraday macro drivers (rate data, equity tape) to isolate any idiosyncratic Bessent-driven move.",
+        "2h": "Reassess if administration issues a denial or confirmation; fade the position if headline is already public and priced.",
+        "6h": "Review Treasury yields and dollar crosses (EUR, JPY) for persistence of any move.",
+        "12h": "Mark final outcome; evaluate whether the signal decayed, indicating noise rather than information leak."
+      },
+      "reasoning": "Scott Bessent as Treasury Secretary is widely viewed as a market-friendly, stabilizing figure on fiscal and trade policy. A sharp jump in the implied probability of his departure would signal policy uncertainty and potential disruption to debt-management and tariff negotiations, which tends to pressure the dollar modestly. The effect is second-order and the proxy is broadly exposed, so magnitude is small."
+    },
+    {
+      "asset": "US large-cap equities",
+      "ticker": "SPY",
+      "tradable_instrument_name": "SPDR S&P 500 ETF Trust",
+      "asset_class": "etf",
+      "expected_direction": "unclear",
+      "expected_return_12h_bps": -20.0,
+      "confidence": 0.2,
+      "confidence_interval_bps": [
+        -120.0,
+        80.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Verify any confirmed departure news; check VIX and S&P futures reaction.",
+        "1h": "Determine if move is distinguishable from broader market noise.",
+        "2h": "Watch for White House statement clarifying continuity of economic policy.",
+        "6h": "Reassess whether risk sentiment shifted on named successor speculation.",
+        "12h": "Close out assessment; record whether equities showed any measurable response."
+      },
+      "reasoning": "Loss of a Treasury Secretary seen as a steady, pro-growth hand could introduce short-term risk-off sentiment, but broad equity indices rarely move materially on a single cabinet personnel question, and markets may view a successor neutrally. The mapping is weak and direction genuinely uncertain over a 12h window."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns departure of Scott Bessent, current US Treasury Secretary",
+    "Bessent's role covers debt management, tariff/trade policy, and is viewed as a market-stabilizing appointee",
+    "Historical pattern: Treasury Secretary transitions can cause modest dollar and rate volatility if unexpected"
+  ],
+  "uncertainty_notes": [
+    "A probability spike in a political-exit market is often driven by rumor, thin liquidity, or betting noise rather than leaked fact",
+    "Broad ETFs are weakly exposed to a single personnel event; magnitudes are likely far below the 700bps tradable threshold",
+    "Direction could reverse quickly if administration denies or if a market-friendly successor is named"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability that Treasury Secretary Scott Bessent leaves the administration would plausibly imply modest dollar weakness and slight equity risk-off, reflecting policy-continuity uncertainty on fiscal and trade matters. However, the linkage is second-order, broad proxies are weakly exposed, and expected magnitudes fall well below the 700bps tradable bar, so neither prediction is tradable. Treat this as a low-confidence, noise-prone signal.",
+    "key_assumptions": [
+      "Bessent remains viewed by markets as a stabilizing, pro-market figure whose exit is mildly negative",
+      "A move in the market reflects genuine new information rather than betting noise",
+      "No offsetting macro catalysts dominate the 12h window"
+    ],
+    "failure_modes": [
+      "The probability move is pure prediction-market noise with no real news, so assets do not move",
+      "A Bessent departure is already public/priced, leaving no tradable edge",
+      "Markets react neutrally or positively if a credible, market-friendly successor is anticipated",
+      "Broad ETF proxies dilute any idiosyncratic signal to immeasurable levels",
+      "Direction reverses on an official denial within hours"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

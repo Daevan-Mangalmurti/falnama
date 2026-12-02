@@ -1,0 +1,99 @@
+{
+  "card_id": "665485_20261202T043434Z",
+  "card_version": "v1",
+  "card_hash": "064a2d92d3a93197d0497b75b70a9f659a314b93569f9bd70750150147851722",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-02T04:34:34Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665485",
+    "market_slug": "us-forces-in-gaza-before-2027",
+    "market_name": "U.S. forces in Gaza before 2027?",
+    "market_url": "https://polymarket.com/market/us-forces-in-gaza-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. forces in Gaza before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.18,
+      "confidence_interval_bps": [
+        -200.0,
+        500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability move coincides with any wire-service headlines about US troop deployment orders; confirm oil futures (CL) are reacting, not just the ETF.",
+        "1h": "Compare Brent vs WTI spread for a geopolitical risk-premium signature; watch for Israel/Iran escalation headlines.",
+        "2h": "Assess whether the move is sustained or mean-reverting; check VIX and gold for corroborating risk-off.",
+        "6h": "Re-evaluate against official Pentagon/White House statements that could confirm or deny ground involvement.",
+        "12h": "Mark final oil move; determine if the prediction-market signal led, lagged, or was unrelated to public news."
+      },
+      "reasoning": "A sharp rise in the implied probability of US regular forces physically entering Gaza would signal a major escalation of direct US involvement in a Middle East conflict, which markets typically price as a geopolitical risk premium in oil. However, Gaza itself is not an oil-producing or transit region, so the channel is indirect (fear of wider regional war drawing in Iran/Hezbollah). The expected move is modest and far below the 700bps tradable threshold over 12h."
+    },
+    {
+      "asset": "US defense sector",
+      "ticker": "ITA",
+      "tradable_instrument_name": "iShares U.S. Aerospace & Defense ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 80.0,
+      "confidence": 0.15,
+      "confidence_interval_bps": [
+        -150.0,
+        350.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Verify any co-moving defense headlines; check if ITA is reacting intraday or flat.",
+        "1h": "Look at individual large-cap defense names (LMT, RTX) for confirmation of a sector-wide move.",
+        "2h": "Judge persistence; cross-check with broad equity index to strip out beta.",
+        "6h": "Reassess against official policy statements on US posture toward Gaza.",
+        "12h": "Record final move and whether the market signal had any predictive lead."
+      },
+      "reasoning": "Higher odds of direct US ground involvement in Gaza could modestly lift defense names on expectations of increased military activity and spending. But this is a long-dated (end-2026) low-base-rate question; a probability shift does not imply imminent action, and defense ETFs are driven far more by budget cycles and large program news than by a single conflict signal. Move is unlikely to approach the 700bps threshold."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns US regular ground forces physically entering Gaza by end-2026",
+    "Strict resolution criteria exclude advisors, special operations, contractors, maritime/air, and buffer zones \u2014 meaning Yes requires a major overt deployment",
+    "Primary topic is military_conflict in the United States/Middle East theater",
+    "Long-dated horizon (through 2026) relative to a 12h prediction window"
+  ],
+  "uncertainty_notes": [
+    "This is a long-dated, low-base-rate market; probability moves need not reflect imminent, market-moving events",
+    "The 700bps tradable threshold is very unlikely to be met by any liquid proxy over 12h for this diffuse signal",
+    "Gaza is not an energy/transit chokepoint, so the oil channel depends on fears of regional spillover rather than direct supply impact",
+    "Proxies (USO, ITA) are weakly and indirectly exposed to this specific scenario"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of US regular forces entering Gaza would signal escalation of direct US military involvement in the Middle East, nudging oil higher on geopolitical risk premium and defense equities up on activity expectations. But the mapping is weak: Gaza is not an energy region, the question is long-dated, and the exclusion-heavy resolution requires an overt deployment that a probability shift alone does not confirm. Expected 12h moves are small, well below the 700bps tradable bar, so neither prediction is tradable.",
+    "key_assumptions": [
+      "A sharp probability rise reflects genuinely new escalation expectations rather than noise or liquidity",
+      "Markets would interpret US ground entry into Gaza as a broader regional-war risk",
+      "Liquid proxies respond to geopolitical risk sentiment within a 12h window"
+    ],
+    "failure_modes": [
+      "The probability move is already-public news fully priced into assets, yielding no incremental reaction",
+      "The signal reverses as a false alarm or thin-market noise with no follow-through",
+      "Oil and defense ETFs are too weakly exposed to this specific Gaza-ground-forces scenario to move meaningfully",
+      "Risk-off could instead dominate, pushing equities (including defense via beta) down rather than up",
+      "The long horizon means no 12h-relevant catalyst accompanies the probability shift"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

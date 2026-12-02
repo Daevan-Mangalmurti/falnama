@@ -5,7 +5,7 @@
     "anomaly_trigger_time_utc": "2026-11-21T22:00:00Z",
     "lookback_hours": 48.0,
     "public_information_score": 2.0,
-    "residual_anomaly_score": 92.5,
+    "residual_anomaly_score": 92.1,
     "information_state": "none",
     "evidence": [
       {
