@@ -1,0 +1,99 @@
+{
+  "card_id": "666824_20261203T090744Z",
+  "card_version": "v1",
+  "card_hash": "918e86d118d83993d276b3cf4279bedf485202173d808ba9fdbaee6b87948b5a",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-03T09:07:44Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666824",
+    "market_slug": "us-agrees-to-a-new-trade-deal-with-vietnam-before-2027",
+    "market_name": "U.S. agrees to a new trade deal with \"Vietnam\" before 2027?",
+    "market_url": "https://polymarket.com/market/us-agrees-to-a-new-trade-deal-with-vietnam-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. agrees to a new trade deal with \"Vietnam\" before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Vietnam equity (VanEck Vietnam ETF)",
+      "ticker": "VNM",
+      "tradable_instrument_name": "VanEck Vietnam ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.25,
+      "confidence_interval_bps": [
+        -150.0,
+        400.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether any U.S.-Vietnam trade headline (USTR statement, tariff announcement) coincides with the probability move; confirm VNM pre-market/intraday bid-offer and volume.",
+        "1h": "Compare VNM move to broad EM (EEM) and ASEAN peers to isolate Vietnam-specific signal versus beta.",
+        "2h": "Reassess whether move is news-driven and public already; if fully public, fade the signal.",
+        "6h": "Check Vietnamese ADR/large-cap exporters and USD/VND proxy for confirmation of directional consistency.",
+        "12h": "Evaluate whether VNM held direction; log realized vs expected and whether the prediction-market move preceded public reporting."
+      },
+      "reasoning": "A sharply rising implied probability of a U.S.-Vietnam trade agreement becoming law would be modestly positive for Vietnamese export sectors and the broad Vietnam equity market, as reduced tariff risk and improved market access support manufacturing/export earnings. VNM is the most liquid directly-exposed proxy. However, the market resolves over a multi-year horizon (through end-2026), so even a large probability shift maps only weakly into any 12-hour move, and 'FTA becomes law' is a very high legal bar rarely met quickly."
+    },
+    {
+      "asset": "U.S. footwear/apparel retailers (Vietnam-sourced supply chains)",
+      "ticker": "NKE",
+      "tradable_instrument_name": "Nike Inc.",
+      "asset_class": "equity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 60.0,
+      "confidence": 0.18,
+      "confidence_interval_bps": [
+        -120.0,
+        250.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm no Nike-specific news is driving any move; check sector peers (SKX, DECK) for corroboration.",
+        "1h": "Compare to XRT/consumer discretionary to separate Vietnam signal from sector beta.",
+        "2h": "Reassess if the trade-deal narrative is actually in the news flow.",
+        "6h": "Check whether apparel supply-chain names moved together, indicating a thematic rather than idiosyncratic driver.",
+        "12h": "Log outcome; treat as low-conviction and likely non-tradable given weak linkage."
+      },
+      "reasoning": "Nike and peers source a large share of production from Vietnam; a trade agreement lowering tariff risk marginally improves margin outlook. But Nike's stock is dominated by its own fundamentals, FX, and China demand, making Vietnam trade policy a very weak proxy. Direction is plausible but magnitude tiny and easily swamped by idiosyncratic factors."
+    }
+  ],
+  "evidence_used": [
+    "Market question: U.S.-Vietnam trade deal becoming law before 2027",
+    "Vietnam is a major export/manufacturing hub for apparel, footwear, electronics",
+    "VNM is the most liquid directly-exposed Vietnam equity proxy",
+    "U.S. apparel/footwear firms (Nike) have heavy Vietnam sourcing"
+  ],
+  "uncertainty_notes": [
+    "The market resolves over a multi-year horizon, so probability shifts map weakly to any 12-hour asset move",
+    "'FTA becomes law' is a very high legal bar; most trade actions are executive tariff adjustments, not ratified agreements",
+    "Any probability move may reflect noise or already-public reporting rather than leaked information",
+    "Proxies (VNM, NKE) are driven far more by macro/EM beta and idiosyncratic factors than by this specific question"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of a U.S.-Vietnam trade agreement becoming law would be mildly bullish for Vietnamese equities (VNM) and marginally positive for Vietnam-sourced U.S. apparel/footwear names (NKE). But the multi-year resolution horizon and high legal bar make the linkage to any 12-hour public-market move weak. Expected magnitudes are well below the 700bps tradable threshold, so this is a low-confidence, non-tradable research mapping.",
+    "key_assumptions": [
+      "A rising probability reflects genuine progress toward reduced U.S.-Vietnam trade friction",
+      "VNM and NKE retain their current Vietnam exposure",
+      "Market participants would price even incremental trade optimism into these proxies"
+    ],
+    "failure_modes": [
+      "The probability move is noise or reflects already-public news, producing no fresh asset reaction",
+      "Long resolution horizon means near-term price impact is negligible regardless of probability shift",
+      "VNM and NKE are dominated by EM beta, China demand, and firm-specific factors, making them weak proxies",
+      "Direction could reverse if a 'deal' implies new tariff concessions or disruptions rather than clean liberalization",
+      "Expected magnitude far below 700bps threshold \u2014 not tradable"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

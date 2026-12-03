@@ -1,0 +1,97 @@
+{
+  "card_id": "665470_20261203T090744Z",
+  "card_version": "v1",
+  "card_hash": "eeb8d331e7414fb01ec1ba7d65490aa66ec86780f7b3f85f5476d609a958bc5d",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-03T09:07:44Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665470",
+    "market_slug": "will-oman-join-the-abraham-accords-before-2027",
+    "market_name": "Will Oman join the Abraham Accords before 2027?",
+    "market_url": "https://polymarket.com/market/will-oman-join-the-abraham-accords-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Oman join the Abraham Accords before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Israel equity market",
+      "ticker": "EIS",
+      "tradable_instrument_name": "iShares MSCI Israel ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 60.0,
+      "confidence": 0.2,
+      "confidence_interval_bps": [
+        -80.0,
+        250.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether EIS/Israeli ADRs show any reaction and scan newswires for Oman-Israel normalization headlines corroborating the probability move.",
+        "1h": "Compare EIS move vs broad EM/global equity beta to isolate idiosyncratic Israel-specific move.",
+        "2h": "Look for official Omani or Israeli government statements; absent confirmation, treat probability move as noise.",
+        "6h": "Reassess whether any diplomatic reporting has emerged; fade position if no public confirmation.",
+        "12h": "Close research window; log whether EIS move materialized and whether it tracked the prediction-market shift."
+      },
+      "reasoning": "A sharp rise in the implied probability of Oman normalizing with Israel would signal regional diplomatic de-escalation and expanded trade/investment ties, modestly positive for Israeli risk assets. But Oman is a small economy with limited direct trade impact, and normalization is already a slow-moving, partially-telegraphed process, so any 12h asset move is likely small and noisy. Confidence is low and the expected move is far below the 700bps tradable threshold."
+    },
+    {
+      "asset": "Crude oil risk premium",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "commodity",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -40.0,
+      "confidence": 0.15,
+      "confidence_interval_bps": [
+        -200.0,
+        120.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check oil futures for any move coincident with the probability shift; most likely unrelated.",
+        "1h": "Monitor whether any broader Middle East de-escalation narrative is driving both the market and oil.",
+        "2h": "Separate oil move from EIA/OPEC/inventory flow; discount if other drivers dominate.",
+        "6h": "Reassess geopolitical risk premium proxies (gold, VIX) for corroboration.",
+        "12h": "Close window and record whether oil move was attributable to the diplomacy signal or noise."
+      },
+      "reasoning": "Broader Gulf-Israel normalization implies regional de-escalation, which at the margin trims the geopolitical risk premium in oil. However, Oman is a minor producer and normalization itself does not change physical supply, so the linkage is weak and easily swamped by OPEC, inventory, and demand news. Direction is speculative and magnitude trivial relative to the 700bps threshold."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns Oman formally joining the Abraham Accords (Israel normalization) by end-2026",
+    "Topic classified as diplomacy_treaty in the Middle East region",
+    "General macro linkage: Gulf-Israel normalization tends to be mildly positive for Israeli equities and mildly negative for oil geopolitical risk premium"
+  ],
+  "uncertainty_notes": [
+    "Oman is a small economy and minor oil producer, so direct asset exposure is weak",
+    "Normalization is a slow, often partially-public diplomatic process, limiting surprise content",
+    "12h asset moves from this signal are very likely below the 700bps tradable threshold",
+    "Prediction-market probability moves may reflect speculation or thin liquidity rather than genuine information leakage"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of Oman joining the Abraham Accords would signal Middle East diplomatic de-escalation, marginally positive for Israeli equities (EIS) and marginally negative for the oil geopolitical risk premium (USO). Both linkages are weak given Oman's small economic footprint and the slow, telegraphed nature of normalization. Expected moves are small, confidence is low, and neither reaches the 700bps tradable bar \u2014 this is better treated as a research observation than an actionable signal.",
+    "key_assumptions": [
+      "A probability move reflects genuine incremental information about normalization rather than noise",
+      "Israeli equities respond positively to regional diplomatic normalization",
+      "Oil carries a geopolitical risk premium that de-escalation would modestly compress"
+    ],
+    "failure_modes": [
+      "The move was already public/telegraphed and priced in, producing no asset reaction",
+      "EIS and USO are weakly exposed to Oman specifically; broader market beta dominates any signal",
+      "The prediction-market move reverses as unconfirmed, revealing it was speculation or thin-market noise",
+      "Oil and Israeli equities move for unrelated reasons (OPEC, Fed, broad risk sentiment), masking any true linkage"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

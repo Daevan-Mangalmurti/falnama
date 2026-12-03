@@ -1,0 +1,99 @@
+{
+  "card_id": "666660_20261203T090744Z",
+  "card_version": "v1",
+  "card_hash": "93d5219eb6be432d2e06cab5bc2420fb468192d454de94990c861551c3d4c3f3",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-03T09:07:44Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666660",
+    "market_slug": "will-marco-rubio-leave-the-trump-administration-before-2027",
+    "market_name": "Will Marco Rubio leave the Trump administration before 2027?",
+    "market_url": "https://polymarket.com/market/will-marco-rubio-leave-the-trump-administration-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Marco Rubio leave the Trump administration before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "US broad equity market",
+      "ticker": "SPY",
+      "tradable_instrument_name": "SPDR S&P 500 ETF Trust",
+      "asset_class": "etf",
+      "expected_direction": "unclear",
+      "expected_return_12h_bps": 0.0,
+      "confidence": 0.12,
+      "confidence_interval_bps": [
+        -80.0,
+        80.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether any credible news (Reuters/Bloomberg/AP) corroborates a Rubio departure; if only the Polymarket probability moved with no headline, treat as noise.",
+        "1h": "Compare SPY move to its own intraday volatility and to macro drivers (yields, oil, Fed news) to rule out coincidence.",
+        "2h": "Look for official State Dept or White House statements; assess whether a departure implies a foreign-policy direction change (e.g., Ukraine, Iran, China).",
+        "6h": "Reassess whether equity reaction, if any, is attributable to this event versus scheduled macro data or earnings.",
+        "12h": "Close out assessment; record whether SPY moved beyond normal range and whether it correlated with the market probability shift."
+      },
+      "reasoning": "A shift in the implied probability that Secretary of State Marco Rubio departs the administration is primarily a personnel/political-signaling event. Cabinet turnover rarely produces a measurable, directional move in broad US equities within a 12h window unless it signals a larger policy rupture. Absent that, the mapping to SPY is very weak and the expected magnitude is near zero and sign-ambiguous."
+    },
+    {
+      "asset": "US defense sector",
+      "ticker": "ITA",
+      "tradable_instrument_name": "iShares U.S. Aerospace & Defense ETF",
+      "asset_class": "etf",
+      "expected_direction": "unclear",
+      "expected_return_12h_bps": 0.0,
+      "confidence": 0.1,
+      "confidence_interval_bps": [
+        -120.0,
+        120.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Verify any departure headline and whether a successor's known foreign-policy stance is being telegraphed.",
+        "1h": "Check ITA versus SPY to isolate any sector-specific reaction.",
+        "2h": "Scan for geopolitical headlines (Ukraine aid, Taiwan, Iran) that would be the real driver rather than the personnel change.",
+        "6h": "Reassess narrative: is market framing a departure as escalation or de-escalation risk?",
+        "12h": "Finalize: record whether ITA diverged from the broad market in a way attributable to this event."
+      },
+      "reasoning": "Rubio is a foreign-policy hawk; a departure could marginally shift perceived US posture on China, Ukraine, Iran, which touches defense names. But the net direction is ambiguous (a hawk leaving could be read as either de-escalation or instability), the linkage is indirect, and defense ETFs are far more sensitive to appropriations and conflict headlines than to a single Cabinet exit. Expected move within 12h is negligible and unclear in sign."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns whether Secretary of State Marco Rubio leaves the Trump administration before 2027",
+    "Resolution triggers on any announced resignation/removal, a binary personnel event",
+    "Rubio's role is foreign-policy centric (State Department)",
+    "12h prediction window with a 700bps tradability threshold"
+  ],
+  "uncertainty_notes": [
+    "Cabinet departures are personnel/political events with weak and unreliable transmission to liquid asset prices intraday",
+    "Direction is genuinely ambiguous: markets could read a Rubio exit as either policy continuity risk or de-escalation",
+    "A probability move on Polymarket may reflect rumor, thin liquidity, or speculation rather than leaked information",
+    "No clear single-name or FX proxy has concentrated exposure to Rubio specifically"
+  ],
+  "llm_justification": {
+    "summary": "The market asks whether Marco Rubio (Secretary of State) departs the Trump administration before 2027. This is a political/personnel event whose transmission to liquid public markets is weak and directionally ambiguous within a 12h window. The most exposed broad proxies are US equities (SPY) and the defense sector (ITA) via foreign-policy implications, but neither has strong, clean exposure. Both mappings are low-confidence and below the 700bps tradability threshold; this should be treated as a noisy, non-tradable signal rather than an actionable edge.",
+    "key_assumptions": [
+      "A change in implied probability is driven by genuine information about Rubio's status rather than speculation",
+      "Markets would interpret a departure through a foreign-policy continuity lens",
+      "No simultaneous larger macro or geopolitical catalyst dominates the tape"
+    ],
+    "failure_modes": [
+      "The move may already be public/priced if a departure was reported by mainstream media before the Polymarket shift",
+      "The probability swing could be noise from thin prediction-market liquidity with no real information",
+      "The proxies (SPY, ITA) are only weakly and indirectly exposed to a single Cabinet official's tenure",
+      "Direction could reverse: a hawkish Secretary leaving could be read as de-escalatory (risk-on) or destabilizing (risk-off), making any directional bet unreliable",
+      "Expected magnitude is well under the 700bps threshold, so neither prediction is tradable under the stated rule"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

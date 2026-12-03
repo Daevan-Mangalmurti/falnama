@@ -1,0 +1,73 @@
+{
+  "card_id": "665471_20261203T090744Z",
+  "card_version": "v1",
+  "card_hash": "8fba3aadc417559381b06aabe560a4f566102cb64ea3d964e00d4537938f7fa6",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-03T09:07:44Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665471",
+    "market_slug": "will-kuwait-join-the-abraham-accords-before-2027",
+    "market_name": "Will Kuwait join the Abraham Accords before 2027?",
+    "market_url": "https://polymarket.com/market/will-kuwait-join-the-abraham-accords-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Kuwait join the Abraham Accords before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Israel equity (broad)",
+      "ticker": "EIS",
+      "tradable_instrument_name": "iShares MSCI Israel ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 60.0,
+      "confidence": 0.18,
+      "confidence_interval_bps": [
+        -120.0,
+        350.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the implied probability move coincides with any Reuters/AP headline on Gulf-Israel diplomacy; if none, treat as noise.",
+        "1h": "Compare EIS premarket/IBKR indication and TA-35 futures against baseline to see if any co-movement exists.",
+        "2h": "Re-check for official Kuwaiti or Israeli government statements; absence suggests market-only rumor.",
+        "6h": "Assess whether broader Gulf normalization markets (Saudi, Qatar) moved in sympathy, indicating a real regional signal vs. idiosyncratic Kuwait noise.",
+        "12h": "Evaluate EIS close vs. entry; if move <700bp (expected), log as non-tradable and note weak proxy."
+      },
+      "reasoning": "A sharp upward move in the implied probability of Kuwait normalizing with Israel would signal progress in regional diplomatic de-risking, which historically modestly supports Israeli equities via reduced geopolitical risk premium. However, Kuwait is among the most steadfastly anti-normalization Gulf states (strong parliamentary and public opposition), so the base rate of this resolving Yes is very low and the proxy linkage is weak. Even a dramatic probability move is unlikely to clear a 700bp asset threshold."
+    }
+  ],
+  "evidence_used": [
+    "Market question: Kuwait joining Abraham Accords before 2027",
+    "Kuwait's well-documented historical opposition to normalization with Israel",
+    "Abraham Accords generally reduce regional geopolitical risk premium when expanded",
+    "Primary liquid Israel proxy available: EIS ETF; TA-35 index"
+  ],
+  "uncertainty_notes": [
+    "Kuwait has repeatedly and publicly rejected normalization; base rate for Yes is very low.",
+    "Probability moves on illiquid, long-dated diplomacy markets are often noise, not information leakage.",
+    "Proxy exposure of Israeli equities to a single Gulf state's accession is diffuse and small.",
+    "No clear single tradable instrument has strong, direct exposure to this specific event."
+  ],
+  "llm_justification": {
+    "summary": "This market maps weakly to public assets. A credible jump toward Kuwait normalization would mildly support Israeli equities (EIS) via lower regional risk premium, but Kuwait's entrenched anti-normalization stance makes a Yes resolution improbable and the proxy linkage diffuse. Expected 12h moves fall well below the 700bp tradable threshold, so this is best treated as a low-confidence, effectively non-tradable signal.",
+    "key_assumptions": [
+      "A sharp probability move reflects genuine diplomatic progress rather than thin-market noise.",
+      "Israeli equities respond positively to Gulf normalization expectations.",
+      "No simultaneous confounding regional shock (conflict escalation, oil disruption)."
+    ],
+    "failure_modes": [
+      "The probability move is pure noise in a thin, long-dated political market with no asset implication.",
+      "Any genuine news is already public, so no tradable edge remains.",
+      "EIS is only weakly exposed to Kuwait-specific normalization; move fails to materialize.",
+      "A normalization rumor could coincide with regional tension that pushes Israeli equities the opposite direction.",
+      "Direction could be mixed: oil/Gulf assets may react differently than Israeli equities."
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

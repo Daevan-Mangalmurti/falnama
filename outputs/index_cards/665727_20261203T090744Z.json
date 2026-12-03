@@ -1,0 +1,99 @@
+{
+  "card_id": "665727_20261203T090744Z",
+  "card_version": "v1",
+  "card_hash": "5361a4ed77279a176934804545652904fe01ec7bcf4306705a5653ad2ed0ecac",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-03T09:07:44Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665727",
+    "market_slug": "will-iran-withdraw-from-the-npt-before-2027",
+    "market_name": "Will Iran withdraw from the NPT before 2027?",
+    "market_url": "https://polymarket.com/market/will-iran-withdraw-from-the-npt-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Iran withdraw from the NPT before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 350.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -100.0,
+        1200.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the NPT-withdrawal probability move is corroborated by newswires (Reuters/IAEA statements) or is isolated to the prediction market; watch Brent/WTI futures for an immediate bid.",
+        "1h": "Assess oil futures momentum and options skew; confirm no official Iranian denial. Look for tanker/shipping insurance chatter.",
+        "2h": "Re-evaluate whether oil move has sustained or faded; check gold and VIX for correlated risk-off confirmation.",
+        "6h": "Reassess against any formal diplomatic statements; decide if escalation thesis holds or market has mean-reverted.",
+        "12h": "Final check at window close: measure realized USO move vs 350bps expectation; note whether news became public."
+      },
+      "reasoning": "A sharp rise in the implied probability of Iran formally withdrawing from the NPT signals rapid escalation of the nuclear crisis, raising the perceived risk of military conflict (Israeli/US strikes, Strait of Hormuz disruption). Iran produces ~3mb/d and sits on a critical chokepoint, so a credible escalation premium flows directly into crude. USO is a liquid, directly-exposed proxy."
+    },
+    {
+      "asset": "Defense & aerospace equities",
+      "ticker": "ITA",
+      "tradable_instrument_name": "iShares U.S. Aerospace & Defense ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 180.0,
+      "confidence": 0.33,
+      "confidence_interval_bps": [
+        -80.0,
+        600.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm the probability move is real and not noise; check for premarket/after-hours defense name moves.",
+        "1h": "Watch ITA constituents (LMT, RTX, NOC) relative to broad market; gauge whether risk-off is hitting equities broadly (which could offset).",
+        "2h": "Compare ITA vs SPY to isolate defense-specific bid vs general risk-off drag.",
+        "6h": "Reassess given any official statements or market reversal.",
+        "12h": "Measure realized ITA move vs 180bps; note weak-proxy caveat if broad equity selloff dominated."
+      },
+      "reasoning": "An Iran NPT exit implies heightened regional militarization and a higher probability of a kinetic response, which historically supports defense-sector equities as a geopolitical-risk hedge. ITA is liquid and broadly exposed to US primes. The effect is slower and weaker than oil because defense revenues are policy/budget-driven, not spot-sensitive."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns formal Iranian NPT withdrawal under Article X, a major escalation signal",
+    "Iran is a major oil producer adjacent to the Strait of Hormuz, a key chokepoint",
+    "Historical pattern: Middle East escalation drives oil and defense equities higher, gold bid",
+    "Prediction-market probability moves can precede confirmed public reporting"
+  ],
+  "uncertainty_notes": [
+    "A sharp probability move may reflect rumor/noise rather than leaked information",
+    "Oil rarely moves 700bps in 12h absent an actual kinetic event, so tradable threshold may not be met",
+    "Formal NPT withdrawal is a diplomatic act that may not immediately change the physical oil balance",
+    "Broad risk-off could pull equities (including defense) down despite sector tailwind"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability that Iran formally withdraws from the NPT would signal escalating nuclear-crisis and conflict risk in the Middle East. The cleanest public-market transmission is a crude oil escalation premium (USO up) given Iran's production and Strait of Hormuz exposure, with a secondary, weaker bid to defense/aerospace equities (ITA up). Both mappings are directionally plausible but the 12h magnitudes likely fall short of the 700bps tradable bar absent an actual kinetic trigger, so confidence is moderate-to-low.",
+    "key_assumptions": [
+      "A sharp probability move reflects genuine escalation information, not noise",
+      "Markets interpret NPT withdrawal as raising conflict/supply-disruption risk",
+      "USO and ITA remain liquid, well-correlated proxies to Middle East risk"
+    ],
+    "failure_modes": [
+      "The probability move is already-public news fully priced into oil, yielding no incremental move",
+      "Diplomatic withdrawal without military action produces little spot-oil reaction",
+      "General risk-off overwhelms defense-sector tailwind, reversing ITA direction",
+      "Prediction-market move is thin-liquidity noise and mean-reverts within the window",
+      "Oil fails to reach the 700bps threshold, making the signal non-tradable"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}
