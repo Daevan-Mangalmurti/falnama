@@ -1,0 +1,98 @@
+{
+  "card_id": "666828_20261204T160058Z",
+  "card_version": "v1",
+  "card_hash": "61f00c547c50c635b9ac01b8d991fb4e63553537a48db79f9a58cb93e2a35a89",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-04T16:00:58Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666828",
+    "market_slug": "us-agrees-to-a-new-trade-deal-with-israel-before-2027",
+    "market_name": "U.S. agrees to a new trade deal with \"Israel\" before 2027?",
+    "market_url": "https://polymarket.com/market/us-agrees-to-a-new-trade-deal-with-israel-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. agrees to a new trade deal with \"Israel\" before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Israel equity market",
+      "ticker": "EIS",
+      "tradable_instrument_name": "iShares MSCI Israel ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 40.0,
+      "confidence": 0.22,
+      "confidence_interval_bps": [
+        -80.0,
+        180.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether EIS and TA-35 show any intraday move coincident with the probability shift; scan newswires for any trade-deal headline.",
+        "1h": "Compare EIS move to broad EM/global equity beta to isolate idiosyncratic Israel signal versus market drift.",
+        "2h": "Look for official USTR or Israeli Ministry of Economy statements confirming or denying negotiations.",
+        "6h": "Reassess whether the prediction-market move persisted or reverted; check shekel and Israeli bond reaction for corroboration.",
+        "12h": "Evaluate net EIS return versus baseline; log whether any public confirmation emerged that would explain a leak."
+      },
+      "reasoning": "A probability jump on a new US-Israel trade agreement would modestly favor Israeli exporters and broad Israeli equity sentiment via improved market access and reduced trade friction. But the US and Israel have had an FTA since 1985, so a 'new' deal is incremental and the economic delta is small. Any 12h equity move would be mild, well below the 700bps tradable threshold."
+    },
+    {
+      "asset": "Israeli shekel",
+      "ticker": null,
+      "tradable_instrument_name": "USD/ILS spot (shekel strength proxy)",
+      "asset_class": "fx_proxy",
+      "expected_direction": "unclear",
+      "expected_return_12h_bps": 20.0,
+      "confidence": 0.15,
+      "confidence_interval_bps": [
+        -70.0,
+        90.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check USD/ILS for any sharp move; note liquidity conditions and session timing.",
+        "1h": "Separate shekel move from broad USD (DXY) moves to isolate Israel-specific flow.",
+        "2h": "Watch for Bank of Israel commentary or official trade statements.",
+        "6h": "Reassess persistence versus noise; cross-check against EIS signal.",
+        "12h": "Log net USD/ILS change and whether any public news materialized."
+      },
+      "reasoning": "A trade deal could marginally support the shekel through improved trade/investment flows, but the macro effect of an incremental agreement is tiny relative to rate differentials, geopolitical risk, and intervention. Direction is genuinely uncertain over 12h."
+    }
+  ],
+  "evidence_used": [
+    "Market question: US new trade deal with Israel before 2027",
+    "US and Israel already have a bilateral free trade agreement since 1985",
+    "Trade policy topic, US region",
+    "12h window and 700bps tradable threshold"
+  ],
+  "uncertainty_notes": [
+    "A probability move in this market need not reflect leaked information; it can be driven by speculation or thin liquidity.",
+    "The existing US-Israel FTA means a 'new' deal is incremental, limiting asset impact.",
+    "No specific anomaly magnitude was provided, so expected moves are generic."
+  ],
+  "llm_justification": {
+    "summary": "The market asks whether the US enacts a new trade deal with Israel before 2027. Because a US-Israel FTA has existed since 1985, any new agreement is incremental, and the cleanest liquid proxies \u2014 the EIS Israel equity ETF and the shekel \u2014 would react only mildly. Expected 12h moves are well below the 700bps tradable threshold, with low confidence. This is a weak mapping and should be treated as research-grade, not tradable.",
+    "key_assumptions": [
+      "A probability shift reflects genuine new information about a trade deal rather than noise.",
+      "Israeli equities and the shekel are the most exposed liquid proxies.",
+      "Trade-deal news flows predominantly positively for Israeli risk assets."
+    ],
+    "failure_modes": [
+      "The move is already public or widely anticipated, so no asset reaction follows.",
+      "The existing 1985 FTA makes a 'new' deal economically negligible, muting any proxy response.",
+      "EIS and USD/ILS are weakly exposed and dominated by broader EM, USD, and geopolitical risk factors.",
+      "The prediction-market move reverses as thin-liquidity noise.",
+      "Direction could invert if a deal is seen as politically contentious or tied to concessions."
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

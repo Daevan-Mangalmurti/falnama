@@ -1,0 +1,96 @@
+{
+  "run_id": "20261204T160058Z",
+  "run_time_utc": "2026-12-04T16:00:58Z",
+  "card_mode": "live",
+  "data_source": "live",
+  "market_selector": {
+    "input_markets": 500,
+    "selected_count": 164,
+    "rejected_count": 336,
+    "selected_file": "outputs/relevant_markets/relevant_markets_20261204T160058Z.csv"
+  },
+  "screen": {
+    "enabled": true,
+    "mode": "live",
+    "screened": 164,
+    "kept": 79,
+    "dropped": 85,
+    "error": "",
+    "screened_file": "outputs/relevant_markets/screened_markets_20261204T160058Z.csv"
+  },
+  "wallet_fingerprints": {
+    "enabled": true,
+    "markets_examined": 79,
+    "wallets_examined": 0,
+    "wallets_matched": 0,
+    "tiers": {
+      "none": 79
+    },
+    "market_fingerprints_file": "outputs/wallets/market_fingerprints_20261204T160058Z.csv"
+  },
+  "price_history": {
+    "markets_requested": 79,
+    "markets_failed": 0,
+    "failures": []
+  },
+  "anomaly_detector": {
+    "markets_scored": 79,
+    "strong_count": 3,
+    "concentration_red_flags": 43,
+    "fingerprint_red_flags": 0,
+    "ranked_file": "outputs/anomalies/ranked_anomalies_20261204T160058Z.csv"
+  },
+  "cards": {
+    "card_mode": "live",
+    "cards_written": 5,
+    "cards_reused": 17,
+    "files": [
+      "outputs/index_cards/666828_20261204T160058Z.json",
+      "outputs/index_cards/666825_20261204T160058Z.json",
+      "outputs/index_cards/665474_20261204T160058Z.json",
+      "outputs/index_cards/665472_20261204T160058Z.json",
+      "outputs/index_cards/665464_20261204T160058Z.json"
+    ],
+    "reused_card_ids": [
+      "677407_20261130T201850Z",
+      "559651_20261129T161934Z",
+      "677404_20261130T201850Z",
+      "677403_20261127T173017Z",
+      "667068_20261127T173017Z",
+      "666861_20261127T173017Z",
+      "666831_20261127T173017Z",
+      "666827_20261128T161352Z",
+      "666826_20261127T173017Z",
+      "666821_20261129T161934Z",
+      "665738_20261129T161934Z",
+      "665727_20261203T090744Z",
+      "665495_20261129T161934Z",
+      "665485_20261202T043434Z",
+      "665480_20261202T043434Z",
+      "560317_20261130T201850Z",
+      "677356_20261202T043434Z"
+    ],
+    "hash_mismatch_card_ids": []
+  },
+  "recommender": {
+    "recommended_count": 0,
+    "rejected_count": 2,
+    "repeat_signals_skipped": 0,
+    "workbook": "outputs/recommended_trades/paper_recommendations_20261204T160058Z.xlsx",
+    "backfill_mode": false
+  },
+  "execution": {
+    "mode": "paper_sim",
+    "simulated_orders": 0
+  },
+  "newslag": {
+    "enabled": true,
+    "mode": "live",
+    "assessed": 3,
+    "newly_assessed": 1,
+    "reused_from_earlier_runs": 2,
+    "news_source_unavailable": 0,
+    "unexplained_residual": 2,
+    "checker_errors": 0
+  }
+}

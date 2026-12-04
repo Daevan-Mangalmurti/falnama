@@ -1,0 +1,99 @@
+{
+  "card_id": "665472_20261204T160058Z",
+  "card_version": "v1",
+  "card_hash": "173d6bda92300881bc27abb7d80ada56c9ce3a811c35d71300338a5ab1141b5a",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-04T16:00:58Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665472",
+    "market_slug": "will-syria-join-the-abraham-accords-before-2027",
+    "market_name": "Will Syria join the Abraham Accords before 2027?",
+    "market_url": "https://polymarket.com/market/will-syria-join-the-abraham-accords-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Syria join the Abraham Accords before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Israel equity (MSCI Israel ETF)",
+      "ticker": "EIS",
+      "tradable_instrument_name": "iShares MSCI Israel ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.28,
+      "confidence_interval_bps": [
+        -150.0,
+        500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check for any wire/headline on Syria-Israel talks or US-brokered diplomacy; confirm whether the Polymarket move is backed by news or just thin-book noise.",
+        "1h": "Compare EIS/TA-35 price action to broader EM and global equity beta to isolate any Israel-specific move.",
+        "2h": "Reassess whether implied-prob move persisted or reverted; check oil and regional FX for corroboration.",
+        "6h": "Look for official government statements from Damascus, Jerusalem, or Washington confirming or denying any diplomatic progress.",
+        "12h": "Evaluate whether the thesis held: did Israeli equities outperform on de-escalation, or was the market move noise? Record outcome for calibration."
+      },
+      "reasoning": "A sharp rise in the implied probability of Syria normalizing relations with Israel would signal a broad Middle East de-escalation and regional diplomatic thaw. That reduces geopolitical risk premium on Israeli assets and could boost Israeli equities. But Syria normalization is a low-probability, long-horizon event (resolves end-2026), so even a probability jump in a thin prediction market is a weak, noisy signal for a 12h equity move."
+    },
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "commodity",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -80.0,
+      "confidence": 0.22,
+      "confidence_interval_bps": [
+        -400.0,
+        250.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check oil tape and any Middle East security headlines; confirm no offsetting supply shock.",
+        "1h": "Isolate oil move from DXY and broad commodity beta.",
+        "2h": "Reassess whether prediction-market signal persisted and whether oil showed any risk-premium compression.",
+        "6h": "Scan for official diplomatic confirmations or denials affecting regional risk premium.",
+        "12h": "Judge whether oil softened on de-escalation narrative or was driven by unrelated fundamentals; log for calibration."
+      },
+      "reasoning": "Middle East de-escalation implied by Syria-Israel normalization would modestly lower the geopolitical risk premium embedded in oil prices. However, Syria is not a major oil producer and this is a multi-year resolution horizon, so the mapping to a 12h oil move is very weak and easily swamped by OPEC, inventory, and demand news."
+    }
+  ],
+  "evidence_used": [
+    "Market question: Syria joining Abraham Accords before 2027",
+    "Long resolution horizon (end-2026)",
+    "Syria is a geopolitically significant but minor oil producer",
+    "Abraham Accords framework implies Israel-centric diplomatic normalization"
+  ],
+  "uncertainty_notes": [
+    "A probability move in a thin prediction market may reflect speculation, not leaked information.",
+    "12h window is far too short for a multi-year diplomatic event to move liquid assets materially.",
+    "Israel ETF and oil are only loosely exposed to a single-country normalization signal.",
+    "Expected moves are well below the 700bps tradable threshold."
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of Syria joining the Abraham Accords would signal broad Middle East de-escalation, which would modestly favor Israeli equities (EIS up) and modestly compress oil's geopolitical risk premium (USO down). However, both proxies are weakly exposed, the resolution horizon is multi-year, and the 12h window is far too short \u2014 expected magnitudes fall well below the 700bps tradable bar, so neither is tradable. This is a low-confidence, non-tradable mapping.",
+    "key_assumptions": [
+      "A prediction-market probability jump reflects genuine diplomatic progress, not noise.",
+      "Syria normalization meaningfully reduces regional geopolitical risk premium.",
+      "Israeli equities and oil respond to de-escalation narratives in the expected directions."
+    ],
+    "failure_modes": [
+      "The probability move is thin-book noise with no underlying news.",
+      "Any de-escalation signal was already public and priced.",
+      "EIS and oil are weak proxies \u2014 moves dominated by unrelated macro/sector drivers.",
+      "Direction could reverse: Syria normalization talks could coincide with heightened regional tension, lifting rather than lowering oil.",
+      "Multi-year horizon means no material 12h asset repricing even on real news."
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

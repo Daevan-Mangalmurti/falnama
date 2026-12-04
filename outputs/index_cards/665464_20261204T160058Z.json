@@ -1,0 +1,99 @@
+{
+  "card_id": "665464_20261204T160058Z",
+  "card_version": "v1",
+  "card_hash": "18ad5b5758050ff79c62b515c32d7d4dc87dd0beaa757be9c76b3152615a8f06",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-04T16:00:58Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665464",
+    "market_slug": "kim-jong-un-out-as-supreme-leader-of-north-korea-before-2027",
+    "market_name": "Kim Jong Un out as Supreme Leader of North Korea by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/kim-jong-un-out-as-supreme-leader-of-north-korea-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Kim Jong Un out as Supreme Leader of North Korea by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "South Korea equity risk",
+      "ticker": "EWY",
+      "tradable_instrument_name": "iShares MSCI South Korea ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -650.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -2500.0,
+        400.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether KRW, EWY, and KOSPI futures are moving; scan wire services (Yonhap, Reuters) for any North Korea leadership headlines corroborating the market move.",
+        "1h": "Assess whether the implied-probability move is isolated to this market or echoed in KRW weakness and defense-stock bids; distinguish noise/thin-market print from genuine signal.",
+        "2h": "Look for official KCNA/North Korean state media silence or activity; check if Japanese equities (also Korea-sensitive) and safe havens (JPY, gold) are confirming a risk-off regime.",
+        "6h": "Re-evaluate whether any credible reporting has emerged; if nothing public, treat the market move as likely noise and fade the thesis. If confirmed, expect continuation of EWY weakness.",
+        "12h": "Final check: has the news become public? Measure realized EWY move vs expectation, note whether reversal occurred (false alarm) or trend persisted (genuine leak)."
+      },
+      "reasoning": "A sharp jump in the implied probability that Kim Jong Un ceases to be Supreme Leader would signal elevated odds of a North Korean leadership transition, coup, incapacitation, or regime instability. Such an event raises the tail risk of military miscalculation, provocation, or chaos on the Korean peninsula. The most direct liquid proxy is South Korean equity (EWY), which historically sells off on North Korea geopolitical shocks (missile tests, nuclear scares, leadership-death rumors). Risk-off would pressure EWY lower in the near term, though the magnitude depends heavily on how credible and sudden the signal is. A genuine, confirmed removal/incapacitation could easily exceed -700bps; a mere probability drift would not."
+    },
+    {
+      "asset": "Korean won (USD/KRW)",
+      "ticker": "FXY",
+      "tradable_instrument_name": "USD/KRW FX (proxy: safe-haven JPY via Invesco CurrencyShares Japanese Yen Trust)",
+      "asset_class": "fx_proxy",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 300.0,
+      "confidence": 0.33,
+      "confidence_interval_bps": [
+        -200.0,
+        1200.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Monitor USD/KRW spot and JPY crosses for a risk-off impulse coincident with the market move.",
+        "1h": "Check whether FX moves align with equity risk-off or are being driven by unrelated USD/global macro flows.",
+        "2h": "Look for Bank of Korea or MOF verbal intervention signals; confirm whether JPY strength is peninsula-driven vs broad risk sentiment.",
+        "6h": "Reassess if any public confirmation; if absent, downgrade the FX signal as likely coincidental.",
+        "12h": "Compare realized JPY/KRW moves to expectation; flag if the FX proxy decoupled from the Korea story, indicating weak linkage."
+      },
+      "reasoning": "North Korean leadership instability typically triggers a flight from the won toward safe havens (USD, JPY). A credible spike in removal odds would likely weaken KRW and bid JPY as a regional safe haven. Since KRW is hard to trade directly for many, JPY strength (FXY up) is a partial proxy for peninsula risk-off. The exposure is weaker and noisier than EWY, hence lower confidence; JPY also responds to many other global factors."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns removal/incapacitation of Kim Jong Un, a high-impact low-probability geopolitical event",
+    "Historical pattern of South Korean equities (EWY/KOSPI) and KRW selling off on North Korea shocks and leadership-health rumors (e.g., April 2020 Kim health scare)",
+    "Resolution allows 'consensus of credible reporting,' meaning a probability spike could precede or coincide with breaking news",
+    "Region tagged Korea; most liquid directly-exposed public assets are South Korean equity and the won"
+  ],
+  "uncertainty_notes": [
+    "Base rate of Kim removal within the window is very low; most probability moves are likely noise or thin-market artifacts",
+    "Market resolves Yes for 'any period,' making it sensitive to transient rumors that may reverse quickly",
+    "Direction could invert: some market participants might read orderly succession or reform as long-run positive, muting the risk-off",
+    "JPY/KRW proxies are confounded by global macro and USD dynamics unrelated to Korea"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability that Kim Jong Un is removed/incapacitated would signal elevated North Korean regime-instability risk, which historically drives risk-off in South Korean equities (EWY down) and a flight from the won toward safe havens (JPY up). Both mappings are plausible but noisy; only a genuinely confirmed leadership event would plausibly exceed the 700bps tradable threshold within 12h. Absent corroborating public reporting, treat a probability spike as likely noise.",
+    "key_assumptions": [
+      "A material move in this market reflects real information about peninsula instability rather than thin-market noise",
+      "Leadership transition/incapacitation is perceived as risk-negative for Korean assets in the near term",
+      "EWY and JPY remain the most liquid available proxies for Korea geopolitical risk"
+    ],
+    "failure_modes": [
+      "The probability move is a thin-market artifact with no underlying news, and assets do not move",
+      "The event/rumor is already public and priced, so no fresh asset reaction occurs",
+      "Market interprets succession as stabilizing or reformist, producing a muted or even positive EWY reaction",
+      "JPY and KRW moves are driven by unrelated global macro, making the FX proxy spurious",
+      "Magnitude falls well below the 700bps tradable bar for a mere probability drift rather than a confirmed event"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

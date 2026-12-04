@@ -1,0 +1,98 @@
+{
+  "card_id": "665474_20261204T160058Z",
+  "card_version": "v1",
+  "card_hash": "ee3d65a3f983b087f766a7b8be8b820ce29a45452836cc2796a211d592e0cc0e",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-04T16:00:58Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665474",
+    "market_slug": "will-saudi-arabia-join-the-abraham-accords-before-2027",
+    "market_name": "Will Saudi Arabia join the Abraham Accords before 2027?",
+    "market_url": "https://polymarket.com/market/will-saudi-arabia-join-the-abraham-accords-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Saudi Arabia join the Abraham Accords before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Israeli equity",
+      "ticker": "EIS",
+      "tradable_instrument_name": "iShares MSCI Israel ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -80.0,
+        450.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check for any newswire headlines on Saudi-Israel talks or Abraham Accords; confirm whether EIS/TA-35 futures are reacting or if the market move is isolated to Polymarket.",
+        "1h": "Compare EIS premarket/intraday vs broad EM and global equity beta to isolate idiosyncratic Israel move.",
+        "2h": "Reassess whether any official government statements corroborate the probability shift; fade if no corroboration.",
+        "6h": "Review oil and defense-sector co-movement for consistency with a de-escalation narrative.",
+        "12h": "Mark final EIS return vs entry; log whether the probability move preceded any public confirmation."
+      },
+      "reasoning": "A sharp rise in the implied probability of Saudi-Israel normalization signals regional de-escalation and a diplomatic/economic opening for Israel, which would be supportive for Israeli risk assets. EIS is the most liquid broad proxy for Israeli equities. However, normalization is a slow diplomatic process; even a probability jump rarely produces a large same-day equity move absent a confirmed signing."
+    },
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "commodity",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -80.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -350.0,
+        180.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check Brent/WTI spot and whether any risk-premium repricing is visible; confirm no competing supply headline.",
+        "1h": "Assess OPEC-related news flow; separate geopolitical premium move from supply/demand drivers.",
+        "2h": "Reassess conviction given weak proxy linkage; likely keep size small.",
+        "6h": "Review correlation with broader risk sentiment (equities, DXY).",
+        "12h": "Mark final USO return; log whether oil moved materially at all on the probability shift."
+      },
+      "reasoning": "Saudi-Israel normalization implies reduced Middle East conflict risk and could erode the geopolitical risk premium in oil. But Saudi production/OPEC policy dominates oil pricing far more than this diplomatic channel, so the proxy exposure is weak and the direction is noisy \u2014 normalization could even coincide with Saudi production concessions tied to a US security deal that affect supply ambiguously."
+    }
+  ],
+  "evidence_used": [
+    "Market question on Saudi Arabia joining Abraham Accords by end-2026",
+    "Topic: diplomacy_treaty, region: middle_east",
+    "General mapping of Mideast de-escalation to Israeli equities and oil risk premium"
+  ],
+  "uncertainty_notes": [
+    "Normalization is a slow diplomatic process; a probability jump rarely triggers large same-day asset moves",
+    "Oil is dominated by OPEC supply policy, making the geopolitical-premium channel weak and ambiguous",
+    "Saudi demands (US defense pact, civilian nuclear program, Palestinian statehood path) complicate any clean read",
+    "Polymarket probability moves can be noise or driven by already-public reporting"
+  ],
+  "llm_justification": {
+    "summary": "A sharp upward move in the probability of Saudi-Israel normalization would most cleanly map to modestly higher Israeli equities (EIS) via a regional de-escalation and economic-opening narrative, and more weakly to a softer oil geopolitical risk premium (USO down). Both are low-conviction, below the 700bps tradable threshold, because diplomatic normalization is slow-moving and the proxies are only loosely exposed to this specific channel.",
+    "key_assumptions": [
+      "A probability shift reflects genuine progress rather than noise or already-public news",
+      "Israeli equities benefit from normalization optimism in the near term",
+      "Oil carries a meaningful Mideast geopolitical risk premium that de-escalation would compress"
+    ],
+    "failure_modes": [
+      "The probability move is noise or reflects already-public reporting, producing no asset move",
+      "EIS move is swamped by global equity beta rather than idiosyncratic Israel news",
+      "Oil is driven by OPEC supply decisions, so the de-escalation signal is overwhelmed or reversed",
+      "Normalization headlines without a signing produce no durable repricing",
+      "Saudi concessions (e.g., production changes) could move oil in either direction, breaking the sign"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

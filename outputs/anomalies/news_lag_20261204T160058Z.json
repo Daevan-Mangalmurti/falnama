@@ -1,0 +1,102 @@
+[
+  {
+    "market_name": "Netanyahu out by end of 2026?",
+    "market_id": "567688",
+    "anomaly_trigger_time_utc": "2026-11-26T17:00:00Z",
+    "lookback_hours": 48.0,
+    "public_information_score": 85.0,
+    "residual_anomaly_score": 14.4,
+    "information_state": "official_announcement",
+    "evidence": [
+      {
+        "snippet": "Anti - Netanyahu bloc vows to swear in Israel new government by end of week - 26 - Nov - 2026",
+        "source": "home.nzcity.co.nz",
+        "url": "https://home.nzcity.co.nz/news/article.aspx?id=458800&fm=psp,tst",
+        "published_time_utc": "2026-11-26T05:15:00Z",
+        "information_state": "official_announcement"
+      },
+      {
+        "snippet": "Anti - Netanyahu bloc vows to swear in Israel new government by end of week - 26 - Nov - 2026",
+        "source": "home.nzcity.co.nz",
+        "url": "https://home.nzcity.co.nz/news/article.aspx?id=458800&fm=psp,tsf",
+        "published_time_utc": "2026-11-26T05:15:00Z",
+        "information_state": "official_announcement"
+      },
+      {
+        "snippet": "Anti - Netanyahu bloc vows to swear in Israel new government by end of week",
+        "source": "abc.net.au",
+        "url": "https://www.abc.net.au/news/2026-11-26/eisenkot-vows-to-form-israeli-government-by-end-of-week/107429976",
+        "published_time_utc": "2026-11-26T05:15:00Z",
+        "information_state": "official_announcement"
+      },
+      {
+        "snippet": "Israel , Netanyahu aims to be prime minister until 2028 . Eisenkot wants a law to block his way",
+        "source": "odnako.org",
+        "url": "https://www.odnako.org/israel-netanyahu-aims-to-be-prime-minister-until-2028-eisenkot-wants-a-law-to-block-his-way/",
+        "published_time_utc": "2026-11-26T06:15:00Z",
+        "information_state": "confirmation"
+      },
+      {
+        "snippet": "\u062c\u0648 24 : \u0627\u0644\u0645\u0646\u0627\u0637\u0642 \u0627\u0644\u0639\u0627\u0632\u0644\u0629 .. \u0645\u0627 \u0627\u0644\u0630\u064a \u0633\u064a\u062a\u063a\u064a\u0631 \u0628\u062a\u063a\u064a\u0631 \u0627\u0644\u062d\u0643\u0648\u0645\u0629 \u0627\u0644\u0625\u0633\u0631\u0627\u0626\u064a\u0644\u064a\u0629 \u061f ",
+        "source": "jo24.net",
+        "url": "https://jo24.net/article/584056",
+        "published_time_utc": "2026-11-26T12:45:00Z",
+        "information_state": "speculation"
+      },
+      {
+        "snippet": "UNITY ULTIMATUM : Golan Democrats Demand Eisenkot Rule Out Government With Netanyahu \u2013 The Yeshiva World",
+        "source": "theyeshivaworld.com",
+        "url": "https://www.theyeshivaworld.com/news/israel-news/2628261/unity-ultimatum-golans-democrats-demand-eisenkot-rule-out-government-with-netanyahu.html",
+        "published_time_utc": "2026-11-26T01:15:00Z",
+        "information_state": "rumor"
+      }
+    ],
+    "uncertainty_note": "Articles [0]-[2] are duplicates or near-duplicates; the core news is a single announcement that the anti-Netanyahu bloc vows to swear in a new government by end of week. This is an official commitment, not speculation, and directly supports a sharp rise in Netanyahu-exit probability. Article [3] reinforces Netanyahu's stated intent to stay until 2028, which could actually reduce exit probability, but the bloc's binding vow to form government by week-end is the dominant signal. Article [4] is in Arabic and discusses policy changes under a new government; without full text it is hard to assess its information state precisely, but it contextualizes a government change as plausible. Article [5] reports a demand by one faction, which is weaker than a bloc-wide vow. All articles predate the trigger by hours to minutes, allowing sufficient time for the market to price in the news.",
+    "mode": "live",
+    "news_source_status": "ok",
+    "reused_from_run_id": "20261128T161352Z"
+  },
+  {
+    "market_name": "U.S. agrees to a new trade deal with \"Mexico\" before 2027?",
+    "market_id": "666826",
+    "anomaly_trigger_time_utc": "2026-11-21T22:00:00Z",
+    "lookback_hours": 48.0,
+    "public_information_score": 2.0,
+    "residual_anomaly_score": 92.4,
+    "information_state": "none",
+    "evidence": [
+      {
+        "snippet": "The Latest : Trump hosts reception on the White House new South Lawn helipad | Politics & Elections",
+        "source": "goskagit.com",
+        "url": "http://www.goskagit.com/news/politics/the-latest-trump-hosts-reception-on-the-white-house-s-new-south-lawn-helipad/article_9d822b98-3eec-59f8-8f36-87d1c95c0ce0.html",
+        "published_time_utc": "2026-11-20T21:45:00Z",
+        "information_state": "none"
+      }
+    ],
+    "uncertainty_note": "The single provided article is about a White House helipad reception and has no bearing on a US-Mexico trade deal; absence of relevant coverage here likely reflects a retrieval gap rather than genuine absence of news driving this downward move.",
+    "mode": "live",
+    "news_source_status": "ok",
+    "reused_from_run_id": "20261126T174601Z"
+  },
+  {
+    "market_name": "Will a new country join the Abraham Accords before 2027?",
+    "market_id": "665427",
+    "anomaly_trigger_time_utc": "2026-12-04T12:00:00Z",
+    "lookback_hours": 48.0,
+    "public_information_score": 0.0,
+    "residual_anomaly_score": 89.6,
+    "information_state": "none",
+    "evidence": [
+      {
+        "snippet": "o\u00f9 sont les neiges dantan ? | Your Democracy",
+        "source": "yourdemocracy.net.au",
+        "url": "https://www.yourdemocracy.net.au/drupal/node/62073",
+        "published_time_utc": "2026-12-03T02:30:00Z",
+        "information_state": "none"
+      }
+    ],
+    "uncertainty_note": "The single provided article is unrelated to the Abraham Accords; absence of relevant coverage here likely reflects a retrieval gap rather than genuine absence of news driving this ~10-point jump.",
+    "mode": "live",
+    "news_source_status": "ok"
+  }
+]

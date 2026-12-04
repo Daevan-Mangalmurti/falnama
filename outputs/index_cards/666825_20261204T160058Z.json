@@ -1,0 +1,100 @@
+{
+  "card_id": "666825_20261204T160058Z",
+  "card_version": "v1",
+  "card_hash": "a15c4cca88764c0cc8c64087994a543ff239b20f139ff81344b5af096e62b2c9",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-04T16:00:58Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666825",
+    "market_slug": "us-agrees-to-a-new-trade-deal-with-australia-before-2027",
+    "market_name": "U.S. agrees to a new trade deal with \"Australia\" before 2027?",
+    "market_url": "https://polymarket.com/market/us-agrees-to-a-new-trade-deal-with-australia-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. agrees to a new trade deal with \"Australia\" before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Australian dollar",
+      "ticker": "FXA",
+      "tradable_instrument_name": "Invesco CurrencyShares Australian Dollar Trust",
+      "asset_class": "fx_proxy",
+      "expected_direction": "unclear",
+      "expected_return_12h_bps": 15.0,
+      "confidence": 0.12,
+      "confidence_interval_bps": [
+        -40.0,
+        70.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether any Reuters/Bloomberg headline on US-Australia trade talks has crossed; if none, treat the market move as noise.",
+        "1h": "Compare AUD/USD spot and FXA against broad DXY to isolate any Australia-specific move from general USD flows.",
+        "2h": "Scan for official USTR, White House, or Australian DFAT statements that would corroborate a genuine deal signal.",
+        "6h": "Re-evaluate whether iron ore, China data, or Fed commentary is driving AUD rather than trade-deal news.",
+        "12h": "Close out assessment: did FXA move >700bps? Almost certainly not; log as weak/non-tradable mapping."
+      },
+      "reasoning": "A US-Australia trade deal is the most direct channel, and AUD/USD (proxied by FXA) would be the cleanest beneficiary of expanded bilateral trade access. However, the US and Australia already have a comprehensive FTA in force since 2005, so a 'new' deal is marginal and largely symbolic; the macro impact on AUD is dominated by China growth, iron ore prices, RBA/Fed rate differentials, and global risk appetite \u2014 not a modest bilateral tweak. Even a sharp move in this thin Polymarket contract would plausibly map to near-zero AUD impact over 12 hours."
+    },
+    {
+      "asset": "Australia equity ETF",
+      "ticker": "EWA",
+      "tradable_instrument_name": "iShares MSCI Australia ETF",
+      "asset_class": "etf",
+      "expected_direction": "unclear",
+      "expected_return_12h_bps": 20.0,
+      "confidence": 0.1,
+      "confidence_interval_bps": [
+        -50.0,
+        90.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm no concrete trade-deal headline; check EWA premarket/overnight ADR behavior.",
+        "1h": "Separate any EWA move from AUD currency effect and broad EM/DM equity beta.",
+        "2h": "Look for sector-specific news (miners, agriculture exporters) that a US deal would actually touch.",
+        "6h": "Assess whether China/commodity flows explain any EWA drift better than trade news.",
+        "12h": "Final check: EWA move almost surely below 700bps threshold; record as non-tradable."
+      },
+      "reasoning": "EWA captures Australian large caps (banks, miners) that could benefit from improved US trade terms. But EWA is dominated by financials and materials whose earnings hinge on domestic credit and Chinese commodity demand, not US bilateral tariff schedules. An existing FTA already covers most trade, so a new agreement offers minimal incremental export uplift. A prediction-market probability shift is unlikely to translate to a material, directionally-clear move in this diversified ETF within 12 hours."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns a US-Australia FTA becoming law by end-2026",
+    "US and Australia already have a comprehensive FTA in force since 2005, making a 'new' deal marginal",
+    "Most liquid proxies for Australia exposure are FXA (AUD) and EWA (equities)",
+    "AUD and Australian equities are driven primarily by China demand, commodities, and rate differentials"
+  ],
+  "uncertainty_notes": [
+    "No evidence of an imminent deal; the market may reflect speculation rather than leaked information",
+    "A pre-existing FTA caps the incremental economic significance of any 'new' agreement",
+    "12-hour window is too short for a legislative/ratification event to materialize and clear",
+    "Proxies are only weakly exposed to bilateral US-Australia trade specifically"
+  ],
+  "llm_justification": {
+    "summary": "The market asks whether a new US-Australia FTA becomes law before 2027. The cleanest public-market proxies are the Australian dollar (FXA) and Australian equities (EWA), both of which would be modest beneficiaries of expanded trade access. However, the US and Australia already share a comprehensive FTA, so any 'new' deal is marginal, and both proxies are dominated by China/commodity and rate-differential dynamics rather than bilateral US trade terms. Even a sharp probability move in this thin contract is unlikely to produce a directionally-clear, >700bps move in these assets over 12 hours. Mapping is weak; direction unclear, low confidence, non-tradable.",
+    "key_assumptions": [
+      "FXA and EWA are the most relevant liquid proxies for Australia trade exposure",
+      "A new FTA offers only incremental economic value given the existing 2005 agreement",
+      "Legislative enactment cannot plausibly occur or be confirmed within a 12-hour window",
+      "Macro drivers (China, commodities, Fed/RBA) dominate these proxies over bilateral trade news"
+    ],
+    "failure_modes": [
+      "The move was already public or reflects general USD/risk sentiment, not Australia-specific information",
+      "AUD and Australian equities respond far more to China and commodity prices than to a US bilateral deal, weakening the proxy link",
+      "A surprise concrete deal announcement could cause a sharper AUD/EWA pop than modeled, breaking the low-magnitude assumption",
+      "Thin prediction-market liquidity makes any probability move noise rather than signal",
+      "Direction could invert if the deal involves concessions seen as negative for specific Australian sectors"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}
