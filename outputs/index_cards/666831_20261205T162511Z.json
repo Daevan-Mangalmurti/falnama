@@ -1,0 +1,99 @@
+{
+  "card_id": "666831_20261205T162511Z",
+  "card_version": "v1",
+  "card_hash": "57aeaaee1d9c3fb39e0b692e3624b20709cee00fbd2ce6d896cceca661824421",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-05T16:25:11Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666831",
+    "market_slug": "us-agrees-to-a-new-trade-deal-with-russia-before-2027",
+    "market_name": "U.S. agrees to a new trade deal with \"Russia\" before 2027?",
+    "market_url": "https://polymarket.com/market/us-agrees-to-a-new-trade-deal-with-russia-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. agrees to a new trade deal with \"Russia\" before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -150.0,
+      "confidence": 0.15,
+      "confidence_interval_bps": [
+        -600.0,
+        200.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether any Russia/Ukraine ceasefire or sanctions-relief headline accompanies the probability move; if none, treat as noise.",
+        "1h": "Compare Brent/WTI futures and European TTF gas for corroborating direction.",
+        "2h": "Look for confirmation across energy equities (XLE) and ruble proxies.",
+        "6h": "Reassess whether move persisted or reverted; check wire services for diplomatic news.",
+        "12h": "Final check: did oil hold the move? Document whether the market led or lagged public reporting."
+      },
+      "reasoning": "A sharp upward repricing of a US-Russia trade-deal probability would only make sense amid a dramatic geopolitical thaw implying sanctions relief and a return of Russian barrels/energy to Western markets. More Russian supply integration is bearish for oil. But the linkage is indirect, the base rate of this market is near zero (FTAs don't become US law quickly, and Russia sanctions make this far-fetched), and a 12h move is unlikely without a concrete headline."
+    },
+    {
+      "asset": "US defense sector",
+      "ticker": "ITA",
+      "tradable_instrument_name": "iShares U.S. Aerospace & Defense ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -100.0,
+      "confidence": 0.12,
+      "confidence_interval_bps": [
+        -500.0,
+        200.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Verify any accompanying peace/diplomacy headlines; absent them, discount heavily.",
+        "1h": "Check ITA vs broad market (SPY) for relative underperformance.",
+        "2h": "Monitor European defense names (Rheinmetall) for cross-confirmation.",
+        "6h": "Reassess persistence and news flow.",
+        "12h": "Document whether defense weakness materialized and whether market preceded reporting."
+      },
+      "reasoning": "The only realistic path to a US-Russia trade deal is an end to the Russia-Ukraine war and broad normalization, which would reduce war-driven defense procurement expectations \u2014 modestly bearish for defense names. However, this is a very long-dated, low-probability market; a 12h move in defense stocks on this signal alone is improbable, and defense demand has structural tailwinds beyond Ukraine."
+    }
+  ],
+  "evidence_used": [
+    "Market asks about a US-Russia free trade agreement becoming US law by end-2026",
+    "Current US-Russia relations are governed by extensive sanctions, making an FTA extremely unlikely absent a major geopolitical shift",
+    "An FTA requires Senate ratification or congressional-executive enactment \u2014 a slow legislative process",
+    "Energy and defense are the most exposed liquid proxies to a US-Russia thaw"
+  ],
+  "uncertainty_notes": [
+    "This is a long-dated, structurally near-zero-probability market; short-term 12h moves are dominated by noise",
+    "Mapping relies on a chain of inferences (probability up -> thaw -> sanctions relief -> asset moves) that can break at any link",
+    "Proxies are weakly and indirectly exposed; no clean direct Russia instrument is liquid for US investors",
+    "Thresholds for 'tradable' (700bps) are unlikely to be met by these indirect proxies"
+  ],
+  "llm_justification": {
+    "summary": "A US-Russia free trade agreement becoming US law by 2026 is a near-impossibility under current sanctions, so a sharp upward move in this market's implied probability would signal a dramatic geopolitical thaw and prospective sanctions relief. The most plausible liquid implications are modestly lower oil (Russian supply returning) and modestly weaker defense stocks (reduced war premium). Both linkages are indirect and low-confidence; absent a concrete diplomatic headline, any probability move is best treated as noise, and expected 12h magnitudes fall well below the tradable threshold.",
+    "key_assumptions": [
+      "A probability jump reflects genuine thaw/sanctions-relief news rather than illiquid-market noise",
+      "Oil falls on anticipated Russian supply normalization rather than rising on risk-on",
+      "Defense demand is sensitive to Ukraine-war de-escalation on a short horizon"
+    ],
+    "failure_modes": [
+      "The market is thin and the move is pure noise with no public-market counterpart",
+      "The thesis is already public (any thaw news would move assets before this niche market)",
+      "Proxies are weakly exposed \u2014 oil and defense have many larger drivers",
+      "Direction could reverse: sanctions relief uncertainty or a risk-on reaction could lift rather than lower oil",
+      "Base rate so low that the market stays near zero and never generates a tradable signal"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

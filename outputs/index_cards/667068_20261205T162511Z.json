@@ -1,0 +1,98 @@
+{
+  "card_id": "667068_20261205T162511Z",
+  "card_version": "v1",
+  "card_hash": "0bbe45a86c126c7ef28284d1eed283c6908ea20e1aafa0be3248f1c025224ca5",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-05T16:25:11Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "667068",
+    "market_slug": "will-trump-resign-before-2027",
+    "market_name": "Will Trump resign before 2027?",
+    "market_url": "https://polymarket.com/market/will-trump-resign-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Trump resign before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "US large-cap equity index",
+      "ticker": "SPY",
+      "tradable_instrument_name": "SPDR S&P 500 ETF Trust",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -120.0,
+      "confidence": 0.25,
+      "confidence_interval_bps": [
+        -600.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the Polymarket probability move is corroborated by any breaking headlines (health, legal, political); confirm SPY/ES futures reaction and volume.",
+        "1h": "Compare move persistence vs. mean-reversion; watch VIX and Treasury futures for a genuine flight-to-safety signature.",
+        "2h": "Assess whether mainstream wire services report anything; if no news, treat as noise and fade conviction.",
+        "6h": "Re-evaluate whether equity weakness persisted or fully retraced; note overnight futures positioning.",
+        "12h": "Final check: did any official statement emerge? Mark whether SPY move exceeded the 700bps tradable threshold (likely not) and log outcome."
+      },
+      "reasoning": "A sharp upward move in the implied probability of a Trump resignation would signal an acute political/health crisis or scandal, injecting policy-continuity uncertainty. Abrupt loss of a sitting president typically triggers a short-term risk-off reaction in broad US equities. However, succession (VP Vance) implies partial policy continuity, so the magnitude is limited and could even reverse if markets view continuity as benign. Baseline probability of this event is tiny, so any spike is more likely noise than genuine leaked information."
+    },
+    {
+      "asset": "Gold safe-haven",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 80.0,
+      "confidence": 0.22,
+      "confidence_interval_bps": [
+        -120.0,
+        450.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Verify whether the probability move coincides with any real catalyst; check gold spot and DXY.",
+        "1h": "Watch dollar index and real yields for a genuine haven bid vs. random drift.",
+        "2h": "Confirm whether any credible reporting supports the market move; otherwise downgrade.",
+        "6h": "Check whether gold's move persisted alongside equity weakness (consistent risk-off) or diverged.",
+        "12h": "Final assessment: was there a real event? Note that expected magnitude is well below the 700bps tradable threshold."
+      },
+      "reasoning": "A credible spike in resignation odds would raise US political uncertainty and could weaken the dollar and bid safe havens like gold. The link is indirect and modest, since presidential succession is orderly and gold reacts more to rates/inflation than domestic political theater. Included as a secondary, low-conviction hedge-direction proxy."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns an extreme low-probability event (sitting US president resigning before 2027)",
+    "Resolution hinges on an announcement, not actual resignation \u2014 sensitive to rumor and headline risk",
+    "Succession rules imply orderly transfer to the Vice President, limiting policy-discontinuity shock",
+    "General historical pattern that acute US political crises produce short-term equity risk-off and modest safe-haven bids"
+  ],
+  "uncertainty_notes": [
+    "Baseline probability is near zero, so most observed moves are likely noise or thin-liquidity artifacts rather than leaked information",
+    "Succession continuity could make markets indifferent or even positive, flipping the equity sign",
+    "Proxies (SPY, GLD) are only weakly and indirectly exposed to this specific political event",
+    "12h expected magnitudes are far below the 700bps tradable threshold \u2014 not actionable"
+  ],
+  "llm_justification": {
+    "summary": "This market tracks an extreme tail event (Trump resignation announcement before 2027). A genuine sharp rise in implied probability would signal acute US political uncertainty, plausibly producing a modest short-term risk-off move in US equities (SPY down) and a small safe-haven bid in gold (GLD up). But the causal link is weak, succession is orderly, and baseline odds are negligible, so any market move is more likely noise. Neither implication is expected to reach the 700bps tradable threshold; this is low-confidence research, not a trade signal.",
+    "key_assumptions": [
+      "A sharp Polymarket move reflects real new information rather than thin-market noise",
+      "Markets interpret a potential resignation as uncertainty-increasing rather than continuity-preserving",
+      "SPY and GLD retain their typical risk-off/safe-haven behavior over the 12h window"
+    ],
+    "failure_modes": [
+      "The probability spike is noise/manipulation in a low-liquidity market with no real catalyst \u2014 proxies don't move",
+      "Orderly VP succession reassures markets, so equities rise instead of fall (sign reversal)",
+      "Any genuine catalyst is already public and priced, leaving no 12h edge",
+      "Gold/equity proxies are too diversified to respond to a single US political event, yielding sub-threshold moves"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

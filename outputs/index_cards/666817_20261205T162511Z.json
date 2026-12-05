@@ -1,0 +1,99 @@
+{
+  "card_id": "666817_20261205T162511Z",
+  "card_version": "v1",
+  "card_hash": "e8eeb753e7844a2b11cd45524cfa3eb9a17c9ca976a293d9712a442b06acb995",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-05T16:25:11Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666817",
+    "market_slug": "us-agrees-to-a-new-trade-deal-with-european-union-before-2027-711",
+    "market_name": "U.S. agrees to a new trade deal with \"European Union\" before 2027?",
+    "market_url": "https://polymarket.com/market/us-agrees-to-a-new-trade-deal-with-european-union-before-2027-711",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. agrees to a new trade deal with \"European Union\" before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Eurozone equities",
+      "ticker": "EZU",
+      "tradable_instrument_name": "iShares MSCI Eurozone ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 40.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -60.0,
+        180.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check EUR/USD and EZU for any tape move; scan wire services (Reuters/Bloomberg) for US-EU trade statements that might explain a probability jump.",
+        "1h": "Confirm whether a specific trade headline (summit, framework announcement) is driving the market or if it is noise; compare EZU vs SPY to isolate Europe-specific move.",
+        "2h": "Reassess whether European auto/industrial names (e.g., in STOXX) are leading; check if euro strength is corroborating.",
+        "6h": "Evaluate durability of any move into European/US session overlap; look for official confirmations or denials.",
+        "12h": "Mark final 12h return; determine if the probability move preceded public reporting (leak signal) or coincided with it (already public)."
+      },
+      "reasoning": "A sharp rise in the implied probability of a US-EU free trade agreement would signal reduced tariff risk and improved export access for European exporters (autos, industrials, consumer goods). Eurozone equities are the most directly exposed liquid proxy and would tend to rally modestly on credible trade-deal progress. However, this is a long-horizon market (resolving end-2026), so any single probability jump maps weakly to a 12h move; the broad ETF dilutes exposure and the 700bps threshold is far out of reach for a diversified index on trade headlines alone."
+    },
+    {
+      "asset": "Euro FX",
+      "ticker": "FXE",
+      "tradable_instrument_name": "Invesco CurrencyShares Euro Trust",
+      "asset_class": "fx_proxy",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 25.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -45.0,
+        110.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Watch EUR/USD spot for any immediate reaction; check for correlated DXY move.",
+        "1h": "Determine if euro move is trade-specific or broad USD-driven; look for official trade statements.",
+        "2h": "Compare euro vs other European currencies (GBP, CHF) to isolate EU-specific effect.",
+        "6h": "Reassess into US session; check rate markets for any corroborating shift.",
+        "12h": "Record final move; assess lead/lag vs public reporting."
+      },
+      "reasoning": "Trade-deal progress reducing transatlantic tariff frictions is mildly euro-supportive via improved growth expectations and risk appetite. EUR/USD (FXE) is extremely liquid. But FX moves on long-dated trade probability shifts are small; macro drivers (rate differentials, ECB/Fed) dominate 12h horizons, so the signal is weak and nowhere near the 700bps tradable bar."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns a US-EU free trade agreement becoming law before 2027",
+    "Primary topic trade_policy, region United States",
+    "US-EU trade relations involve large bilateral flows, autos, industrials",
+    "Eurozone equities and EUR/USD are the most liquid, directly exposed proxies"
+  ],
+  "uncertainty_notes": [
+    "Long resolution horizon (end-2026) means a probability jump maps weakly to 12h asset moves",
+    "FTA becoming 'law' in the US is a high bar (Congressional-Executive Agreement), rarely fast, reducing near-term tradability",
+    "Broad ETFs dilute trade-specific exposure",
+    "Macro factors (rates, central banks) likely dominate 12h FX/equity moves"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of a US-EU free trade agreement would be mildly risk-positive for Eurozone equities and the euro, as it signals lower tariff risk and better export access. The most liquid proxies are EZU and FXE/EUR-USD, both expected to drift modestly higher. But the market's long 2026 resolution horizon, the high legal bar for an FTA to become US law, and the diluted exposure of broad instruments make any 12h move small and well below the 700bps tradable threshold. Confidence is low; this is a weak, noisy mapping.",
+    "key_assumptions": [
+      "A probability move reflects genuine trade-deal progress rather than noise or resolution-mechanics speculation",
+      "Trade-deal optimism translates to modest European risk-on and euro strength",
+      "No offsetting macro shock dominates the 12h window"
+    ],
+    "failure_modes": [
+      "The probability move is noise or driven by resolution-criteria debate, not real news, so assets do not move",
+      "Any trade progress is already public and priced, leaving no 12h edge",
+      "Broad ETF/FX proxies are too weakly exposed to a long-dated trade probability to show a measurable move",
+      "A US-EU FTA becoming law is improbable near-term, so even real progress may not move prices",
+      "Move reverses as initial trade optimism fades against macro headwinds"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

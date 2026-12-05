@@ -1,0 +1,98 @@
+{
+  "card_id": "666861_20261205T162511Z",
+  "card_version": "v1",
+  "card_hash": "14c27682636f9ccc93ff9da62564ad56c67533322174cbdc0b254d6977de9bac",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-05T16:25:11Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666861",
+    "market_slug": "trump-out-as-president-before-2027",
+    "market_name": "Trump out as President before 2027?",
+    "market_url": "https://polymarket.com/market/trump-out-as-president-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Trump out as President before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "US equity index (S&P 500)",
+      "ticker": "SPY",
+      "tradable_instrument_name": "SPDR S&P 500 ETF Trust",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -250.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -900.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability spike is corroborated by any newswire (Reuters/AP/Bloomberg) headline or remains an isolated Polymarket move; verify SPY and ES futures tick direction and VIX.",
+        "1h": "Assess breadth: is the move in SPY mirrored in Treasury futures (flight to quality), VIX, and overnight index swaps? Isolated book move with no cross-asset confirmation = fade.",
+        "2h": "Re-check if credible reporting has emerged; if still rumor-only and SPY unmoved, downgrade conviction toward 'unclear'.",
+        "6h": "Evaluate persistence of any equity drawdown and whether succession clarity (VP, Cabinet statements) is dampening the risk premium.",
+        "12h": "Mark final SPY return vs. baseline; determine whether the market anomaly led, coincided with, or lagged public reporting for the leakage study."
+      },
+      "reasoning": "A sharp upward move in the implied probability of Trump ceasing to be President before 2027 would most plausibly reflect leaked news of resignation, removal, incapacitation, or death. Any of these is a sudden, high-magnitude political uncertainty shock. The textbook first-order reaction to abrupt, unanticipated change in US executive leadership is risk-off: equities sell, volatility spikes. However, the sign is genuinely ambiguous \u2014 depending on circumstances (orderly VP succession, perceived policy continuity, or relief) markets could rally \u2014 so confidence is modest and the interval straddles zero."
+    },
+    {
+      "asset": "Gold",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 180.0,
+      "confidence": 0.38,
+      "confidence_interval_bps": [
+        -120.0,
+        700.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm whether gold/GLD and gold futures are bid alongside the probability move; check DXY for offsetting dollar strength.",
+        "1h": "Look for haven confirmation across Treasuries, JPY, CHF; a lone gold move without corroboration is weak.",
+        "2h": "Check if any credible reporting validates the political shock; absent that, reduce conviction.",
+        "6h": "Assess whether haven bid persists or fades as succession uncertainty resolves.",
+        "12h": "Record final GLD return and timing relative to any public confirmation for the leakage analysis."
+      },
+      "reasoning": "Gold is the classic safe-haven and political-uncertainty hedge. A credible spike in probability of an abrupt change in US presidential leadership would likely push gold higher on flight-to-safety and hedging demand, independent of the exact equity reaction. The exposure is less direct than equities and gold also responds strongly to rates/dollar, so magnitude is uncertain and could be muted or reversed if the dollar strengthens on haven flows."
+    }
+  ],
+  "evidence_used": [
+    "Market resolves Yes on Trump's permanent departure from office (resignation, removal, sustained 25th Amendment Sec 4, or otherwise) before end-2026",
+    "Resolution source is consensus credible reporting, so a probability spike would likely front-run or coincide with such reporting",
+    "General asset-pricing priors: abrupt US executive-leadership uncertainty is a risk-off / haven-bid event"
+  ],
+  "uncertainty_notes": [
+    "Direction of equities is genuinely ambiguous; orderly succession or policy-continuity relief could produce a rally instead of a selloff",
+    "This market trades at low baseline probability and is dominated by noise; most moves will not reflect real information",
+    "700bps tradable threshold is very high \u2014 a 12h equity-index move of that size is unlikely absent confirmed, dramatic news",
+    "Gold's reaction is confounded by simultaneous dollar and rate moves during haven episodes"
+  ],
+  "llm_justification": {
+    "summary": "The market prices the probability that Trump permanently leaves office before 2027. A sharp upward move would most plausibly signal leaked news of resignation, removal, incapacitation, or death \u2014 a sudden US leadership-uncertainty shock. The highest-confidence first-order read is risk-off: US equities (SPY) lower and gold (GLD) higher on haven demand. But the equity sign is genuinely ambiguous (succession/relief could flip it), the proxies are only moderately exposed, and the 700bps tradable bar likely won't be met absent corroborated dramatic news. Confidence is deliberately modest; this is a noisy sensor.",
+    "key_assumptions": [
+      "A sharp probability spike reflects real, near-term information rather than market noise or thin-book manipulation",
+      "Abrupt leadership-change risk maps to initial risk-off / haven flows",
+      "Public reporting would lag or coincide with, not strongly precede, the probability move (the leakage hypothesis)"
+    ],
+    "failure_modes": [
+      "The probability move is noise/low-liquidity and no asset move follows (weak or no signal)",
+      "News is already public and priced, so assets do not move on the market anomaly",
+      "Equities rally rather than sell off on perceived policy continuity or relief, inverting the predicted direction",
+      "Gold's haven bid is offset by a stronger dollar, muting or reversing the expected move",
+      "Proxies are too broad/weakly exposed to a US-specific political event to clear the 700bps threshold within 12h"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

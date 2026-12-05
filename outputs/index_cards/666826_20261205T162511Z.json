@@ -1,0 +1,98 @@
+{
+  "card_id": "666826_20261205T162511Z",
+  "card_version": "v1",
+  "card_hash": "3726e9c54dc797cd40a1ec09c482b0a6e3570624a8467270903e234cd89e4480",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-05T16:25:11Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666826",
+    "market_slug": "us-agrees-to-a-new-trade-deal-with-mexico-before-2027",
+    "market_name": "U.S. agrees to a new trade deal with \"Mexico\" before 2027?",
+    "market_url": "https://polymarket.com/market/us-agrees-to-a-new-trade-deal-with-mexico-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. agrees to a new trade deal with \"Mexico\" before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Mexican equity (iShares MSCI Mexico ETF)",
+      "ticker": "EWW",
+      "tradable_instrument_name": "iShares MSCI Mexico ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 180.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -150.0,
+        500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether EWW and USDMXN show any coincident move; confirm no unrelated US/Mexico headline (tariff threat, USMCA review news) is driving both.",
+        "1h": "Compare EWW move to broad EM (EEM) and S&P (SPY) to isolate Mexico-specific component vs. global beta.",
+        "2h": "Re-check Polymarket probability persistence; if the spike reverted, fade the thesis.",
+        "6h": "Look for confirming trade-policy reporting (USTR, Sheinbaum/Trump statements) that would justify a durable move.",
+        "12h": "Assess whether EWW held direction into US close; mark prediction outcome and whether magnitude stayed well below the 700bps tradable bar."
+      },
+      "reasoning": "A sharp rise in the implied probability of a new US-Mexico free trade agreement becoming US law would reduce tariff/trade-policy uncertainty for Mexico's export-driven economy, supporting Mexican equities. EWW is the most liquid broad proxy for Mexican risk sentiment. Direction is up on a probability increase, down on a decrease. However, this market resolves end-2026, so near-term asset impact of a 12h probability move is heavily diluted by time and by the long chain of required legislative steps."
+    },
+    {
+      "asset": "Mexican peso",
+      "ticker": "FXM",
+      "tradable_instrument_name": "Invesco CurrencyShares Mexican Peso Trust",
+      "asset_class": "fx_proxy",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 90.0,
+      "confidence": 0.28,
+      "confidence_interval_bps": [
+        -120.0,
+        300.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check USDMXN spot reaction and whether DXY (broad USD) is the actual driver.",
+        "1h": "Separate peso-specific move from general USD/EM FX direction.",
+        "2h": "Verify the Polymarket move was not a thin-liquidity blip.",
+        "6h": "Scan for official trade negotiation statements that corroborate.",
+        "12h": "Mark final FXM move; confirm it stayed sub-threshold and note weak tradability."
+      },
+      "reasoning": "Reduced trade-policy risk is peso-supportive (stronger MXN = higher FXM). The peso is highly sensitive to US-Mexico trade/tariff headlines and is the cleanest FX expression. But a long-dated prediction-market probability shift rarely moves spot FX more than tens of bps in 12h, far below the 700bps threshold."
+    }
+  ],
+  "evidence_used": [
+    "Market question resolves only by end-2026 and requires US legislative enactment, a slow multi-step process",
+    "Mexico is a trade-dependent economy with EWW and MXN highly sensitive to US trade policy",
+    "FX and broad ETF 12h volatility is typically far below 700bps absent a confirmed material headline"
+  ],
+  "uncertainty_notes": [
+    "Direction of any actual anomaly is unknown; we assume a probability increase maps to risk-on for Mexican assets",
+    "Long resolution horizon (2026) massively dampens near-term 12h asset impact",
+    "Prediction-market liquidity on this question may be thin, making probability spikes unreliable signals",
+    "USMCA already exists; 'new' deal framing is ambiguous and markets may not react predictably"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied odds of a new US-Mexico trade agreement becoming US law would modestly favor Mexican equities (EWW) and the peso (FXM) by reducing trade-policy uncertainty. But the resolution horizon runs to end-2026 and the legislative path is long, so the realistic 12h asset response is tens to low-hundreds of basis points \u2014 well below the 700bps tradable bar. This is a weak, low-confidence mapping and should be treated as non-tradable research.",
+    "key_assumptions": [
+      "A probability increase is the anomaly; a decrease would flip the signs",
+      "Mexican risk assets price trade-policy optimism positively",
+      "No overwhelming global macro factor dominates Mexico-specific flow in the window"
+    ],
+    "failure_modes": [
+      "The move was already public (tariff/USMCA headlines) and fully priced, so no edge remains",
+      "Long 2026 horizon means the probability shift has negligible near-term cash-market impact",
+      "Peso and EWW driven by DXY/global EM beta, not Mexico trade specifics, making proxies weakly exposed",
+      "Thin prediction-market liquidity produced a false probability spike that reverts",
+      "Ambiguity between 'new deal' vs existing USMCA renegotiation could reverse the expected risk-on interpretation"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}
