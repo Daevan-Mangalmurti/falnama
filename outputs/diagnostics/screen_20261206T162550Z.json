@@ -1,0 +1,22 @@
+{
+  "mode": "live",
+  "screened": 168,
+  "kept": 79,
+  "dropped": 89,
+  "min_economic_salience": 60.0,
+  "min_information_asymmetry": 45.0,
+  "dropped_by_topic": {
+    "elections": 20,
+    "diplomacy_treaty": 15,
+    "corporate_action": 15,
+    "other": 11,
+    "cabinet_government": 7,
+    "legal_judicial": 6,
+    "central_bank_macro": 6,
+    "trade_policy": 4,
+    "entertainment": 3,
+    "energy": 1,
+    "regulatory_policy": 1
+  },
+  "error": ""
+}

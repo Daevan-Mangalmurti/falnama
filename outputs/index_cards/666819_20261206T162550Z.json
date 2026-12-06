@@ -1,0 +1,98 @@
+{
+  "card_id": "666819_20261206T162550Z",
+  "card_version": "v1",
+  "card_hash": "97fb5b701058cbd4466dc33e21e6f7d126433fe6da909ea912da9c5b3aaab504",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-06T16:25:50Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666819",
+    "market_slug": "us-agrees-to-a-new-trade-deal-with-canada-before-2027",
+    "market_name": "U.S. agrees to a new trade deal with \"Canada\" before 2027?",
+    "market_url": "https://polymarket.com/market/us-agrees-to-a-new-trade-deal-with-canada-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. agrees to a new trade deal with \"Canada\" before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Canadian dollar (vs USD)",
+      "ticker": "FXC",
+      "tradable_instrument_name": "Invesco CurrencyShares Canadian Dollar Trust",
+      "asset_class": "fx_proxy",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 40.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -60.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check USD/CAD spot and whether any Reuters/Bloomberg headline on US-Canada trade talks has broken to explain the market move.",
+        "1h": "Compare FXC price action vs broad USD (DXY) to isolate CAD-specific move from dollar-wide flows.",
+        "2h": "Reassess whether the prediction-market probability shift held or reverted; check options/skew on CAD.",
+        "6h": "Review any official statements from USTR, Canadian trade ministry, or White House.",
+        "12h": "Mark final CAD move vs expectation; determine if signal led price or merely tracked public news."
+      },
+      "reasoning": "A sharp rise in the implied probability of a new US-Canada free trade agreement becoming law would reduce tariff/trade-war risk premium on Canada, which is CAD-positive. The CAD (and FXC, which tracks CAD/USD) is the most direct liquid proxy for US-Canada trade sentiment. However, FX moves on a single long-dated prediction-market signal are typically small; a 12h move rarely exceeds a few tens of bps absent confirmed headline news."
+    },
+    {
+      "asset": "Canada equity broad",
+      "ticker": "EWC",
+      "tradable_instrument_name": "iShares MSCI Canada ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 35.0,
+      "confidence": 0.25,
+      "confidence_interval_bps": [
+        -80.0,
+        140.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Scan for trade-deal headlines and check EWC premarket/intraday vs SPY to gauge relative move.",
+        "1h": "Separate commodity-driven moves (energy weight) from trade-sentiment moves.",
+        "2h": "Check whether the prediction-market anomaly persists or fades.",
+        "6h": "Review sector contributors within EWC; confirm move is trade-linked not oil/rates.",
+        "12h": "Record final EWC return vs SPY benchmark and assess signal quality."
+      },
+      "reasoning": "Reduced trade-war/tariff risk from a prospective US-Canada deal is modestly positive for Canadian exporters and broad Canadian equities. EWC is a liquid proxy. But EWC is USD-denominated and heavily weighted to financials/energy, so trade-deal exposure is indirect and diluted; a 12h reaction to a long-dated binary market is likely small and noisy."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns a US-Canada free trade agreement becoming law before 2027",
+    "Primary topic: trade_policy; region: united_states",
+    "CAD and Canadian equities are the most directly exposed liquid assets to US-Canada trade outcomes"
+  ],
+  "uncertainty_notes": [
+    "This is a long-dated (end-2026) binary; a probability shift need not imply imminent 12h-relevant news",
+    "US-Canada already have USMCA in force, so 'new free trade agreement' framing is ambiguous and may reflect low-information speculation",
+    "FX and equity 12h reactions to prediction-market signals are typically small and dominated by macro/USD flows",
+    "700bps threshold is very unlikely to be met by these proxies in 12h"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied odds of a new US-Canada free trade agreement would most directly support the Canadian dollar (FXC) and, secondarily, Canadian equities (EWC) by lowering trade-war risk premia. However, this is a long-dated binary with ambiguous framing (USMCA already exists), so any 12h move is likely small, noisy, and dominated by broader USD/macro factors. Neither proxy is expected to clear the 700bps tradable threshold; confidence is low.",
+    "key_assumptions": [
+      "A probability jump reflects genuine new information about US-Canada trade cooperation rather than noise",
+      "Reduced trade friction is net positive for CAD and Canadian equities",
+      "The prediction-market move precedes or coincides with, rather than lags, public reporting"
+    ],
+    "failure_modes": [
+      "The move may already reflect public news, so no leakage/edge exists",
+      "The market framing overlaps with existing USMCA, making 'new deal' probability economically marginal",
+      "CAD and EWC are weakly/indirectly exposed and swamped by oil prices, Fed/BoC rate differentials, and broad USD",
+      "A probability rise could coincide with CAD weakness if the deal is perceived as favoring US terms over Canada",
+      "12h magnitude far below the 700bps tradable bar, so signal is non-actionable even if directionally correct"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

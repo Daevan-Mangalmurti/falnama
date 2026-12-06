@@ -1,0 +1,100 @@
+{
+  "card_id": "666827_20261206T162550Z",
+  "card_version": "v1",
+  "card_hash": "0d9771839b2d341fe95b565e2dc0dcd7f532f28dd58ed85a3724061f5d478b46",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-06T16:25:50Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666827",
+    "market_slug": "us-agrees-to-a-new-trade-deal-with-south-korea-before-2027",
+    "market_name": "U.S. agrees to a new trade deal with \"South Korea\" before 2027?",
+    "market_url": "https://polymarket.com/market/us-agrees-to-a-new-trade-deal-with-south-korea-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. agrees to a new trade deal with \"South Korea\" before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "South Korea equity",
+      "ticker": "EWY",
+      "tradable_instrument_name": "iShares MSCI South Korea ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -150.0,
+        400.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether any Reuters/Bloomberg headline on US-Korea trade negotiations has crossed; confirm EWY pre/after-hours quote and KRW spot moved in same direction.",
+        "1h": "Compare EWY move vs broad EM/Asia ETFs (EEM, AAXJ) to isolate Korea-specific signal from beta.",
+        "2h": "Reassess whether Polymarket probability shift is sustained or faded; check Korean exporter ADRs if trading.",
+        "6h": "Watch KOSPI futures/overnight session open for confirmation; verify no official denial from USTR or Korean trade ministry.",
+        "12h": "Evaluate whether EWY realized move hit the 700bps tradable bar (unlikely); log outcome vs prediction and note if news was already public."
+      },
+      "reasoning": "A sharp rise in the implied probability of a new/expanded US-South Korea trade deal would reduce tariff and trade-friction risk for Korean exporters (autos, electronics, steel), which are heavily represented in EWY. Removing a tariff overhang is modestly positive for Korean large-caps. However, the US and Korea already have the KORUS FTA, so 'new deal' is ambiguous and much trade-policy news is slow-moving and often pre-telegraphed, limiting a 12h reaction."
+    },
+    {
+      "asset": "Korean won",
+      "ticker": "FXY",
+      "tradable_instrument_name": "Invesco CurrencyShares (KRW proxy via USD/KRW spot)",
+      "asset_class": "fx_proxy",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 60.0,
+      "confidence": 0.28,
+      "confidence_interval_bps": [
+        -120.0,
+        250.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check USD/KRW spot direction and any trade-related wire headlines.",
+        "1h": "Compare KRW move to broader USD index (DXY) and Asia FX to isolate idiosyncratic signal.",
+        "2h": "Confirm whether probability move persists; watch for official statements.",
+        "6h": "Reassess into Asian FX session liquidity when KRW trades actively.",
+        "12h": "Log realized USD/KRW change; note proxy weakness and whether move was material."
+      },
+      "reasoning": "Trade-deal optimism tends to strengthen the local currency (KRW appreciation vs USD) via improved export outlook and risk sentiment. A liquid, directly-tradable KRW ETF is unavailable in US hours, so this is a weak proxy flag; USD/KRW spot is the real instrument. FX moves on prediction-market probability shifts are typically small and noisy over 12h."
+    }
+  ],
+  "evidence_used": [
+    "Market question: US-South Korea new trade deal becoming law before 2027",
+    "Primary topic trade_policy, region united_states",
+    "Existing KORUS FTA context makes 'new deal' ambiguous",
+    "EWY as liquid Korea equity proxy; USD/KRW as FX proxy"
+  ],
+  "uncertainty_notes": [
+    "Trade agreements requiring becoming law are slow, multi-step processes unlikely to resolve in a 12h window",
+    "Much trade-policy news is pre-telegraphed and may already be priced",
+    "No clean US-hours tradable KRW instrument; FX proxy is weak",
+    "Polymarket probability swings on thin liquidity can be noise, not information leakage"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of a new US-South Korea trade deal would modestly favor Korean exporter equities (EWY up) and the Korean won (USD/KRW down). Both mappings are directionally plausible but weak over a 12h horizon: trade deals are slow-moving, often pre-telegraphed, and an existing FTA (KORUS) makes the 'new deal' framing ambiguous. Expected magnitudes fall well short of the 700bps tradable threshold, so this is a low-confidence, non-tradable research signal.",
+    "key_assumptions": [
+      "A probability move reflects genuine progress on US-Korea trade terms",
+      "Reduced tariff risk is net positive for Korea-heavy exporter index EWY",
+      "Risk sentiment and export outlook drive KRW appreciation on trade optimism"
+    ],
+    "failure_modes": [
+      "News already public and priced, so no 12h move",
+      "Probability shift is thin-market noise rather than information leakage",
+      "EWY driven by broader EM/semiconductor beta, swamping Korea-specific trade signal",
+      "'New deal' may be a minor amendment to KORUS with negligible economic impact",
+      "FX proxy not tradable in US hours; USD/KRW dominated by Fed/DXY dynamics",
+      "Direction could reverse if deal terms are seen as unfavorable to Korea"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

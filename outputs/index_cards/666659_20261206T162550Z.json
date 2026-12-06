@@ -1,0 +1,70 @@
+{
+  "card_id": "666659_20261206T162550Z",
+  "card_version": "v1",
+  "card_hash": "564a2d1909ffddd1c218869a147d37767960eb107fbf87c6e14006ec4c939920",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-06T16:25:50Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666659",
+    "market_slug": "will-pete-hegseth-leave-the-trump-administration-before-2027",
+    "market_name": "Will Pete Hegseth leave the Trump administration before 2027?",
+    "market_url": "https://polymarket.com/market/will-pete-hegseth-leave-the-trump-administration-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Pete Hegseth leave the Trump administration before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "US aerospace & defense sector",
+      "ticker": "ITA",
+      "tradable_instrument_name": "iShares U.S. Aerospace & Defense ETF",
+      "asset_class": "etf",
+      "expected_direction": "unclear",
+      "expected_return_12h_bps": 0.0,
+      "confidence": 0.12,
+      "confidence_interval_bps": [
+        -120.0,
+        120.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the Polymarket probability moved on a credible news trigger (reporting from major outlets) vs. thin-liquidity noise. Confirm no official DoD/White House statement yet.",
+        "1h": "Scan newswires (Reuters, AP, Bloomberg) for any confirming leak about Hegseth's status; compare ITA intraday move vs. broad market (SPY) to isolate idiosyncratic defense reaction.",
+        "2h": "Reassess whether any move in ITA is sector-wide or driven by individual primes (LMT, RTX, GD, NOC). If no news, treat probability move as noise.",
+        "6h": "Check for official administration confirmation or denial. If confirmed departure, evaluate whether successor's policy stance is market-relevant; if denied, expect any move to fade.",
+        "12h": "Close window: compare realized ITA move to baseline. Record whether the prediction-market signal had any detectable asset footprint; log as likely-null result for the leakage study."
+      },
+      "reasoning": "The market tracks the tenure of the Secretary of Defense. A sharp move in the probability of Hegseth leaving could in theory signal leadership turmoil at the Pentagon. However, defense procurement budgets, multi-year contracts, and sector earnings are driven by appropriations and geopolitics, not by the identity of the SecDef. A single personnel change rarely alters the defense spending trajectory, so the proxy is only weakly exposed. Direction is genuinely ambiguous: a hawkish successor could be read as bullish, a leadership vacuum as mildly negative. Net expected move is near zero and below the tradable threshold."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns tenure of Secretary of Defense Pete Hegseth through end of 2026",
+    "Resolution driven by official administration announcements, not market fundamentals",
+    "Defense sector revenues are dominated by appropriations and long-cycle contracts rather than cabinet personnel"
+  ],
+  "uncertainty_notes": [
+    "Cabinet personnel changes have historically weak, inconsistent effects on sector ETFs",
+    "Any move could be driven by unrelated market factors, making attribution hard",
+    "Prediction-market liquidity on individual-tenure questions is thin and prone to noise"
+  ],
+  "llm_justification": {
+    "summary": "This market tracks whether SecDef Pete Hegseth exits the administration by end-2026. The most exposed liquid proxy is the US aerospace & defense complex (ITA), but the linkage is weak: defense spending and contractor earnings are governed by appropriations and geopolitics, not by who holds the SecDef chair. The expected 12-hour asset move is near zero with ambiguous sign, well below the 700bps tradable bar. Treat any probability spike as a low-confidence, likely-null signal unless corroborated by credible reporting.",
+    "key_assumptions": [
+      "A change in SecDef does not materially alter near-term defense procurement or budget outlook",
+      "ITA is the best liquid proxy but only loosely tied to this event",
+      "Probability moves may reflect noise rather than genuine information leakage"
+    ],
+    "failure_modes": [
+      "The proxy is weakly exposed\u2014defense ETFs may not react at all to a SecDef departure",
+      "A probability move may already reflect public reporting, offering no edge",
+      "Direction is genuinely two-sided: a departure could be read as bullish or bearish depending on successor, so any directional bet is unjustified",
+      "Thin prediction-market liquidity can generate false signals unrelated to real information"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

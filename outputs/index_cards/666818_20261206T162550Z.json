@@ -1,0 +1,97 @@
+{
+  "card_id": "666818_20261206T162550Z",
+  "card_version": "v1",
+  "card_hash": "a3dc539dd3ac0ae1cbf533ed66acd8de3d535936bc5a3a8544ca4be50e7f5e18",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-06T16:25:50Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666818",
+    "market_slug": "us-agrees-to-a-new-trade-deal-with-india-before-2027",
+    "market_name": "U.S. agrees to a new trade deal with \"India\" before 2027?",
+    "market_url": "https://polymarket.com/market/us-agrees-to-a-new-trade-deal-with-india-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. agrees to a new trade deal with \"India\" before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "India equity (broad)",
+      "ticker": "INDA",
+      "tradable_instrument_name": "iShares MSCI India ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -80.0,
+        350.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the implied probability move is corroborated by any Reuters/Bloomberg headline on US-India trade talks; if purely market-internal, treat as noise.",
+        "1h": "Monitor INDA and its ADR constituents (e.g. INFY, HDB) for any directional confirmation; check USD/INR tape.",
+        "2h": "Reassess whether the prediction-market move is sustained or has reverted; compare with EM equity beta (EEM) to isolate India-specific signal.",
+        "6h": "Check for official statements from USTR, Indian Commerce Ministry, or White House; gauge whether news has become public.",
+        "12h": "Evaluate whether INDA realized move exceeded the EM-beta-implied baseline; log whether the prediction market led or lagged public reporting."
+      },
+      "reasoning": "A sharp rise in the implied probability of a US-India trade agreement would signal improved access for Indian exporters to the US market, lower tariff risk, and improved sentiment toward Indian equities. INDA is the most liquid broad proxy for Indian equity risk. However, a formal FTA 'becoming law' is a slow, multi-stage political process; even a credible leak implies months of lead time, so the 12h asset reaction is likely modest and well below the 700bps tradable threshold."
+    },
+    {
+      "asset": "Indian rupee",
+      "ticker": "INR=X",
+      "tradable_instrument_name": "USD/INR spot (rupee proxy)",
+      "asset_class": "fx_proxy",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 40.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -60.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm whether the probability move coincides with any INR spot move; check for RBI intervention signals.",
+        "1h": "Compare USD/INR against the DXY to separate dollar-driven from India-specific moves.",
+        "2h": "Check if the move persists or mean-reverts within managed FX band.",
+        "6h": "Look for any official trade-talk reporting that would justify FX repricing.",
+        "12h": "Assess realized USD/INR move vs EM FX basket; conclude whether any leak was detectable."
+      },
+      "reasoning": "An improved trade outlook would be mildly rupee-supportive via expected export and capital-flow gains, but the RBI actively manages INR and FX moves to a single trade-deal probability shift would be very small over 12h. Direction is up (rupee strengthens, USD/INR down) but magnitude is far below threshold and signal is weak."
+    }
+  ],
+  "evidence_used": [
+    "Market question: US-India FTA becoming law before 2027",
+    "Resolution requires an agreement to become law (Senate ratification or Congressional-Executive Agreement) \u2014 a slow, high-bar process",
+    "Most liquid proxies for India exposure are INDA (equity) and USD/INR (FX)"
+  ],
+  "uncertainty_notes": [
+    "FTAs becoming law are multi-month/year processes; even a genuine information leak implies long lead time, muting any 12h asset reaction.",
+    "Prediction-market probability moves on thin volume can be noise rather than information.",
+    "India-specific equity/FX moves are easily swamped by broad EM beta, dollar, and risk sentiment."
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of a US-India free trade agreement would be mildly bullish for Indian equities (INDA) and modestly supportive of the rupee, reflecting improved export access and sentiment. But because an FTA 'becoming law' is a slow legislative process and the proxies carry heavy EM/dollar beta, the plausible 12h asset moves are small and below the 700bps tradable threshold. This is a weak, low-confidence mapping best treated as research, not a trade.",
+    "key_assumptions": [
+      "A probability spike reflects new information about trade-deal progress rather than noise.",
+      "INDA and USD/INR are the cleanest liquid proxies for India trade exposure.",
+      "Public markets react slowly to incremental trade-policy progress."
+    ],
+    "failure_modes": [
+      "The probability move is thin-volume noise with no underlying information.",
+      "The news is already public and priced, so no residual asset move.",
+      "The event horizon (law by end-2026) is too distant to move 12h asset prices meaningfully.",
+      "INDA/INR moves are dominated by EM beta and dollar, masking any India-specific signal.",
+      "Direction could reverse if a 'deal' implies concessions that hurt specific Indian sectors (e.g., agriculture, pharma)."
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

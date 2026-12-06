@@ -1,0 +1,99 @@
+{
+  "card_id": "665738_20261206T162550Z",
+  "card_version": "v1",
+  "card_hash": "a7da3c8bfc778d58733992aace38e4c0efbc543489c50338ee7accea516741b7",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-06T16:25:50Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665738",
+    "market_slug": "ahmed-al-sharaa-out-as-leader-of-syria-before-2027",
+    "market_name": "Ahmed al-Sharaa out as leader of Syria by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/ahmed-al-sharaa-out-as-leader-of-syria-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Ahmed al-Sharaa out as leader of Syria by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Crude oil risk premium",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.22,
+      "confidence_interval_bps": [
+        -150.0,
+        500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the Polymarket move is accompanied by any credible wire headlines (Reuters/AP) on Syrian government or coup chatter; confirm crude futures (CL) tick reaction.",
+        "1h": "Compare Brent vs WTI spread and gold move to gauge whether a genuine geopolitical risk bid is forming or it's idiosyncratic noise.",
+        "2h": "Reassess if oil has held any premium; fade if no corroborating news surfaced.",
+        "6h": "Review regional equity/FX (TUR, ILS) for confirmation of a Levant risk theme.",
+        "12h": "Mark whether oil retained the premium into the window close; log as weak/no signal if reverted."
+      },
+      "reasoning": "A sharp rise in the implied probability that al-Sharaa is removed would signal renewed instability in Syria and the broader Levant. Markets price Middle East political shocks partly through an oil risk premium. However, Syria is a negligible oil producer and is not a major transit chokepoint, so any spillover to crude is indirect \u2014 via contagion fears, Turkish/Iranian/Israeli involvement, and general regional-conflict premium. The expected magnitude is small and well below the 700bps tradable threshold."
+    },
+    {
+      "asset": "Turkey equity risk",
+      "ticker": "TUR",
+      "tradable_instrument_name": "iShares MSCI Turkey ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -150.0,
+      "confidence": 0.2,
+      "confidence_interval_bps": [
+        -500.0,
+        200.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm the prob move and look for any Syria-Turkey border or Ankara statements.",
+        "1h": "Check USDTRY and TUR premarket/intraday for directional confirmation.",
+        "2h": "Separate Syria-driven move from any Turkish domestic data/CBRT news.",
+        "6h": "Reassess if TUR weakness persists alongside regional risk-off.",
+        "12h": "Log final move; treat as weak proxy if dominated by idiosyncratic Turkish factors."
+      },
+      "reasoning": "Turkey is the principal external backer of the post-Assad Syrian government led by al-Sharaa. A sudden collapse or removal of al-Sharaa would threaten Ankara's strategic investment, raise refugee-flow and border-security fears, and inject political risk into Turkish assets. TUR is the most liquid proxy for Turkish exposure. The link is real but second-order and easily swamped by domestic Turkish macro (lira policy, inflation), so confidence and magnitude are low."
+    }
+  ],
+  "evidence_used": [
+    "Market resolves Yes on al-Sharaa's removal/resignation/detention as Syrian leader",
+    "Syria is a minor oil producer and not a major transit chokepoint",
+    "Turkey is the main external backer of the post-Assad Syrian transitional government",
+    "Regional conflict shocks historically transmit to oil via a risk premium and to proxy EM equities"
+  ],
+  "uncertainty_notes": [
+    "Syria has no directly tradable local assets; all proxies are indirect",
+    "Expected magnitudes are far below the 700bps tradable threshold",
+    "A probability spike may reflect rumor/noise rather than leaked fact",
+    "Oil and TUR are dominated by unrelated macro drivers on most days"
+  ],
+  "llm_justification": {
+    "summary": "The market tracks the political survival of Syria's leader al-Sharaa. A sharp rise in removal odds would signal renewed Levant instability, which transmits weakly to global markets via an oil risk premium (slightly up) and Turkish asset risk (slightly down), since Ankara backs the current Syrian government. Both links are second-order; Syria is a negligible oil producer and has no local tradable instruments. Expected moves are small, well below the tradable threshold, and confidence is low \u2014 this is a noisy, weak-proxy mapping.",
+    "key_assumptions": [
+      "A material prob move reflects genuine escalation of instability, not noise",
+      "Oil carries a modest Middle East risk premium on regional political shocks",
+      "Turkey's strategic stake in Syria makes TUR sensitive to Syrian leadership risk"
+    ],
+    "failure_modes": [
+      "The probability move is driven by unverified rumor and reverses within hours",
+      "Any instability may already be public, so no fresh information to trade",
+      "Syria's negligible oil/export footprint means crude barely reacts",
+      "TUR and oil are swamped by domestic/macro drivers, washing out the Syria signal",
+      "Direction could invert if al-Sharaa's exit is read as orderly/stabilizing rather than chaotic"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}
