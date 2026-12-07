@@ -1,5 +1,18 @@
 [
   {
+    "market_name": "Will a new country join the Abraham Accords before 2027?",
+    "market_id": "665427",
+    "anomaly_trigger_time_utc": "2026-12-07T04:00:00Z",
+    "lookback_hours": 48.0,
+    "public_information_score": 0.0,
+    "residual_anomaly_score": 97.1,
+    "information_state": "none",
+    "evidence": [],
+    "uncertainty_note": "News source unavailable; no coverage could be checked, move left UNEXPLAINED. No relevant pre-trigger coverage found \u2014 this is weak evidence (retrieval may be incomplete), not proof the move was non-public.",
+    "mode": "live",
+    "news_source_status": "unavailable"
+  },
+  {
     "market_name": "Netanyahu out by end of 2026?",
     "market_id": "567688",
     "anomaly_trigger_time_utc": "2026-11-26T17:00:00Z",
@@ -55,83 +68,5 @@
     "mode": "live",
     "news_source_status": "ok",
     "reused_from_run_id": "20261128T161352Z"
-  },
-  {
-    "market_name": "Will Pete Hegseth leave the Trump administration before 2027?",
-    "market_id": "666659",
-    "anomaly_trigger_time_utc": "2026-12-03T03:00:00Z",
-    "lookback_hours": 48.0,
-    "public_information_score": 3.0,
-    "residual_anomaly_score": 91.7,
-    "information_state": "none",
-    "evidence": [
-      {
-        "snippet": "US appeals court allows Fort Hood gunman Nidal Hasan execution to proceed , reversing judge order",
-        "source": "wzzm13.com",
-        "url": "https://www.wzzm13.com/article/news/nation-world/us-appeals-court-allows-fort-hood-gunman-nidal-hasans-execution-to-proceed/507-91ee70ea-a7a5-410c-bbfb-72eba48634b9",
-        "published_time_utc": "2026-12-03T02:30:00Z",
-        "information_state": "none"
-      },
-      {
-        "snippet": "US appeals court allows Fort Hood gunman Nidal Hasan execution to proceed , reversing judge order",
-        "source": "cbs8.com",
-        "url": "https://www.cbs8.com/article/news/nation-world/us-appeals-court-allows-fort-hood-gunman-nidal-hasans-execution-to-proceed/507-91ee70ea-a7a5-410c-bbfb-72eba48634b9",
-        "published_time_utc": "2026-12-03T02:30:00Z",
-        "information_state": "none"
-      },
-      {
-        "snippet": "US appeals court allows Fort Hood gunman Nidal Hasan execution to proceed , reversing judge order",
-        "source": "wltx.com",
-        "url": "https://www.wltx.com/article/news/nation-world/us-appeals-court-allows-fort-hood-gunman-nidal-hasans-execution-to-proceed/507-91ee70ea-a7a5-410c-bbfb-72eba48634b9",
-        "published_time_utc": "2026-12-03T02:30:00Z",
-        "information_state": "none"
-      },
-      {
-        "snippet": "US appeals court allows Fort Hood gunman Nidal Hasan execution to proceed , reversing judge order",
-        "source": "wbir.com",
-        "url": "https://www.wbir.com/article/news/nation-world/us-appeals-court-allows-fort-hood-gunman-nidal-hasans-execution-to-proceed/507-91ee70ea-a7a5-410c-bbfb-72eba48634b9",
-        "published_time_utc": "2026-12-03T02:30:00Z",
-        "information_state": "none"
-      },
-      {
-        "snippet": "US appeals court allows Fort Hood gunman Nidal Hasan execution to proceed , reversing judge order",
-        "source": "firstcoastnews.com",
-        "url": "https://www.firstcoastnews.com/article/news/nation-world/us-appeals-court-allows-fort-hood-gunman-nidal-hasans-execution-to-proceed/507-91ee70ea-a7a5-410c-bbfb-72eba48634b9",
-        "published_time_utc": "2026-12-03T02:30:00Z",
-        "information_state": "none"
-      },
-      {
-        "snippet": "US appeals court allows Fort Hood gunman Nidal Hasan execution to proceed , reversing judge order",
-        "source": "10tv.com",
-        "url": "https://www.10tv.com/article/news/nation-world/us-appeals-court-allows-fort-hood-gunman-nidal-hasans-execution-to-proceed/507-91ee70ea-a7a5-410c-bbfb-72eba48634b9",
-        "published_time_utc": "2026-12-03T02:30:00Z",
-        "information_state": "none"
-      }
-    ],
-    "uncertainty_note": "All six provided articles are duplicates about a Fort Hood execution ruling and are unrelated to Pete Hegseth's status in the administration; the true driver (likely a scandal, report, or rumor about Hegseth) is absent here and may be a retrieval gap rather than genuine absence of coverage.",
-    "mode": "live",
-    "news_source_status": "ok"
-  },
-  {
-    "market_name": "Will a new country join the Abraham Accords before 2027?",
-    "market_id": "665427",
-    "anomaly_trigger_time_utc": "2026-12-04T12:00:00Z",
-    "lookback_hours": 48.0,
-    "public_information_score": 0.0,
-    "residual_anomaly_score": 93.1,
-    "information_state": "none",
-    "evidence": [
-      {
-        "snippet": "o\u00f9 sont les neiges dantan ? | Your Democracy",
-        "source": "yourdemocracy.net.au",
-        "url": "https://www.yourdemocracy.net.au/drupal/node/62073",
-        "published_time_utc": "2026-12-03T02:30:00Z",
-        "information_state": "none"
-      }
-    ],
-    "uncertainty_note": "The single provided article is unrelated to the Abraham Accords; absence of relevant coverage here likely reflects a retrieval gap rather than genuine absence of news driving this ~10-point jump.",
-    "mode": "live",
-    "news_source_status": "ok",
-    "reused_from_run_id": "20261204T160058Z"
   }
 ]

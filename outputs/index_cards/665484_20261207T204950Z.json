@@ -1,0 +1,99 @@
+{
+  "card_id": "665484_20261207T204950Z",
+  "card_version": "v1",
+  "card_hash": "ae2f182bc5cd6deacbdfb5b80ad355b402a2df818a1332642af568a0ffaab9e1",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-07T20:49:50Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665484",
+    "market_slug": "israel-x-turkey-military-clash-before-2027",
+    "market_name": "Israel x Turkey military clash before 2027?",
+    "market_url": "https://polymarket.com/market/israel-x-turkey-military-clash-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Israel x Turkey military clash before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Turkey equity risk",
+      "ticker": "TUR",
+      "tradable_instrument_name": "iShares MSCI Turkey ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -650.0,
+      "confidence": 0.38,
+      "confidence_interval_bps": [
+        -1500.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the Polymarket probability jump coincides with any wire headlines (Reuters/AP) on Israel-Turkey incidents in Syria/Med; confirm TUR/lira pre-market or intraday reaction.",
+        "1h": "Compare TUR move vs broad EM ETF (EEM) to isolate Turkey-specific risk; watch USD/TRY for corroboration.",
+        "2h": "Assess whether escalation chatter is spreading to defense names and oil; recheck if the probability move held or reverted.",
+        "6h": "Reassess for official statements (Israeli/Turkish MoD, denials); fade position if no corroborating public confirmation emerged.",
+        "12h": "Evaluate whether TUR net move exceeded 700bps and whether narrative became public; log outcome vs prediction."
+      },
+      "reasoning": "A sharp rise in the implied probability of a direct Israel-Turkey military clash signals acute geopolitical escalation risk concentrated on Turkey. Turkish risk assets (equities via TUR, and the lira) are the most directly exposed liquid proxies: war risk premia, capital-flight fears, and NATO/regional contagion worries would pressure Turkish equities and FX. TUR is the cleanest broadly-traded instrument; a genuine escalation of this magnitude could drive a 5-15% drawdown, but absent confirming news the move is muted and noisy."
+    },
+    {
+      "asset": "Gold (safe-haven)",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "commodity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -80.0,
+        500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check gold spot/GLD against DXY and US yields to see if any bid is conflict-driven rather than macro.",
+        "1h": "Watch oil (Brent/USO) as a cross-check on Middle East risk pricing.",
+        "2h": "Reassess whether safe-haven flows persist or fade with no public escalation.",
+        "6h": "Check for VIX/haven corroboration; de-emphasize if gold flat.",
+        "12h": "Log gold net move vs prediction and whether driven by conflict narrative."
+      },
+      "reasoning": "Escalation between two significant regional militaries would modestly boost safe-haven demand. Gold is a highly liquid, broadly-traded hedge that tends to catch a bid on Middle East conflict risk. However, the sensitivity to a single bilateral-clash probability shift is weak and easily dominated by rates/dollar moves, so the expected magnitude is small and well below the tradable threshold."
+    }
+  ],
+  "evidence_used": [
+    "Market question implies a low-base-rate tail event: direct Israel-Turkey military engagement by end-2026",
+    "Turkey and Israel both have significant militaries with friction points in Syria and the Eastern Mediterranean",
+    "Most liquid Turkey-specific proxy is TUR ETF; USD/TRY is the FX proxy",
+    "Gold/oil are standard Middle East escalation hedges"
+  ],
+  "uncertainty_notes": [
+    "Prediction markets for multi-year tail events are thin and noisy; a probability move may reflect speculation, not leaked information",
+    "Turkish asset moves are often dominated by domestic monetary policy and lira dynamics, diluting the geopolitical signal",
+    "If an incident were already public, asset prices would have moved first and the market would be lagging, not leading",
+    "Direction and magnitude depend heavily on whether a real military incident is imminent vs mere elevated tension"
+  ],
+  "llm_justification": {
+    "summary": "The market prices the tail risk of a direct Israel-Turkey military clash. A sharp increase in that implied probability would most directly pressure Turkey-specific risk assets (TUR ETF and the lira) via war-risk premia and capital-flight fears, with a secondary, weaker safe-haven bid for gold. Both mappings are modest and noisy: TUR is the strongest proxy but only reaches the 700bps tradable threshold on genuine escalation, while gold's sensitivity is small. Treat the market as a noisy sensor requiring public corroboration.",
+    "key_assumptions": [
+      "A sharp probability move reflects rising genuine escalation risk rather than pure speculation",
+      "TUR and USD/TRY are the most exposed liquid proxies to Turkey-centered conflict risk",
+      "Safe-haven flows to gold accompany Middle East escalation but weakly for a bilateral clash"
+    ],
+    "failure_modes": [
+      "The probability move is noise/thin liquidity and reverts with no asset impact",
+      "Any real incident is already public, so assets have already repriced and the market lags",
+      "Turkish asset moves are driven by domestic rates/lira factors, making TUR a weak proxy for this specific risk",
+      "Escalation fears prove transient (warning shots, airspace incidents excluded by resolution), producing a quick reversal",
+      "Gold move dominated by dollar/yield dynamics unrelated to the conflict"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "card_id": "665473_20261207T204950Z",
+  "card_version": "v1",
+  "card_hash": "eecd90199f8a8a48ea0cf8867edca6e6be5a8c472e16ffafb14c08b03b3e102e",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-07T20:49:50Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665473",
+    "market_slug": "will-lebanon-join-the-abraham-accords-before-2027",
+    "market_name": "Will Lebanon join the Abraham Accords before 2027?",
+    "market_url": "https://polymarket.com/market/will-lebanon-join-the-abraham-accords-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Lebanon join the Abraham Accords before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Israeli equities",
+      "ticker": "EIS",
+      "tradable_instrument_name": "iShares MSCI Israel ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.28,
+      "confidence_interval_bps": [
+        -150.0,
+        450.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether EIS/TA-35 futures and USD/ILS show any coincident move; confirm the Polymarket probability shift is real and not thin-liquidity noise.",
+        "1h": "Scan newswires for any Lebanon-Israel diplomatic headlines (Hezbollah disarmament, US-brokered talks) that could explain the probability move.",
+        "2h": "Reassess EIS direction vs broad MSCI EM/world to isolate Israel-specific move from global beta.",
+        "6h": "Check US session Israeli ADRs and ILS for confirmation or fade of the de-escalation read.",
+        "12h": "Evaluate whether any realized move met the 700bps bar; log outcome and whether the market move preceded public news."
+      },
+      "reasoning": "A sharp rise in the implied probability of Lebanon normalizing with Israel would signal regional de-escalation, specifically reduced Israel-Hezbollah conflict risk. That lowers the geopolitical risk premium on Israeli assets and is modestly bullish for Israeli equities. However, Lebanon joining the Accords by 2026 is a low-base-rate, long-dated event, so even a notable probability shift carries weak, slow-moving signal for a 12h window."
+    },
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "commodity",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -60.0,
+      "confidence": 0.18,
+      "confidence_interval_bps": [
+        -300.0,
+        250.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check Brent/WTI for any coincident move and whether broader ME de-escalation narrative is in play.",
+        "1h": "Separate oil move from USD and inventory data; verify no supply-side headline is driving it.",
+        "2h": "Reassess whether risk-premium compression is actually visible in calendar spreads.",
+        "6h": "Review US session oil action and any OPEC/EIA noise overwhelming the signal.",
+        "12h": "Log whether oil moved materially; mark proxy as weak if no clear linkage."
+      },
+      "reasoning": "Middle East de-escalation implied by Lebanon normalization would trim the geopolitical risk premium in oil. But Lebanon is not an oil producer and is peripheral to supply, so the exposure is weak and easily dominated by inventory, OPEC, and demand news. Direction is low-conviction."
+    }
+  ],
+  "evidence_used": [
+    "Market question links Lebanon normalization to the Abraham Accords framework by end-2026",
+    "Region tagged middle_east, topic diplomacy_treaty",
+    "Lebanon-Israel relations are dominated by the Hezbollah conflict, so normalization implies de-escalation",
+    "Most liquid directly-exposed proxy is Israeli equity ETF EIS; oil is a secondary regional risk-premium proxy"
+  ],
+  "uncertainty_notes": [
+    "A long-dated (2026) low-probability market rarely produces large same-day asset moves",
+    "Probability shifts on thin prediction markets are often noise, not information",
+    "12h window is too short for diplomatic-process signals to propagate into prices",
+    "If the move reflects already-public news, no edge remains"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied odds of Lebanon joining the Abraham Accords would most plausibly signal Israel-Lebanon de-escalation, modestly bullish for Israeli equities (EIS) and marginally bearish for oil's risk premium. But this is a long-dated, low-base-rate diplomatic market with weak, slow transmission to liquid assets; neither proxy is likely to clear the 700bps tradable threshold in 12 hours, so both are low-confidence and effectively non-tradable research signals.",
+    "key_assumptions": [
+      "A probability move reflects genuine de-escalation expectations, not market noise",
+      "EIS is the best liquid Israel-specific proxy",
+      "Lebanon normalization implies reduced Hezbollah conflict risk"
+    ],
+    "failure_modes": [
+      "The prediction-market move is thin-liquidity noise with no underlying information",
+      "Any catalyst is already public and priced, leaving no edge",
+      "Israeli equities driven by global beta or unrelated war news, swamping the Lebanon signal",
+      "Oil exposure to Lebanon is essentially nil, making it a weak proxy",
+      "Long-dated 2026 resolution means short-term asset impact is negligible"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "card_id": "560317_20261207T204950Z",
+  "card_version": "v1",
+  "card_hash": "240ec9a03d3d08c5632a7b7319da5bac1aee4cb899e200a7878056e2d2700093",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-07T20:49:50Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "560317",
+    "market_slug": "putin-out-before-2027-346",
+    "market_name": "Putin out as President of Russia by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/putin-out-before-2027-346",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Putin out as President of Russia by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 250.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -400.0,
+        900.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability spike is corroborated by any credible newswire (Reuters/Bloomberg) on Putin health/power; verify Brent and WTI futures reaction and whether move is orderly or a thin-liquidity blip.",
+        "1h": "Compare oil move against broad risk sentiment (S&P futures, DXY) to isolate Russia-specific premium versus macro noise.",
+        "2h": "Reassess whether narrative is 'instability/disruption' (oil up) or 'peace/sanctions-relief' (oil down); adjust directional lean accordingly.",
+        "6h": "Look for official Kremlin denial or confirmation; if market probability mean-reverts with no news, fade the oil premium.",
+        "12h": "Evaluate whether oil held its move; note whether European gas (TTF) and defense names confirmed the geopolitical-risk read."
+      },
+      "reasoning": "A sharp jump in the implied probability of Putin losing power signals acute Russian political instability. Russia is a top-3 global crude producer and a disorderly transition raises the risk of supply disruption, export chaos, or sanctions turbulence, which typically adds a geopolitical risk premium to oil. The direction is genuinely two-sided, though: markets could instead price a leadership change as a path toward de-escalation of the Ukraine war and eventual sanctions relief, which would be bearish for oil. On balance an abrupt destabilizing surprise tends to push oil up first on uncertainty."
+    },
+    {
+      "asset": "Gold (safe haven)",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -250.0,
+        500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm the probability move is backed by real reporting, not a single thin trade; check gold spot and GLD for a haven bid.",
+        "1h": "Cross-check with DXY and Treasury yields to separate haven demand from rate-driven moves.",
+        "2h": "Assess whether the risk-off tone is broadening (equity vol up, VIX) or already reversing.",
+        "6h": "If no corroborating event and probability reverts, expect gold premium to decay.",
+        "12h": "Measure net gold move over window; judge whether geopolitical premium persisted."
+      },
+      "reasoning": "A credible, sudden rise in the odds of a Putin departure implies elevated geopolitical uncertainty around a nuclear-armed state. Gold tends to catch a modest safe-haven bid during acute geopolitical shocks. The effect is small and easily swamped by rate and dollar moves, and if the event is read as de-escalatory the haven bid could fade quickly."
+    }
+  ],
+  "evidence_used": [
+    "Market question implies a step-change in Russian leadership continuity risk",
+    "Russia is a major crude oil and natural gas exporter, linking its stability to energy prices",
+    "Historical pattern: acute geopolitical shocks produce short-lived risk premia in oil and gold",
+    "Sanctions and Ukraine-war dynamics tie Russian political outcomes to Western asset flows"
+  ],
+  "uncertainty_notes": [
+    "Direction of oil is genuinely ambiguous: instability (bullish) vs. de-escalation/sanctions-relief hope (bearish)",
+    "Prediction-market probability moves on this topic are frequently noise, rumor, or thin-liquidity spikes rather than leaked information",
+    "No directly tradable Russian asset proxies available due to sanctions, so linkage runs through global commodities with diluted sensitivity",
+    "A 12h window is too short for most of these macro adjustments unless an actual confirmed event occurs"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability that Putin exits power would signal acute instability in a major energy exporter and nuclear state. The cleanest liquid proxies are crude oil (geopolitical risk premium, likely up but two-sided versus a de-escalation read) and gold (modest safe-haven bid). Both mappings are low-confidence: the moves are second-order, direction is contestable, and prediction-market spikes on this question are often noise. Neither is likely to clear the 700bps tradable threshold absent an actually confirmed event.",
+    "key_assumptions": [
+      "A probability spike reflects a genuine increase in perceived regime-change risk, not a thin-market artifact",
+      "Russian political instability transmits to global markets primarily via energy and haven channels",
+      "Markets initially price abrupt destabilizing surprises as risk-off before resolving the de-escalation question"
+    ],
+    "failure_modes": [
+      "The probability move reverses within hours on a Kremlin denial, unwinding any premium",
+      "The event is read as peace-positive, sending oil down instead of up (wrong sign)",
+      "The underlying move is already public/priced, so assets do not react",
+      "Oil and gold are weak, diluted proxies for Russian political risk and may show no discernible move within 12h",
+      "The prediction-market signal is pure rumor noise with no informational content"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

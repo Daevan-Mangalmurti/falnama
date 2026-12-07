@@ -1,0 +1,97 @@
+{
+  "card_id": "665495_20261207T204950Z",
+  "card_version": "v1",
+  "card_hash": "4847ab960b4db4ff58473034366011f804b82917f48e3dbd5723e34c9060523b",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-07T20:49:50Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665495",
+    "market_slug": "ukraine-joins-nato-before-2027",
+    "market_name": "Ukraine joins NATO before 2027?",
+    "market_url": "https://polymarket.com/market/ukraine-joins-nato-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Ukraine joins NATO before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "European natural gas / energy risk premium",
+      "ticker": "UNG",
+      "tradable_instrument_name": "United States Natural Gas Fund",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -150.0,
+      "confidence": 0.25,
+      "confidence_interval_bps": [
+        -600.0,
+        200.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability move is confirmed by any newswire (ceasefire talks, NATO summit leaks) or is isolated Polymarket noise.",
+        "1h": "Compare TTF/European gas futures and UNG tick; confirm whether energy complex is actually reacting.",
+        "2h": "Reassess whether move persists or mean-reverts; look for official NATO/Kyiv/Moscow denials.",
+        "6h": "Check European session open reaction in gas and EU equities for confirmation.",
+        "12h": "Evaluate whether the signal decayed; close research card with realized move vs expectation."
+      },
+      "reasoning": "A sharp rise in the implied probability of Ukraine joining NATO would most plausibly be read as a proxy for a broader settlement/ceasefire path, since full membership is only conceivable after the war ends. A credible peace/settlement signal would compress Europe's energy risk premium, pressuring gas prices. UNG is a US gas proxy, only loosely tied to European TTF, so exposure is weak."
+    },
+    {
+      "asset": "European equities (Germany)",
+      "ticker": "EWG",
+      "tradable_instrument_name": "iShares MSCI Germany ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.22,
+      "confidence_interval_bps": [
+        -250.0,
+        500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Verify whether any credible catalyst accompanies the odds move versus thin-market noise.",
+        "1h": "Check DAX futures and EUR/USD for corroborating risk-on tone.",
+        "2h": "Look for official statements that would confirm or kill the peace interpretation.",
+        "6h": "Reassess at European open whether equities priced de-escalation.",
+        "12h": "Close out: compare realized EWG move to thesis and note whether signal was spurious."
+      },
+      "reasoning": "If a sharp jump in NATO-membership odds reflects de-escalation/settlement expectations, European risk assets most exposed to the war's energy and trade drag (German exporters) would rally. The link is indirect and contingent on the market reading it as peace rather than escalation, so confidence is low and magnitude modest."
+    }
+  ],
+  "evidence_used": [
+    "Market question on Ukraine full NATO membership before 2027",
+    "Full membership is realistically only possible post-settlement, making the market a de-escalation proxy",
+    "Known transmission channels: war de-escalation lowers European energy premium and boosts EU risk assets"
+  ],
+  "uncertainty_notes": [
+    "Base rate of Ukraine joining NATO by 2026 is extremely low; any probability move is off a tiny base and dominated by noise.",
+    "Direction of asset response depends on whether a move is interpreted as peace (risk-on, gas down) or escalation/geopolitical tension (risk-off, gas up) \u2014 ambiguous.",
+    "Polymarket liquidity on this question is thin, so implied-probability jumps may not carry real information."
+  ],
+  "llm_justification": {
+    "summary": "The 'Ukraine joins NATO before 2027' market is effectively a low-probability proxy for an eventual war settlement, since membership is only plausible after hostilities end. A sharp upward move in odds would most coherently signal de-escalation, implying lower European energy risk premium (gas down) and modestly higher European equities. But the mapping is weak, contingent on interpretation, and built on a tiny base rate, so confidence is low and neither leg clears the 700bps tradable threshold.",
+    "key_assumptions": [
+      "A rise in membership odds is read by markets as settlement/de-escalation rather than NATO-Russia escalation.",
+      "Chosen ETFs are at least loosely exposed to the Ukraine war risk premium.",
+      "Any odds move reflects some information rather than pure thin-market noise."
+    ],
+    "failure_modes": [
+      "The probability move is pure Polymarket noise with no public-market information content.",
+      "Markets interpret rising NATO-accession odds as escalation (Russia reaction), reversing the sign to risk-off.",
+      "UNG is a US gas proxy only weakly linked to European TTF, the actual war-sensitive contract.",
+      "The underlying scenario is already widely regarded as near-impossible, so assets simply do not react.",
+      "Move reverses within the 12h window as officials deny any accession path."
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

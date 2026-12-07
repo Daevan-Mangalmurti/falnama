@@ -1,0 +1,97 @@
+{
+  "card_id": "665427_20261207T204950Z",
+  "card_version": "v1",
+  "card_hash": "29583aeb8d047a6d5dd06dc29b9a7f5358218941c9a330ea8b706a6c4aa3d2aa",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-07T20:49:50Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665427",
+    "market_slug": "will-a-new-country-join-the-abraham-accords-before-2027",
+    "market_name": "Will a new country join the Abraham Accords before 2027?",
+    "market_url": "https://polymarket.com/market/will-a-new-country-join-the-abraham-accords-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will a new country join the Abraham Accords before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Israel equity (MSCI Israel ETF)",
+      "ticker": "EIS",
+      "tradable_instrument_name": "iShares MSCI Israel ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.28,
+      "confidence_interval_bps": [
+        -150.0,
+        500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether any credible diplomatic headline (Saudi-Israel, US brokering) is circulating that could explain a probability jump; confirm EIS premarket/intraday direction.",
+        "1h": "Compare EIS move to broad EM and US equity beta to isolate idiosyncratic normalization premium versus market noise.",
+        "2h": "Scan official government statements and wire reporting for confirmation; reassess if the move is purely speculative.",
+        "6h": "Re-evaluate whether oil and regional FX corroborate a de-escalation narrative; fade if no news surfaces.",
+        "12h": "Mark final return, log whether the probability move preceded any public diplomatic signal or was noise."
+      },
+      "reasoning": "A sharp upward move in the implied probability that a new country (most plausibly Saudi Arabia) joins the Abraham Accords would signal progress toward regional normalization and reduced geopolitical risk premium, which is broadly supportive of Israeli equities. However, the market's deadline is end-2026, so a probability shift is a long-horizon signal that maps weakly to any 12h asset move; the proxy exposure is diffuse and dominated by global/tech flows."
+    },
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "commodity",
+      "expected_direction": "unclear",
+      "expected_return_12h_bps": -40.0,
+      "confidence": 0.18,
+      "confidence_interval_bps": [
+        -300.0,
+        250.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check if any Saudi/Gulf-specific diplomatic headline coincides; note crude intraday direction and OPEC news.",
+        "1h": "Separate any oil move from inventory/EIA/macro drivers.",
+        "2h": "Confirm no supply-side news dominates; otherwise discard mapping.",
+        "6h": "Reassess risk-premium narrative versus fundamentals.",
+        "12h": "Log final return and whether diplomacy had any detectable effect."
+      },
+      "reasoning": "Regional normalization (e.g., Saudi-Israel) could marginally lower Middle East risk premium in oil, pressuring prices slightly. But crude is driven overwhelmingly by OPEC+ supply, demand data, and broader macro \u2014 a long-dated diplomatic probability shift is an extremely weak driver over 12h. Direction is genuinely unclear."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns a new country joining the Abraham Accords by end-2026, most plausibly Saudi Arabia given current diplomacy",
+    "Israeli equities and regional risk premia are the most direct liquid channels for normalization news",
+    "12h prediction window against a 2026 resolution deadline implies weak time-mapping"
+  ],
+  "uncertainty_notes": [
+    "A long-dated diplomatic deadline maps poorly to short 12h asset windows",
+    "Proxy (EIS) is dominated by global tech/EM beta, diluting idiosyncratic signal",
+    "Normalization progress is often gradual and leaked over weeks, not a single tradable event"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of a new Abraham Accords member (likely Saudi Arabia) would modestly favor Israeli equities (EIS) and slightly pressure oil risk premium, but both mappings are weak given the end-2026 deadline versus a 12h window and diffuse proxy exposure. Neither reaches the 700bps tradable threshold; confidence is low and direction partly unclear.",
+    "key_assumptions": [
+      "The leading candidate is a major regional player (Saudi Arabia) whose normalization carries real market weight",
+      "A probability move reflects genuine diplomatic developments rather than speculative repricing",
+      "Israeli equities are the cleanest liquid proxy for normalization sentiment"
+    ],
+    "failure_modes": [
+      "The probability move is speculative noise on a distant 2026 deadline with no near-term catalyst",
+      "Any normalization progress is already public/priced, so no asset reaction",
+      "EIS is driven by global factors, swamping the diplomatic signal",
+      "Oil direction reverses on supply/macro news unrelated to diplomacy",
+      "The joining country is small/low-impact, producing negligible market effect"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}
