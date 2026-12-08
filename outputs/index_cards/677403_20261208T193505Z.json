@@ -1,0 +1,98 @@
+{
+  "card_id": "677403_20261208T193505Z",
+  "card_version": "v1",
+  "card_hash": "b24ea2b2b27f02ab7984730c52abc2a8fc25c2cda9a545de60a94d4524bc2d89",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-08T19:35:05Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "677403",
+    "market_slug": "us-recognizes-russian-sovereignty-over-ukraine-before-2027",
+    "market_name": "US recognizes Russian sovereignty over Ukraine by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/us-recognizes-russian-sovereignty-over-ukraine-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "US recognizes Russian sovereignty over Ukraine by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "European defense equities",
+      "ticker": "EUAD",
+      "tradable_instrument_name": "Select STOXX Europe Aerospace & Defense ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -250.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -800.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability move coincides with a Trump/State Dept headline on Ukraine negotiations; if no news, treat as noise.",
+        "1h": "Compare EUAD move vs broad European index (SX5E) to isolate defense-specific repricing vs market beta.",
+        "2h": "Watch Rheinmetall and BAE individually for confirmation; check Ukraine ceasefire wire flow.",
+        "6h": "Reassess whether the prediction-market shift holds or mean-reverts; defense moves on long-dated political odds usually fade.",
+        "12h": "Mark final return; evaluate whether defense underperformance persisted or reversed as headline risk recedes."
+      },
+      "reasoning": "A sharp rise in the implied probability that the US formally recognizes Russian sovereignty over Ukrainian territory would be a strong de-escalation / peace-settlement signal. US recognition would imply a negotiated end to the conflict and reduced long-run European rearmament urgency, which typically pressures defense names that have rallied on sustained war spending. European defense (Rheinmetall, BAE, Leonardo via EUAD) is the most war-sensitive liquid basket."
+    },
+    {
+      "asset": "European natural gas / energy risk premium",
+      "ticker": "BOIL",
+      "tradable_instrument_name": "ProShares Ultra Bloomberg Natural Gas (proxy for gas risk)",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -150.0,
+      "confidence": 0.2,
+      "confidence_interval_bps": [
+        -700.0,
+        300.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm the probability move is settlement-driven, not sanctions-tightening driven (which would push gas up).",
+        "1h": "Check TTF front-month futures if accessible; US gas proxy is a poor stand-in.",
+        "2h": "Look for sanctions-relief or pipeline-restart headlines.",
+        "6h": "Reassess; gas is driven more by weather/storage than Ukraine odds on intraday basis.",
+        "12h": "Mark result and note weak proxy linkage."
+      },
+      "reasoning": "Recognition of Russian territory would be a step toward settlement and potential easing of the Russia-Europe energy standoff, lowering the geopolitical risk premium in European gas. US proxies are imperfect (TTF is the cleaner exposure, not US Henry Hub), so this is a weak transmission."
+    }
+  ],
+  "evidence_used": [
+    "Market question implies US formal recognition of Russian-held Ukrainian territory, a major de-escalation marker",
+    "Long-dated resolution horizon (Dec 31 2026) means intraday probability shifts are low-information for near-term asset moves",
+    "Defense and European energy are the most conflict-sensitive liquid proxies",
+    "Historical pattern: war-risk de-escalation pressures defense and geopolitical energy premia"
+  ],
+  "uncertainty_notes": [
+    "Horizon mismatch: a 2026 resolution market maps poorly onto a 12h asset window",
+    "700bps threshold is unlikely to be met by diversified ETFs on a political-odds shift absent a confirmed hard-news catalyst",
+    "Direction could invert: recognition talk could coincide with escalation/sanctions news that lifts defense and gas",
+    "US-listed proxies only loosely track the true exposures (TTF gas, Ukrainian/Russian assets)"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the odds that the US recognizes Russian sovereignty over Ukrainian territory would signal conflict de-escalation, implying downward pressure on war-levered European defense equities and the European gas geopolitical risk premium. However, the 2026 horizon, weak US-listed proxies, and the demanding 700bps threshold make this a low-confidence, likely non-tradable mapping over a 12h window. Treat the prediction market as a noisy sensor; require a confirming news catalyst before weighting the signal.",
+    "key_assumptions": [
+      "A probability spike reflects genuine settlement/recognition news rather than noise",
+      "Recognition is read by markets as de-escalation, not as a prelude to wider conflict",
+      "Defense and energy risk premia respond to Ukraine-settlement signals intraday"
+    ],
+    "failure_modes": [
+      "Move was already public (peace-talk headlines priced in) so no fresh asset reaction",
+      "Signal reverses as the long-dated market is illiquid and mean-reverts",
+      "Proxy is weakly exposed: EUAD/BOIL driven by other factors, swamping the geopolitical signal",
+      "Opposite sign: recognition tied to a coerced deal could raise European security fears and lift defense"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

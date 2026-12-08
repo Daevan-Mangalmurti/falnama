@@ -1,0 +1,100 @@
+{
+  "card_id": "559651_20261208T193505Z",
+  "card_version": "v1",
+  "card_hash": "3a79e5b67dd84b35da61428d5d9e194ff65226bf3ecefbf4e52e7564a5ffeb21",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-08T19:35:05Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "559651",
+    "market_slug": "xi-jinping-out-before-2027",
+    "market_name": "Xi Jinping out before 2027?",
+    "market_url": "https://polymarket.com/market/xi-jinping-out-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Xi Jinping out before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "China large-cap equities",
+      "ticker": "FXI",
+      "tradable_instrument_name": "iShares China Large-Cap ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -500.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -1500.0,
+        300.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability spike is corroborated by any wire (Reuters/Bloomberg/AP) reporting on Xi; distinguish rumor from substantive news. Watch FXI/KWEB pre-market and USD/CNH tape for confirmation.",
+        "1h": "Assess whether offshore CNH is weakening in tandem and whether Hang Seng futures are gapping down; if no corroboration, treat as noise and fade conviction.",
+        "2h": "Re-evaluate if official Chinese state media (Xinhua) or MOFA has made any statement; silence vs denial matters. Check if the Polymarket move held or reversed.",
+        "6h": "Review whether Asian cash session (if open) confirmed the direction; gauge breadth across A-shares vs offshore and any PBoC/stabilization signals.",
+        "12h": "Close the window: compare realized FXI move vs forecast, note whether the signal was already public (news-driven) or a genuine leak, and whether direction matched."
+      },
+      "reasoning": "A sharp rise in the implied probability of Xi being removed before 2027 would signal acute political instability at the top of the CCP. Sudden, disorderly leadership change in a single-party state is a textbook risk-off catalyst for Chinese assets: capital flight, policy uncertainty, and succession ambiguity typically compress valuations in offshore China equity proxies like FXI/KWEB. The move would most likely materialize overnight on consensus reporting. Direction is leaning down but genuinely two-sided because some investors could interpret a less-centralized leadership as reform-positive over the long run."
+    },
+    {
+      "asset": "Chinese yuan (offshore)",
+      "ticker": "CNH",
+      "tradable_instrument_name": "USD/CNH (offshore yuan)",
+      "asset_class": "fx_proxy",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -200.0,
+      "confidence": 0.35,
+      "confidence_interval_bps": [
+        -700.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Watch USD/CNH spot and 1-week implied vol for a spike; confirm against any corroborating Xi reporting.",
+        "1h": "Check whether the PBoC daily fix (if during Asian hours) signals intervention intent; divergence from spot matters.",
+        "2h": "Reassess outflow proxies \u2014 Hong Kong Stock Connect flows, gold in CNY \u2014 for confirming stress.",
+        "6h": "Gauge whether CNH weakness persisted or the PBoC smoothed it; update view on whether this is a durable repricing.",
+        "12h": "Close window: compare realized USD/CNH move to forecast and note whether FX and equity signals were consistent or contradictory."
+      },
+      "reasoning": "Political instability at the CCP apex would pressure the yuan via capital-outflow risk and uncertainty premium, pushing USD/CNH higher (yuan weaker). FX is more liquid and less likely to hit the circuit-breaker-style limits of mainland markets, so offshore CNH is a cleaner real-time sensor. Magnitude is modest because the PBoC actively manages the fix and would lean against disorderly depreciation, capping the move well below the 700bps tradable threshold."
+    }
+  ],
+  "evidence_used": [
+    "Market question implies a sharp move in the probability of Xi Jinping losing power before 2027",
+    "Single-party political-succession shocks historically drive risk-off moves in Chinese equity and FX proxies",
+    "Offshore instruments (FXI, USD/CNH) are the most liquid, real-time sensors for China political risk",
+    "PBoC's known tendency to manage the yuan and dampen disorderly depreciation"
+  ],
+  "uncertainty_notes": [
+    "Direction is genuinely two-sided: markets could read reduced authoritarian centralization as long-run reform-positive",
+    "Base rate of Xi actually being removed is extremely low; most probability moves are rumor/noise, not leaks",
+    "If the move is already driven by public reporting, the asset repricing may already be complete, leaving no edge",
+    "PBoC intervention and mainland circuit breakers blunt magnitude and timing of any move"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability that Xi Jinping is removed before 2027 would most plausibly signal acute CCP political instability, which maps to risk-off pressure on liquid offshore China proxies: China large-cap equities (FXI) lower and the offshore yuan weaker (USD/CNH higher). Both mappings are low-confidence and two-sided \u2014 the yuan move is likely below the tradable threshold due to PBoC management, and equities could even rally on reform hopes \u2014 so this is flagged as a weak, skeptical signal rather than a conviction trade.",
+    "key_assumptions": [
+      "A probability spike reflects genuine instability signal rather than pure noise",
+      "Investors treat sudden Chinese leadership change as risk-off in the near term",
+      "Offshore proxies remain liquid and tradeable during the window",
+      "PBoC caps but does not fully reverse yuan weakness"
+    ],
+    "failure_modes": [
+      "The probability move reverses quickly as a false rumor, and China assets snap back",
+      "The news is already public and fully priced before the 12h window, giving no edge",
+      "Markets interpret Xi's exit as bullish (reform/de-risking), flipping the sign on FXI",
+      "Proxy exposure is weak: FXI/CNH may be dominated by unrelated US rates, trade-policy, or global macro flows over the 12h window",
+      "PBoC intervention neutralizes the yuan signal entirely, leaving no measurable move"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

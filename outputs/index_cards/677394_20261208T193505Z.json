@@ -1,0 +1,101 @@
+{
+  "card_id": "677394_20261208T193505Z",
+  "card_version": "v1",
+  "card_hash": "b782d68bdc83d9ea3cb9bea89c946a1abb5df7bf04ba2a2442395e75f320a3df",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-08T19:35:05Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "677394",
+    "market_slug": "modi-out-before-2027",
+    "market_name": "Modi out by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/modi-out-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Modi out by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "India equity (large-cap ETF)",
+      "ticker": "INDA",
+      "tradable_instrument_name": "iShares MSCI India ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -250.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -900.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability jump coincides with a concrete news catalyst (health, legal, coalition collapse) or is thin-liquidity noise; watch INDA/INDY ADR-style proxies and USD/INR NDF ticks.",
+        "1h": "Confirm credible reporting (Reuters/PTI) corroborates any resignation/removal narrative; if none, fade the signal as noise.",
+        "2h": "Reassess INDA move vs broad EM (EEM) to isolate India-specific risk premium from global beta.",
+        "6h": "Check Nifty futures / overnight India session and INR for follow-through; update direction if political story is confirmed or denied.",
+        "12h": "Mark final INDA return vs entry; evaluate whether the prediction-market move led or lagged public reporting and whether magnitude cleared the 700bps threshold."
+      },
+      "reasoning": "A sharp jump in the implied probability that Modi exits office would signal political instability/policy discontinuity in India. Modi/BJP are viewed by markets as reform- and capex-friendly; an unexpected leadership vacuum would raise an equity risk premium, pressuring Indian large-cap equities. The size depends entirely on magnitude of the probability move \u2014 a routine drift means near-zero impact; a credible resignation/health/removal shock could drive a multi-percent gap down. Base case is a modest risk-off move well short of the 700bps tradable bar."
+    },
+    {
+      "asset": "Indian rupee (weakness)",
+      "ticker": "INR=X",
+      "tradable_instrument_name": "USD/INR spot (rupee proxy)",
+      "asset_class": "fx_proxy",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -120.0,
+      "confidence": 0.38,
+      "confidence_interval_bps": [
+        -500.0,
+        80.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Observe USD/INR NDF and offshore liquidity for any outsized bid for dollars; confirm whether move tracks a real catalyst.",
+        "1h": "Check whether RBI intervention chatter is capping the move; compare to DXY to strip global USD strength.",
+        "2h": "Reassess INR vs EM FX basket to isolate India-specific stress.",
+        "6h": "Review onshore session open and any official government/PMO statements denying or confirming the story.",
+        "12h": "Mark USD/INR change; judge if prediction-market signal preceded public confirmation and whether magnitude was material."
+      },
+      "reasoning": "Political-leadership uncertainty typically triggers capital-outflow fears and a weaker rupee (USD/INR up). The RBI actively manages INR, dampening volatility, so moves are usually contained and far below a 700bps 12h swing absent a genuine crisis. This is a directional tilt (rupee down) rather than a high-conviction tradable signal."
+    }
+  ],
+  "evidence_used": [
+    "Market resolves Yes on Modi resignation/removal/detention before end-2026",
+    "Markets associate Modi/BJP with reform and capex continuity; leadership shock would raise India risk premium",
+    "Modi leads a coalition government since 2024, raising baseline political-fragility sensitivity",
+    "RBI actively manages INR volatility, limiting FX move size",
+    "INDA/INDY and USD/INR are the most liquid Western-accessible India proxies"
+  ],
+  "uncertainty_notes": [
+    "Base rate of an incumbent PM with a parliamentary majority exiting within the window is low; most probability moves will be noise, not information",
+    "A 700bps 12h move in INDA requires a genuine confirmed shock, which is improbable in any given 12h window",
+    "If the probability move is already driven by public reporting, there is no leak/edge to capture",
+    "Direction could invert if a move were seen as reducing policy-uncertainty (unlikely but possible)"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of Modi leaving office maps to India-specific risk-off: weaker Indian equities (INDA) and a softer rupee (USD/INR up). Both are the cleanest liquid proxies, but under normal conditions moves are modest and below the 700bps tradable threshold; only a credible, confirmed resignation/removal shock would produce a tradable gap. Base case is low-conviction, modest-magnitude risk-off with meaningful chance the probability move is just noise.",
+    "key_assumptions": [
+      "Markets treat Modi continuity as policy-stability positive, so his exit is risk-negative for Indian assets",
+      "The prediction-market move reflects genuine new information rather than thin-liquidity noise",
+      "INDA and USD/INR are adequately exposed to India political risk within a 12h window",
+      "No offsetting global risk-on flow dominates the India-specific signal"
+    ],
+    "failure_modes": [
+      "The probability spike is noise/low-liquidity and reverses, with no asset follow-through",
+      "The news is already public and fully priced, leaving no 12h edge",
+      "INDA is a weak/laggy proxy: ETF prices off US hours and may not move until India session opens",
+      "RBI intervention and index resilience compress the move well below tradable size",
+      "Contrarian interpretation: a managed, market-friendly succession could be neutral or even positive for equities"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

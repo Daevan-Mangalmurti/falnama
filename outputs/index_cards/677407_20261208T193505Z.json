@@ -1,0 +1,98 @@
+{
+  "card_id": "677407_20261208T193505Z",
+  "card_version": "v1",
+  "card_hash": "bde41fecafefb67b0d5b612e7dfaa9084e6e02b0f8d5a0dea9d09b460417f056",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-08T19:35:05Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "677407",
+    "market_slug": "china-x-taiwan-military-clash-before-2027",
+    "market_name": "China x Taiwan military clash before 2027?",
+    "market_url": "https://polymarket.com/market/china-x-taiwan-military-clash-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "China x Taiwan military clash before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Taiwan equity risk",
+      "ticker": "EWT",
+      "tradable_instrument_name": "iShares MSCI Taiwan ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -450.0,
+      "confidence": 0.55,
+      "confidence_interval_bps": [
+        -1500.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether EWT and TSM ADR are gapping/selling off and whether the move coincides with any wire headlines (Reuters/Bloomberg) on cross-strait incidents; confirm the Polymarket move is not a thin-book spike.",
+        "1h": "Compare EWT move vs broad EM (EEM) and Asia proxies to isolate Taiwan-specific risk vs global beta; watch USD/TWD and gold for corroboration.",
+        "2h": "Assess persistence \u2014 is selling accelerating or mean-reverting? Check options skew / VIX-style vol on Taiwan and semis. Look for official PRC/Taiwan statements.",
+        "6h": "Reassess whether news has become public and widely reported (thesis decays if already priced); evaluate whether safe-haven flows (JPY, gold, UST) confirm genuine risk-off.",
+        "12h": "Final check at window close: did EWT hold its decline or fully reverse? Document whether the prediction-market move led, lagged, or was noise relative to public reporting."
+      },
+      "reasoning": "A sharp rise in the implied probability of a China-Taiwan military clash is a direct escalation signal for the single most geographically exposed liquid proxy. EWT holds concentrated Taiwan large-caps (dominated by TSMC) whose operations, supply chains, and sovereignty premium are directly threatened by cross-strait conflict. War-risk repricing would compress valuations and widen the geopolitical risk premium, with capital flight from Taiwan assets. Direction is high-conviction; magnitude depends entirely on how large and credible the probability move is."
+    },
+    {
+      "asset": "Safe-haven gold",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "commodity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 180.0,
+      "confidence": 0.45,
+      "confidence_interval_bps": [
+        -80.0,
+        700.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check spot gold and GLD for any bid coinciding with the probability move; confirm USD and real-yield backdrop isn't offsetting.",
+        "1h": "Verify whether gold's move is geopolitics-driven vs macro (DXY, 10y yields); weak correlation = discount the signal.",
+        "2h": "Watch for broader risk-off confirmation across JPY, CHF, UST futures; gold alone without these is unreliable.",
+        "6h": "Reassess whether any public escalation narrative has emerged to sustain safe-haven demand.",
+        "12h": "Final check: did gold hold a geopolitical premium or fade as macro drivers dominated? Log weak-proxy outcome."
+      },
+      "reasoning": "Escalation in cross-strait conflict probability drives classic risk-off hedging flows into gold as a geopolitical safe haven. However, gold is a globally diffuse asset with many competing drivers (rates, USD, Fed), so a Taiwan-specific probability shift is a comparatively weak and indirect proxy \u2014 the response would be muted unless the escalation is severe and public. Direction is plausible but low magnitude in a 12h window."
+    }
+  ],
+  "evidence_used": [
+    "Market question implies measurable repricing of China-Taiwan kinetic-conflict probability",
+    "EWT is the most concentrated liquid Taiwan equity proxy, dominated by TSMC and directly exposed to cross-strait conflict",
+    "Gold/GLD is a standard but diffuse geopolitical safe haven",
+    "Semiconductor supply-chain concentration in Taiwan amplifies equity sensitivity to conflict risk"
+  ],
+  "uncertainty_notes": [
+    "A 700bps move within 12h requires a large, credible probability jump \u2014 ordinary noise on a thin prediction market will not produce it",
+    "If the escalation is already in public headlines, asset prices have likely already moved and the edge is gone",
+    "Gold's response is easily overwhelmed by rates/USD macro drivers, making it a weak proxy"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of a China-Taiwan military clash should pressure Taiwan-concentrated equities (EWT, TSMC) downward via a widening geopolitical risk premium and capital flight, with a secondary, weaker safe-haven bid for gold. EWT is the cleanest high-conviction directional proxy; gold is directionally plausible but diffuse. Magnitudes hinge entirely on the size and credibility of the probability move and whether it precedes public reporting.",
+    "key_assumptions": [
+      "The prediction-market move reflects genuine new information about escalation risk, not a thin-book or manipulation spike",
+      "The signal is not yet fully public/priced into equities",
+      "Taiwan equity risk premium responds negatively and promptly to cross-strait conflict probability"
+    ],
+    "failure_modes": [
+      "The probability move is noise or a thin-market anomaly that reverses within hours",
+      "The information is already public and EWT/gold have already adjusted, leaving no edge",
+      "Gold is too diffuse a proxy and is dominated by rates/USD, producing no reliable move",
+      "A de-escalation or diplomatic walk-back causes a sharp reversal (short squeeze in EWT)",
+      "Magnitude falls short of the 700bps tradable threshold despite correct direction"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}
