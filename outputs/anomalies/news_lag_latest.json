@@ -1,11 +1,24 @@
 [
   {
+    "market_name": "Will a new country join the Abraham Accords before 2027?",
+    "market_id": "665427",
+    "anomaly_trigger_time_utc": "2026-12-07T04:00:00Z",
+    "lookback_hours": 48.0,
+    "public_information_score": 0.0,
+    "residual_anomaly_score": 97.4,
+    "information_state": "none",
+    "evidence": [],
+    "uncertainty_note": "No relevant pre-trigger coverage found \u2014 this is weak evidence (retrieval may be incomplete), not proof the move was non-public.",
+    "mode": "live",
+    "news_source_status": "ok"
+  },
+  {
     "market_name": "Netanyahu out by end of 2026?",
     "market_id": "567688",
-    "anomaly_trigger_time_utc": "2026-11-26T17:00:00Z",
+    "anomaly_trigger_time_utc": "2026-11-26T19:00:00Z",
     "lookback_hours": 48.0,
     "public_information_score": 85.0,
-    "residual_anomaly_score": 14.5,
+    "residual_anomaly_score": 14.0,
     "information_state": "official_announcement",
     "evidence": [
       {
@@ -41,19 +54,18 @@
         "source": "jo24.net",
         "url": "https://jo24.net/article/584056",
         "published_time_utc": "2026-11-26T12:45:00Z",
-        "information_state": "speculation"
+        "information_state": "market_commentary"
       },
       {
         "snippet": "UNITY ULTIMATUM : Golan Democrats Demand Eisenkot Rule Out Government With Netanyahu \u2013 The Yeshiva World",
         "source": "theyeshivaworld.com",
         "url": "https://www.theyeshivaworld.com/news/israel-news/2628261/unity-ultimatum-golans-democrats-demand-eisenkot-rule-out-government-with-netanyahu.html",
         "published_time_utc": "2026-11-26T01:15:00Z",
-        "information_state": "rumor"
+        "information_state": "speculation"
       }
     ],
-    "uncertainty_note": "Articles [0]-[2] are duplicates or near-duplicates; the core news is a single announcement that the anti-Netanyahu bloc vows to swear in a new government by end of week. This is an official commitment, not speculation, and directly supports a sharp rise in Netanyahu-exit probability. Article [3] reinforces Netanyahu's stated intent to stay until 2028, which could actually reduce exit probability, but the bloc's binding vow to form government by week-end is the dominant signal. Article [4] is in Arabic and discusses policy changes under a new government; without full text it is hard to assess its information state precisely, but it contextualizes a government change as plausible. Article [5] reports a demand by one faction, which is weaker than a bloc-wide vow. All articles predate the trigger by hours to minutes, allowing sufficient time for the market to price in the news.",
+    "uncertainty_note": "The timing is very tight\u2014articles published 05:15\u201312:45 UTC on 2026-11-26, with market trigger at 19:00 UTC the same day. All articles report concrete political moves (bloc vows, government formation plans) rather than speculation. However, we lack full article text; snippets alone suggest high confidence but do not detail the magnitude of probability change or confirm the exact causal mechanism. The score reflects strong pre-trigger public announcement of a credible government transition, which directly supports Netanyahu's departure.",
     "mode": "live",
-    "news_source_status": "ok",
-    "reused_from_run_id": "20261128T161352Z"
+    "news_source_status": "ok"
   }
 ]

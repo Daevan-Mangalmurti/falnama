@@ -1,0 +1,100 @@
+{
+  "card_id": "665459_20261209T223040Z",
+  "card_version": "v1",
+  "card_hash": "54a237808f4ae3bde589e1c1a8959e0ebf6e780abfe0845d65f55ec27c60e139",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-09T22:30:40Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665459",
+    "market_slug": "will-north-korea-invade-south-korea-before-2027",
+    "market_name": "Will North Korea invade South Korea before 2027?",
+    "market_url": "https://polymarket.com/market/will-north-korea-invade-south-korea-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will North Korea invade South Korea before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "South Korea equity",
+      "ticker": "EWY",
+      "tradable_instrument_name": "iShares MSCI South Korea ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -900.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -2500.0,
+        200.0
+      ],
+      "trade_eligibility": {
+        "eligible": true,
+        "reason": "Meets minimum expected move.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether EWY (or Korea KOSPI futures if open) is moving and whether the Polymarket probability spike persists or was a thin-liquidity blip.",
+        "1h": "Look for corroborating newswire/defense-reporting on DMZ activity, missile launches, or mobilization. Absent news, treat the market move as noise.",
+        "2h": "Reassess KRW spot and KOSPI direction; confirm whether broader Asian risk assets (Nikkei, Hang Seng) are also weakening in sympathy.",
+        "6h": "Check US-listed Korea ADRs and EWY after US open for follow-through; evaluate whether volatility (implied vol) has risen.",
+        "12h": "Final check: did EWY hold the move or mean-revert? Confirm whether any official confirmation emerged; if none, downgrade signal as false positive."
+      },
+      "reasoning": "A sharp rise in the implied probability of a North Korean invasion of South Korea would signal escalating Korean peninsula conflict risk. South Korean equities (EWY), highly exposed to domestic/regional security and foreign capital flight, would sell off sharply on any credible escalation signal. Because the base rate is near zero, only a large probability jump would be informative, and such a jump would map to a meaningful risk-off repricing of Korean assets."
+    },
+    {
+      "asset": "Gold safe haven",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "commodity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 250.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -100.0,
+        900.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check gold spot/GLD for any bid; confirm it is reacting to Korea specifically and not unrelated macro (rates, USD).",
+        "1h": "Cross-check with other safe havens (JPY, CHF, Treasuries) for a coherent risk-off signal.",
+        "2h": "Assess whether gold's move is sustained or a knee-jerk; watch DXY for confounding USD strength.",
+        "6h": "Reevaluate after US session open; gauge whether geopolitical premium is being priced persistently.",
+        "12h": "Final check: did safe-haven bid persist? If Korea news faded, expect reversion and attribute move to noise."
+      },
+      "reasoning": "A credible rise in Korean war risk would drive a flight to safe havens. Gold typically benefits from geopolitical tail-risk escalation, though its reaction to a single regional conflict is more muted and diluted by global macro factors, so magnitude is modest and below the tradable threshold."
+    }
+  ],
+  "evidence_used": [
+    "Market question implies a low-base-rate geopolitical tail event (NK invasion of SK)",
+    "Korea-region equities (EWY) and KRW are the most directly exposed liquid proxies",
+    "Gold/safe havens are standard geopolitical risk-off beneficiaries",
+    "Prediction markets on near-zero-probability catastrophes are noisy and thinly traded"
+  ],
+  "uncertainty_notes": [
+    "This market almost always sits near zero; distinguishing a real information leak from thin-market noise is very hard",
+    "A probability move without corroborating defense/news reporting is likely a false positive",
+    "12h window may be too short to capture a slow escalation; or too long if a blip reverts quickly",
+    "Proxy exposure (EWY) is also driven by global tech cycle, chip demand, USD \u2014 diluting the geopolitical signal"
+  ],
+  "llm_justification": {
+    "summary": "If the implied probability of a North Korean invasion of South Korea spiked sharply, the cleanest liquid implication is a risk-off selloff in South Korean equities (EWY) and won weakness, with a secondary safe-haven bid in gold. Because the base rate is near zero and these markets are thin, any move is a noisy sensor requiring corroboration from defense/newswire reporting before being treated as signal. Only a large, news-confirmed probability jump would produce a tradable (>700bps) EWY move; the gold leg is likely sub-threshold.",
+    "key_assumptions": [
+      "A sharp Polymarket probability move reflects genuine new information rather than thin-market noise or manipulation",
+      "South Korean equities would repriced materially downward on credible invasion risk",
+      "Market participants treat EWY/KRW as the primary Korea conflict proxy",
+      "The 12h window overlaps with tradable sessions for the proxies"
+    ],
+    "failure_modes": [
+      "The probability spike is a low-liquidity blip or troll bet with no information content, and EWY does not move",
+      "The escalation news is already public and priced in, so the market move lags rather than leads assets",
+      "EWY's move is dominated by unrelated factors (semiconductor cycle, USD, Fed) swamping the geopolitical signal",
+      "Mean reversion: an initial knee-jerk selloff reverses within hours as the invasion fails to materialize",
+      "Gold fails to respond because USD strength or rate moves offset the safe-haven bid"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

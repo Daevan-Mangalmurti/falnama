@@ -1,0 +1,71 @@
+[
+  {
+    "market_name": "Will a new country join the Abraham Accords before 2027?",
+    "market_id": "665427",
+    "anomaly_trigger_time_utc": "2026-12-07T04:00:00Z",
+    "lookback_hours": 48.0,
+    "public_information_score": 0.0,
+    "residual_anomaly_score": 97.4,
+    "information_state": "none",
+    "evidence": [],
+    "uncertainty_note": "No relevant pre-trigger coverage found \u2014 this is weak evidence (retrieval may be incomplete), not proof the move was non-public.",
+    "mode": "live",
+    "news_source_status": "ok"
+  },
+  {
+    "market_name": "Netanyahu out by end of 2026?",
+    "market_id": "567688",
+    "anomaly_trigger_time_utc": "2026-11-26T19:00:00Z",
+    "lookback_hours": 48.0,
+    "public_information_score": 85.0,
+    "residual_anomaly_score": 14.0,
+    "information_state": "official_announcement",
+    "evidence": [
+      {
+        "snippet": "Anti - Netanyahu bloc vows to swear in Israel new government by end of week - 26 - Nov - 2026",
+        "source": "home.nzcity.co.nz",
+        "url": "https://home.nzcity.co.nz/news/article.aspx?id=458800&fm=psp,tst",
+        "published_time_utc": "2026-11-26T05:15:00Z",
+        "information_state": "official_announcement"
+      },
+      {
+        "snippet": "Anti - Netanyahu bloc vows to swear in Israel new government by end of week - 26 - Nov - 2026",
+        "source": "home.nzcity.co.nz",
+        "url": "https://home.nzcity.co.nz/news/article.aspx?id=458800&fm=psp,tsf",
+        "published_time_utc": "2026-11-26T05:15:00Z",
+        "information_state": "official_announcement"
+      },
+      {
+        "snippet": "Anti - Netanyahu bloc vows to swear in Israel new government by end of week",
+        "source": "abc.net.au",
+        "url": "https://www.abc.net.au/news/2026-11-26/eisenkot-vows-to-form-israeli-government-by-end-of-week/107429976",
+        "published_time_utc": "2026-11-26T05:15:00Z",
+        "information_state": "official_announcement"
+      },
+      {
+        "snippet": "Israel , Netanyahu aims to be prime minister until 2028 . Eisenkot wants a law to block his way",
+        "source": "odnako.org",
+        "url": "https://www.odnako.org/israel-netanyahu-aims-to-be-prime-minister-until-2028-eisenkot-wants-a-law-to-block-his-way/",
+        "published_time_utc": "2026-11-26T06:15:00Z",
+        "information_state": "confirmation"
+      },
+      {
+        "snippet": "\u062c\u0648 24 : \u0627\u0644\u0645\u0646\u0627\u0637\u0642 \u0627\u0644\u0639\u0627\u0632\u0644\u0629 .. \u0645\u0627 \u0627\u0644\u0630\u064a \u0633\u064a\u062a\u063a\u064a\u0631 \u0628\u062a\u063a\u064a\u0631 \u0627\u0644\u062d\u0643\u0648\u0645\u0629 \u0627\u0644\u0625\u0633\u0631\u0627\u0626\u064a\u0644\u064a\u0629 \u061f ",
+        "source": "jo24.net",
+        "url": "https://jo24.net/article/584056",
+        "published_time_utc": "2026-11-26T12:45:00Z",
+        "information_state": "market_commentary"
+      },
+      {
+        "snippet": "UNITY ULTIMATUM : Golan Democrats Demand Eisenkot Rule Out Government With Netanyahu \u2013 The Yeshiva World",
+        "source": "theyeshivaworld.com",
+        "url": "https://www.theyeshivaworld.com/news/israel-news/2628261/unity-ultimatum-golans-democrats-demand-eisenkot-rule-out-government-with-netanyahu.html",
+        "published_time_utc": "2026-11-26T01:15:00Z",
+        "information_state": "speculation"
+      }
+    ],
+    "uncertainty_note": "The timing is very tight\u2014articles published 05:15\u201312:45 UTC on 2026-11-26, with market trigger at 19:00 UTC the same day. All articles report concrete political moves (bloc vows, government formation plans) rather than speculation. However, we lack full article text; snippets alone suggest high confidence but do not detail the magnitude of probability change or confirm the exact causal mechanism. The score reflects strong pre-trigger public announcement of a credible government transition, which directly supports Netanyahu's departure.",
+    "mode": "live",
+    "news_source_status": "ok"
+  }
+]

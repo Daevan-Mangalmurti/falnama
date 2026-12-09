@@ -1,0 +1,99 @@
+{
+  "card_id": "665353_20261209T223040Z",
+  "card_version": "v1",
+  "card_hash": "3e84d0dbcfcbd442d081d9d97c94a1a8c13f8b65d48fd95b15cb21ea5beec102",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-09T22:30:40Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665353",
+    "market_slug": "ukraine-agrees-not-to-join-nato-by-december-31-2026",
+    "market_name": "Ukraine agrees not to join NATO by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/ukraine-agrees-not-to-join-nato-by-december-31-2026",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Ukraine agrees not to join NATO by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "European defense equities",
+      "ticker": "EUAD",
+      "tradable_instrument_name": "Select STOXX Europe Aerospace & Defense ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -120.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -400.0,
+        80.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability jump is corroborated by any newswire (Reuters/Bloomberg) on peace talks or a Ukraine statement; if purely a thin-market blip, downgrade.",
+        "1h": "Watch European defense single names (Rheinmetall, Leonardo) in cash/ADR trading for confirmation of the directional lean.",
+        "2h": "Reassess versus broad European equity tape to separate defense-specific move from general risk sentiment.",
+        "6h": "Look for official Ukrainian/US/Russian commentary confirming or denying a NATO-related concession; fade if denied.",
+        "12h": "Evaluate whether defense ETF underperformed the broad index; if no divergence, treat thesis as unconfirmed noise."
+      },
+      "reasoning": "A sharp rise in the implied probability that Ukraine pledges not to join NATO signals progress toward a Russia-Ukraine settlement, since non-membership is a core Russian precondition. A credible peace/ceasefire path reduces the perceived urgency and multi-year trajectory of European rearmament, pressuring the elevated valuations of defense names (Rheinmetall, Leonardo, Thales, BAE) that have re-rated on war-driven spending. The move is directional but modest because committed defense budgets are sticky and NATO 2%+ pledges persist regardless of a single Ukraine concession."
+    },
+    {
+      "asset": "European equities (risk-on de-escalation)",
+      "ticker": "EZU",
+      "tradable_instrument_name": "iShares MSCI Eurozone ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 90.0,
+      "confidence": 0.38,
+      "confidence_interval_bps": [
+        -120.0,
+        350.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm whether the probability move coincides with a credible catalyst or is isolated to this one market.",
+        "1h": "Cross-check EUR/USD and European gas (TTF) for consistent de-escalation signal; divergence weakens thesis.",
+        "2h": "Assess whether US/global risk tape is driving EZU rather than Ukraine-specific news.",
+        "6h": "Re-check for official confirmation; absent news, expect mean reversion.",
+        "12h": "Measure EZU move vs global beta; attribute residual to the scenario only if European assets outperform."
+      },
+      "reasoning": "Peace-process progress lowers European energy/geopolitical risk premium, supportive for Eurozone equities broadly and for lower natural gas input costs that have weighed on industrials. A Ukraine NATO concession as a precondition to a deal would be read as de-escalatory. The effect is small and noisy because the market is a long-dated 2026 question and a probability blip is weak evidence of imminent resolution."
+    }
+  ],
+  "evidence_used": [
+    "Market question: Ukraine pledging not to join NATO, a known Russian precondition for peace",
+    "Description allows unilateral pledge or part of broader peace process to qualify",
+    "Historical linkage between Russia-Ukraine war de-escalation and European defense/energy/equity repricing",
+    "Long resolution horizon (end-2026) implying incremental rather than binary near-term impact"
+  ],
+  "uncertainty_notes": [
+    "A single prediction-market probability move is a weak, noisy sensor and may be thin-market noise",
+    "12h window is unlikely to produce 700bps moves in broad liquid proxies, so neither prediction is 'tradable' by threshold",
+    "Defense spending commitments may persist even with a Ukraine NATO concession, muting the defense-down thesis",
+    "If the move reflects already-public reporting, the asset reaction is already priced"
+  ],
+  "llm_justification": {
+    "summary": "A sharp increase in the probability that Ukraine agrees not to join NATO signals progress toward a Russia-Ukraine settlement, since non-membership is a central Russian demand. The cleanest downstream implications are modest downside in elevated European defense equities (peace reduces rearmament urgency) and modest upside in broad Eurozone equities (lower geopolitical/energy risk premium). Both mappings are directionally plausible but low-confidence and below the 700bps tradability threshold given the long resolution horizon and the noisiness of a single market's implied probability.",
+    "key_assumptions": [
+      "A probability rise genuinely reflects new information about peace-process progress, not thin-market noise",
+      "Markets interpret a Ukraine NATO concession as de-escalatory rather than as capitulation raising broader instability",
+      "Defense equity valuations remain sensitive to war-driven demand narratives"
+    ],
+    "failure_modes": [
+      "The probability move is noise in an illiquid long-dated market with no real-world catalyst",
+      "The information is already public and priced into defense/European assets",
+      "Defense budgets stay elevated on NATO commitments, so the defense-down proxy fails to respond",
+      "A Ukraine concession could be read as destabilizing (forced settlement), producing risk-off instead of risk-on in European equities",
+      "Broad global macro beta dominates the 12h window, swamping any Ukraine-specific signal"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

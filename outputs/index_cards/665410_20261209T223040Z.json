@@ -1,0 +1,99 @@
+{
+  "card_id": "665410_20261209T223040Z",
+  "card_version": "v1",
+  "card_hash": "2d8e52e6f3feed474e19d9e069c7f06ac4ac22edd7ddc7a1186b619540201054",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-09T22:30:40Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665410",
+    "market_slug": "will-ukraine-agree-to-give-up-the-rest-of-donbas-before-2027",
+    "market_name": "Will Ukraine agree to give up the rest of Donbas by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/will-ukraine-agree-to-give-up-the-rest-of-donbas-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Ukraine agree to give up the rest of Donbas by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "European natural gas / energy risk premium",
+      "ticker": "UNG",
+      "tradable_instrument_name": "United States Natural Gas Fund (imperfect proxy for European TTF gas)",
+      "asset_class": "commodity",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -150.0,
+      "confidence": 0.32,
+      "confidence_interval_bps": [
+        -600.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the market probability move is corroborated by any headline (Reuters/AP wire) or is isolated prediction-market noise; watch TTF front-month if accessible.",
+        "1h": "Compare UNG/natgas tape vs European TTF futures direction; confirm whether energy complex is reacting or flat.",
+        "2h": "Reassess if any official Kyiv/Moscow statement emerges; downgrade if purely speculative market move.",
+        "6h": "Check European session open reaction in gas and utilities; verify move persistence vs mean-reversion.",
+        "12h": "Evaluate whether the prediction-market move held and whether energy proxy realized any directional follow-through; log as hit/miss."
+      },
+      "reasoning": "A sharp rise in the implied probability that Ukraine cedes Donbas signals a higher chance of a negotiated settlement / ceasefire, which would reduce the war-risk premium embedded in European energy. The cleanest first-order asset move in a Russia-Ukraine de-escalation is European gas (TTF) lower on reduced supply-disruption fears and potential normalization of flows. UNG is a weak proxy (US Henry Hub, not TTF), so exposure is diluted and the sign can decouple from US fundamentals."
+    },
+    {
+      "asset": "Defense sector equities",
+      "ticker": "ITA",
+      "tradable_instrument_name": "iShares U.S. Aerospace & Defense ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -80.0,
+      "confidence": 0.28,
+      "confidence_interval_bps": [
+        -400.0,
+        200.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm the probability move is real and not thin-book noise; check defense names premarket/after-hours tape.",
+        "1h": "Watch for any ceasefire/negotiation headlines that would validate the de-escalation read.",
+        "2h": "Assess ITA vs broad market beta to isolate any defense-specific move.",
+        "6h": "Reassess into/through US session; defense moves on Ukraine-only news are usually small and fade.",
+        "12h": "Log realized ITA move and whether it tracked the thesis or was dominated by unrelated flows."
+      },
+      "reasoning": "A higher probability of a Ukraine territorial concession implies a path toward war termination, which at the margin reduces expected future defense procurement and the geopolitical bid under defense names. ITA is liquid but dominated by US primes with long-dated backlog and broad global demand, so sensitivity to a single Ukraine-deal headline is low and often swamped by US budget and non-Ukraine drivers. European defense (Rheinmetall) would be more exposed but less liquid for this proxy."
+    }
+  ],
+  "evidence_used": [
+    "Market question implies a negotiated Ukraine concession of Donbas, i.e. a de-escalation/peace-deal scenario",
+    "Russia-Ukraine de-escalation historically compresses European energy risk premium (TTF gas, oil)",
+    "War termination reduces the geopolitical bid in defense equities at the margin",
+    "Long horizon (Dec 2026) means any 12h probability move is weakly linked to immediate asset repricing"
+  ],
+  "uncertainty_notes": [
+    "This is a 2026-dated market; a sharp 12h implied-probability move has weak and delayed links to today's asset prices",
+    "Prediction-market moves in thin geopolitical contracts are frequently noise, not information leakage",
+    "UNG is a poor proxy for European TTF gas, the actual exposed instrument",
+    "If any move is already reflected in public ceasefire headlines, there is no leakage edge"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the probability that Ukraine cedes Donbas reads as higher odds of a negotiated settlement. The cleanest downstream public-market implications are lower European energy risk premium (gas/oil down) and a softer bid in defense equities. However, both proxies available are weakly exposed (UNG is US gas, ITA is US-dominated defense), the market is long-dated to end-2026, and 12h magnitudes are likely well below the 700bps tradable threshold. Treat as low-confidence, non-tradable research signals.",
+    "key_assumptions": [
+      "A probability rise reflects genuine de-escalation odds, not resolution-mechanic noise",
+      "European energy and defense are the most exposed liquid complexes to a Ukraine settlement",
+      "Markets would partially price a settlement path within the 12h window"
+    ],
+    "failure_modes": [
+      "Move reverses as prediction-market liquidity is thin and mean-reverting",
+      "Scenario already public via ceasefire reporting, leaving no edge",
+      "UNG/ITA proxies too weakly exposed; US fundamentals dominate the tape",
+      "Long 2026 horizon decouples probability moves from near-term asset repricing",
+      "A concession could be read as Russian strength / escalation elsewhere, flipping the sign"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "card_id": "665419_20261209T223040Z",
+  "card_version": "v1",
+  "card_hash": "adc114698ff559d89712c2c8f5370fd02d68e12d7db69eb71ef573d83d1cf929",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-09T22:30:40Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665419",
+    "market_slug": "milei-out-as-president-of-argentina-before-2027",
+    "market_name": "Milei out as President of Argentina before 2027?",
+    "market_url": "https://polymarket.com/market/milei-out-as-president-of-argentina-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Milei out as President of Argentina before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Argentina equity basket",
+      "ticker": "ARGT",
+      "tradable_instrument_name": "Global X MSCI Argentina ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -900.0,
+      "confidence": 0.6,
+      "confidence_interval_bps": [
+        -2500.0,
+        200.0
+      ],
+      "trade_eligibility": {
+        "eligible": true,
+        "reason": "Meets minimum expected move.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the implied probability jump is corroborated by any credible reporting (resignation, impeachment motion, health event) or is thin-liquidity noise; check ARGT and GGAL/YPF ADR pre/after-hours ticks.",
+        "1h": "Compare ARGT move to broad EM (EEM) and LatAm (ILF) to isolate Argentina-specific vs regional risk; watch Argentine peso blue-chip swap/CCL rate.",
+        "2h": "Look for official Argentine government statements or denials; if denied and no reporting, expect mean reversion.",
+        "6h": "Reassess whether sovereign bond spreads (Argentina USD bonds) and ADR volumes confirm a durable repricing.",
+        "12h": "Evaluate whether the move held; if purely political rumor without confirmation, fade. Record realized ARGT return vs forecast."
+      },
+      "reasoning": "Milei is viewed by markets as the architect of Argentina's pro-market, fiscal-austerity, deregulation agenda. A sharp rise in the implied probability that he leaves office before 2027 (resignation/removal/impeachment/health) signals political instability and a possible policy reversal. ARGT holds Argentine ADRs (banks, utilities, energy) that have rallied on the Milei reform story; a credible Milei-exit shock would trigger a sharp risk-off repricing. The move is directionally clear but magnitude depends on whether the probability jump reflects real news versus noise."
+    },
+    {
+      "asset": "YPF (Argentine energy national champion)",
+      "ticker": "YPF",
+      "tradable_instrument_name": "YPF S.A. ADR",
+      "asset_class": "equity",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -1000.0,
+      "confidence": 0.5,
+      "confidence_interval_bps": [
+        -3000.0,
+        300.0
+      ],
+      "trade_eligibility": {
+        "eligible": true,
+        "reason": "Meets minimum expected move.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm whether probability spike is backed by real reporting; check YPF ADR bid/ask and volume for a genuine gap.",
+        "1h": "Compare YPF move to oil (USO/Brent) to strip out commodity beta and isolate Argentina-political component.",
+        "2h": "Watch for government denial or confirmation; monitor Argentine sovereign risk (CDS/bond proxies).",
+        "6h": "Reassess whether the energy-specific selloff persists or was a liquidity air-pocket.",
+        "12h": "Record realized return; judge whether single-name risk added signal or just noise versus ARGT."
+      },
+      "reasoning": "YPF is a liquid single-name proxy highly geared to Argentine political and policy risk (privatization/energy deregulation and Vaca Muerta development have been core to the Milei bull case). A credible increase in Milei-exit probability would threaten the reform trajectory and hit YPF harder than a diversified basket, hence a larger but noisier expected move. Single-name concentration raises both upside and downside dispersion."
+    }
+  ],
+  "evidence_used": [
+    "Market question implies binary political-tenure risk for Milei through end-2026",
+    "Milei's administration is strongly associated with pro-market reform, fiscal austerity, deregulation",
+    "Liquid US-listed proxies exist: ARGT ETF, YPF and GGAL ADRs",
+    "Immediate 'Yes' resolution on announced resignation/removal means the market reacts to political-event rumors"
+  ],
+  "uncertainty_notes": [
+    "A probability jump may reflect thin-market noise rather than real news",
+    "If an exit scenario were already public, assets may have pre-priced it",
+    "Direction assumes markets prefer Milei; a disorderly or unpopular turn could blur this",
+    "12h magnitude is highly dependent on whether credible reporting confirms the move"
+  ],
+  "llm_justification": {
+    "summary": "Milei is the face of Argentina's market-friendly reform program, so a sharp rise in the implied probability of his early exit maps to risk-off in Argentine assets. The cleanest liquid proxy is the ARGT ETF (expected down), with YPF as a higher-beta, higher-dispersion single-name read. Both are directionally clear but the magnitude and reliability hinge on whether the probability move is corroborated by credible reporting rather than noise; absent confirmation, expect mean reversion.",
+    "key_assumptions": [
+      "Markets view Milei as net positive for Argentine asset valuations",
+      "A rising 'Milei out' probability signals genuine, not yet fully priced, political instability",
+      "ARGT and YPF remain the most liquid tradable expressions of Argentine political risk"
+    ],
+    "failure_modes": [
+      "Probability spike is prediction-market noise/low liquidity and reverses with no asset move",
+      "News was already public and assets pre-priced the risk",
+      "Proxy weakness: ARGT/YPF driven by global EM beta or oil rather than Argentina-specific politics on the day",
+      "Counter-intuitive reaction if an exit is read as orderly succession preserving reforms",
+      "Single-name YPF idiosyncratic news swamps the political signal"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}
