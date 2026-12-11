@@ -1,0 +1,98 @@
+{
+  "card_id": "677356_20261211T001610Z",
+  "card_version": "v1",
+  "card_hash": "82e68fe888d7b9a0fcab7418da3d07010221c25482285ec24c51fae3556937af",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-11T00:16:10Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "677356",
+    "market_slug": "will-india-strike-pakistan-by-december-31-2026",
+    "market_name": "Will India strike Pakistan by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/will-india-strike-pakistan-by-december-31-2026",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will India strike Pakistan by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "India equity (large-cap)",
+      "ticker": "INDA",
+      "tradable_instrument_name": "iShares MSCI India ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -200.0,
+      "confidence": 0.45,
+      "confidence_interval_bps": [
+        -700.0,
+        50.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability move is corroborated by newswire headlines (Reuters/AP) on LoC incidents; if no news, treat as noise.",
+        "1h": "Compare INDA/India ADR pre-market or intraday move vs. broad EM (EEM) to isolate India-specific risk.",
+        "2h": "Watch USD/INR and Nifty futures for confirmation of risk-off; reassess if equities stable.",
+        "6h": "Check for official statements from Indian/Pakistani governments and any military confirmation; gauge whether escalation is contained or widening.",
+        "12h": "Evaluate whether INDA move persisted or reversed; log realized vs. expected and whether the strike narrative became public."
+      },
+      "reasoning": "A sharp jump in the implied probability of an Indian strike on Pakistan signals rising military-conflict risk in South Asia. Escalation raises geopolitical risk premium, hurts foreign-investor sentiment toward Indian equities, pressures the rupee and raises import/energy cost fears \u2014 all negative for a broad India equity proxy. However, historically India-Pakistan escalations (e.g. Balakot 2019, 2025 flare-ups) produced only modest, short-lived equity drawdowns of 1-3%, well short of the 700bps tradable bar, and markets often rebound quickly once a limited strike is seen as contained."
+    },
+    {
+      "asset": "Indian rupee (USD/INR, rupee weakness)",
+      "ticker": "INR",
+      "tradable_instrument_name": "WisdomTree Indian Rupee Strategy proxy / USDINR",
+      "asset_class": "fx_proxy",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -120.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -500.0,
+        40.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm whether probability spike coincides with any verified border/strike reporting.",
+        "1h": "Check USD/INR spot and NDF move versus DXY to separate rupee-specific from broad dollar strength.",
+        "2h": "Monitor for RBI intervention signals that could cap rupee weakness.",
+        "6h": "Reassess risk-off breadth across EM FX; if isolated to INR, escalation thesis strengthens.",
+        "12h": "Log realized USD/INR move and whether escalation news became public and confirmed."
+      },
+      "reasoning": "Conflict-escalation risk typically triggers capital-flight pressure and safe-haven USD demand, weakening the rupee. FX moves on geopolitical shocks in India have been modest (sub-1% intraday) and the RBI actively smooths rupee volatility, capping downside. Weak-to-moderate proxy exposure and likely below the tradable threshold."
+    }
+  ],
+  "evidence_used": [
+    "Market question implies a discrete escalation event (Indian aerial strike on Pakistani territory) with a long resolution horizon to Dec 31 2026",
+    "Historical India-Pakistan escalations (Balakot 2019, 2025 flare-ups) as base rate for asset reactions",
+    "General geopolitical risk-off mapping: equity down, local FX weaker, safe-haven USD bid"
+  ],
+  "uncertainty_notes": [
+    "Long resolution window (through end-2026) means a probability move may reflect slow-building risk rather than an imminent 12h-relevant event",
+    "Pakistani assets are the most directly exposed but are largely illiquid/untradable for this pipeline",
+    "RBI intervention and India's domestic-demand-driven equity market dampen conflict shocks",
+    "Move could already be public if driven by headline news, limiting leakage edge"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of an Indian strike on Pakistan signals elevated South Asia military-conflict risk, which maps to modest risk-off in Indian equities (INDA down) and rupee weakness (USD/INR up). But historical analogues show India-Pakistan escalations produce only modest, short-lived asset moves (1-3%), well below the 700bps tradable threshold, and the RBI actively smooths FX. Both mappings are directionally plausible but low-confidence and likely non-tradable; this is a noisy sensor on a long-horizon event.",
+    "key_assumptions": [
+      "A probability spike reflects genuine escalation risk rather than market noise or thin liquidity",
+      "Risk-off flows from India-Pakistan tension transmit to broad India equity and FX proxies",
+      "The move is India-specific and not swamped by global/EM-wide factors"
+    ],
+    "failure_modes": [
+      "Escalation is seen as limited/symbolic and equities rebound within the window (reversal)",
+      "The driver is already public via headlines, so no leakage edge remains",
+      "Proxies (INDA, INR) are only weakly and slowly exposed; RBI and domestic buyers absorb the shock",
+      "Long 2026 horizon means the probability move has little 12h asset relevance",
+      "Realized move falls far below the 700bps tradable bar, making these non-actionable"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

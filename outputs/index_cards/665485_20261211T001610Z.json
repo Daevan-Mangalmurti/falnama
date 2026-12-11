@@ -1,0 +1,99 @@
+{
+  "card_id": "665485_20261211T001610Z",
+  "card_version": "v1",
+  "card_hash": "47b2199263ccb06d65be35017a77ec8db62ae184456ed443f550e76b69a80eeb",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-11T00:16:10Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665485",
+    "market_slug": "us-forces-in-gaza-before-2027",
+    "market_name": "U.S. forces in Gaza before 2027?",
+    "market_url": "https://polymarket.com/market/us-forces-in-gaza-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. forces in Gaza before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "commodity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 80.0,
+      "confidence": 0.22,
+      "confidence_interval_bps": [
+        -150.0,
+        400.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability shift coincides with any breaking headline on US deployment or ceasefire-enforcement troops; verify oil futures tick reaction.",
+        "1h": "Compare Brent/WTI move to baseline Middle East risk; confirm whether move is news-driven or market noise.",
+        "2h": "Assess if other regional risk proxies (gold, defense) corroborate the escalation narrative.",
+        "6h": "Re-check whether official US/Israeli statements confirm or deny ground involvement; fade if no confirmation.",
+        "12h": "Close window: evaluate whether oil sustained any premium or reverted; log outcome vs. prediction."
+      },
+      "reasoning": "A sharp rise in the implied probability of US regular ground forces entering Gaza would signal a major escalation of direct US involvement in a Middle East conflict, which historically pressures oil higher on supply-risk premium. However, Gaza itself is not an oil-producing region and the broader risk channel is indirect; a 12h move of this size is very unlikely to reach the 700bps tradable threshold."
+    },
+    {
+      "asset": "US defense sector",
+      "ticker": "ITA",
+      "tradable_instrument_name": "iShares U.S. Aerospace & Defense ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 40.0,
+      "confidence": 0.2,
+      "confidence_interval_bps": [
+        -120.0,
+        250.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm whether any deployment headline is driving the probability move; check ITA premarket/intraday tick.",
+        "1h": "Compare ITA to broad market beta to isolate any idiosyncratic defense bid.",
+        "2h": "Check individual primes (LMT, RTX, GD) for corroboration.",
+        "6h": "Reassess if escalation narrative strengthens or fades with official statements.",
+        "12h": "Close window: record whether defense ETF showed any sustained move attributable to the signal."
+      },
+      "reasoning": "Rising odds of direct US ground involvement in Gaza would modestly favor defense contractors on expectations of higher operational tempo and procurement. But this is a long-dated, low-probability geopolitical market, and defense names respond mainly to budget and large-conflict catalysts, so the 12h exposure is weak and well below the 700bps threshold."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns US regular ground forces physically entering Gaza before end-2026",
+    "Strict resolution criteria exclude advisors, special forces, contractors, diplomats, maritime/air entry \u2014 raising the bar for 'Yes'",
+    "Primary topic: military_conflict; region tagged united_states",
+    "Historical pattern that direct US Mideast escalation adds oil risk premium and supports defense equities"
+  ],
+  "uncertainty_notes": [
+    "This is a long-horizon (through 2026) market; intraday probability moves map very weakly to 12h asset returns",
+    "The strict resolution definition means even significant news (advisors, SOF, pier operations) would NOT move 'Yes', weakening the information signal",
+    "Proxies (oil, defense) respond to many unrelated catalysts, diluting attribution",
+    "Expected magnitudes are well below the 700bps tradable threshold \u2014 effectively non-tradable"
+  ],
+  "llm_justification": {
+    "summary": "A sharp upward move in the implied probability of US regular ground forces entering Gaza would signal escalation of direct US military involvement in the Middle East, modestly supporting oil (supply-risk premium) and US defense equities (procurement/operational tempo). However, this is a long-dated, strictly-defined market whose intraday moves map weakly to any liquid asset over a 12h window; both mapped moves are low-confidence and below the tradable threshold, so this is best treated as 'watch, do not trade.'",
+    "key_assumptions": [
+      "A probability move reflects genuine new escalation information rather than noise or liquidity",
+      "Oil and defense ETFs are the most exposed liquid proxies to US Mideast ground escalation",
+      "Markets price direct US ground involvement as a meaningful risk-premium catalyst"
+    ],
+    "failure_modes": [
+      "The probability move is noise in a thin, long-dated market with no public catalyst",
+      "Escalation news may already be public and priced, leaving no residual asset move",
+      "Gaza is not an oil producer, so the oil link is indirect and may not materialize",
+      "Strict resolution rules mean most realistic 'US in Gaza' events don't qualify, so market signal and asset-relevant reality diverge",
+      "Expected magnitudes fall short of 700bps, so any apparent signal is untradable under the stated rule"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

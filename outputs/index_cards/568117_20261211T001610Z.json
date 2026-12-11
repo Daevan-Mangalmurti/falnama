@@ -1,0 +1,99 @@
+{
+  "card_id": "568117_20261211T001610Z",
+  "card_version": "v1",
+  "card_hash": "a4b3ca5bf824a3f9dff20fc404bf3dcb7897330fcf97d97c343492ea6e68f57e",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-11T00:16:10Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "568117",
+    "market_slug": "will-trump-resign-by-december-31-2026",
+    "market_name": "Will Trump resign by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/will-trump-resign-by-december-31-2026",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Trump resign by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "US large-cap equities",
+      "ticker": "SPY",
+      "tradable_instrument_name": "SPDR S&P 500 ETF Trust",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -120.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -700.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability move is corroborated by any credible newswire (AP, Reuters, Bloomberg) or is isolated to the prediction market. Watch SPY/ES futures tick and VIX for a simultaneous risk-off signal.",
+        "1h": "Confirm whether a White House statement, Truth Social post, or official source exists. If no corroboration, treat as noise and expect mean reversion; fade the signal.",
+        "2h": "Assess whether equity weakness is broad-based (all sectors) versus idiosyncratic. Broad risk-off with rising VIX and bid Treasuries supports the thesis; rotation without index decline weakens it.",
+        "6h": "Re-evaluate against intraday news flow and whether the prediction-market probability held, extended, or reverted. Update direction if resolution odds collapsed back.",
+        "12h": "Mark final SPY return versus entry, note whether a public catalyst ever materialized, and log whether the market led or merely echoed public information."
+      },
+      "reasoning": "A sharp upward move in the implied probability of a Trump resignation would signal an acute, unexpected political/governance shock (scandal, health, legal crisis). Sudden leadership uncertainty at the top of the US executive branch tends to trigger a risk-off repricing: equities sell off on policy-continuity doubts and a spike in headline volatility. The magnitude depends entirely on how credible and how large the probability jump is \u2014 a genuine resignation announcement could drive a multi-percent gap down (hence the wide left tail), while mere noise would barely move the index."
+    },
+    {
+      "asset": "Gold",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 90.0,
+      "confidence": 0.28,
+      "confidence_interval_bps": [
+        -120.0,
+        500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check gold spot and GLD alongside DXY; a simultaneous dollar dip plus gold bid supports a genuine haven move rather than rates-driven noise.",
+        "1h": "Verify whether any credible reporting underpins the probability move; absent corroboration, expect no durable gold response.",
+        "2h": "Assess whether real yields and the dollar are moving consistently with a haven bid; conflicting rate moves would undercut the thesis.",
+        "6h": "Review whether gold strength persisted and whether the political catalyst was confirmed or faded.",
+        "12h": "Mark final GLD return, note correlation with the equity move and dollar, and record whether the prediction market anticipated any public news."
+      },
+      "reasoning": "Gold is a classic safe-haven that benefits from political uncertainty and flight-to-safety flows. A credible spike in resignation odds would raise US governance-risk premia, pressuring the dollar modestly and bidding gold. The exposure is weaker and noisier than for equities, and gold also reacts to rates and the dollar, so the signal is diluted."
+    }
+  ],
+  "evidence_used": [
+    "Market question on Trump resignation probability by end-2026",
+    "Baseline prior that a sitting-president resignation is a very low-probability tail event",
+    "General risk-off transmission mechanics: political shock -> equities down, haven assets up",
+    "Resolution rests on announcement, not actual resignation, raising headline/rumor sensitivity"
+  ],
+  "uncertainty_notes": [
+    "The base rate of a US president resigning is extremely low, so most probability movement in this market is likely noise or thin-liquidity distortion, not leaked information.",
+    "12h equity index moves rarely reach the 700bps tradable threshold absent a confirmed, dramatic catalyst.",
+    "Proxy exposure is indirect: SPY and gold respond to many macro drivers, so attribution to this specific political signal is difficult.",
+    "Direction could invert if a resignation were interpreted by markets as reducing uncertainty or removing a policy overhang."
+  ],
+  "llm_justification": {
+    "summary": "This is a tail-risk political market. If the implied probability of a Trump resignation spiked sharply and credibly, the cleanest public-market read is risk-off: US equities (SPY) lower on policy-continuity uncertainty and safe havens (gold) higher. However, the base rate is tiny, most probability moves here are likely noise, and both proxies are only indirectly exposed, so confidence is low and only a confirmed, dramatic catalyst would plausibly clear the 700bps tradable bar.",
+    "key_assumptions": [
+      "A sharp probability increase would reflect genuine, surprising information rather than thin-market noise or manipulation.",
+      "Markets would interpret a credible resignation signal as destabilizing (risk-off) rather than stabilizing.",
+      "The move is not already fully public and priced into equities before the prediction-market signal."
+    ],
+    "failure_modes": [
+      "The probability move is noise in an illiquid tail market with no public catalyst, so assets do not move and the signal mean-reverts.",
+      "The event is already public by the time the signal appears, so proxies have already repriced.",
+      "SPY and gold are weak, multi-driver proxies; concurrent macro data or rate moves could dominate and swamp any political signal.",
+      "Markets could read a resignation as reducing uncertainty, inverting the expected direction.",
+      "12h magnitude falls far short of 700bps, making the prediction non-tradable under the stated rule."
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

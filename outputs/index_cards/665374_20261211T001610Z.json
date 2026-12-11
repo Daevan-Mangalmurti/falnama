@@ -1,0 +1,99 @@
+{
+  "card_id": "665374_20261211T001610Z",
+  "card_version": "v1",
+  "card_hash": "ed688ad36527a8d9f3fb59d60064bc0119ed58d32d22d93d5bdb2d7a91b81be0",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-11T00:16:10Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665374",
+    "market_slug": "will-the-us-invade-iran-before-2027",
+    "market_name": "Will the U.S. invade Iran before 2027?",
+    "market_url": "https://polymarket.com/market/will-the-us-invade-iran-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will the U.S. invade Iran before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "commodity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 750.0,
+      "confidence": 0.55,
+      "confidence_interval_bps": [
+        200.0,
+        2000.0
+      ],
+      "trade_eligibility": {
+        "eligible": true,
+        "reason": "Meets minimum expected move.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether crude futures (CL/BZ) and USO are moving in tandem with the prediction-market jump, and scan newswires for an official U.S. or Israeli military statement that may already be public.",
+        "1h": "Confirm the oil move is holding and not a headline fade; check tanker-rate and Hormuz-related chatter and whether gold/VIX corroborate a genuine risk-off impulse.",
+        "2h": "Assess follow-through versus mean-reversion; compare magnitude to prior Iran-escalation episodes (e.g. Jan 2020 Soleimani, Apr/Oct 2024 strikes) to gauge whether 700bps+ is realistic.",
+        "6h": "Re-check overnight/Asia session positioning, OPEC or Saudi commentary, and whether the probability move was a fat-finger or a durable repricing.",
+        "12h": "Evaluate whether the oil premium persisted into window close; if the invasion narrative deflated, expect partial reversal. Log realized vs predicted move for calibration."
+      },
+      "reasoning": "A sharp upward move in the implied probability of a U.S. invasion of Iran would reprice a geopolitical risk premium into crude. Iran is a major producer and sits on the Strait of Hormuz, through which roughly a fifth of global oil transits. Any credible escalation toward direct U.S. military action threatens supply and insurance/freight costs, which historically spikes Brent/WTI within hours. USO is a liquid, broadly traded proxy for front-month WTI."
+    },
+    {
+      "asset": "Gold",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "commodity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 250.0,
+      "confidence": 0.45,
+      "confidence_interval_bps": [
+        50.0,
+        900.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Verify gold spot and GLD are rising alongside oil and the prediction-market move; check DXY and Treasury yields for corroborating risk-off action.",
+        "1h": "Confirm move durability; distinguish a genuine haven bid from noise. Watch whether a stronger dollar is capping gold.",
+        "2h": "Compare gold's response to historical Iran-risk episodes; gauge whether the 12h move clears a tradable bar (likely not).",
+        "6h": "Reassess during Asia/London handover; check for official denials that would deflate the haven bid.",
+        "12h": "Measure realized move vs prediction, note whether gold held its premium or faded, and log for calibration."
+      },
+      "reasoning": "An escalation toward direct U.S.-Iran conflict is a classic safe-haven catalyst. Gold typically bids on war-risk headlines as investors seek a non-correlated store of value and the dollar/real-rate backdrop softens on flight to safety. GLD is a deep, liquid proxy. Magnitude is smaller and more uncertain than oil's, so likely below the 700bps tradable threshold."
+    }
+  ],
+  "evidence_used": [
+    "Prediction market question on U.S. invasion of Iran before 2027, topic military_conflict",
+    "Iran's role as a major oil producer and its control of the Strait of Hormuz chokepoint",
+    "Historical oil and gold reactions to prior U.S.-Iran escalations (2020 Soleimani strike, 2024 missile exchanges)",
+    "Standard safe-haven behavior of gold and risk premium behavior of crude during conflict scares"
+  ],
+  "uncertainty_notes": [
+    "The prediction market is a low-liquidity, long-dated (through 2026) binary; a probability move may not correspond to an imminent event within the 12h window.",
+    "Oil and gold moves can already be public (driven by the same headlines the market reacts to), so no leakage edge may exist.",
+    "A 700bps crude move in 12h requires a substantial, credible escalation; many probability wiggles will not produce that.",
+    "Reversal risk is high if officials deny plans or the headline fades."
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of a U.S. invasion of Iran would most directly reprice a geopolitical risk premium into crude oil (bullish USO) via Strait of Hormuz/supply-disruption fears, with a secondary safe-haven bid for gold (GLD). Oil is the strongest and most liquid proxy and is the only leg with realistic potential to clear the 700bps tradable bar in 12 hours, though confidence is moderate given this is a long-dated binary and moves may already be public.",
+    "key_assumptions": [
+      "A probability jump reflects genuine new escalation risk rather than noise or speculative positioning on a long-dated contract.",
+      "Crude's geopolitical risk premium responds within the 12h window.",
+      "The move is not already fully priced into public markets at the time the anomaly is observed."
+    ],
+    "failure_modes": [
+      "The invasion-probability move reverses quickly (e.g., official denial), dragging oil and gold back down.",
+      "The information is already public \u2014 oil/gold already moved on the same headline, leaving no edge.",
+      "The long-dated 2026 horizon means a probability shift need not imply imminent action, so assets barely move.",
+      "USO tracking error / contango makes it a weak proxy for the underlying spot/futures spike.",
+      "Offsetting macro (strong dollar, demand-destruction fears, SPR releases) caps or reverses the oil move."
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

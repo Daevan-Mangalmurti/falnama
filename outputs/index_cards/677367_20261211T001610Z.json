@@ -1,0 +1,99 @@
+{
+  "card_id": "677367_20261211T001610Z",
+  "card_version": "v1",
+  "card_hash": "4cf7d45acecff6915b36b9e01e4ee74d309b288577c9b781c3ea5a30a43693ed",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-11T00:16:10Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "677367",
+    "market_slug": "china-coup-attempt-before-2027",
+    "market_name": "China coup attempt before 2027?",
+    "market_url": "https://polymarket.com/market/china-coup-attempt-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "China coup attempt before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "China large-cap equity risk",
+      "ticker": "FXI",
+      "tradable_instrument_name": "iShares China Large-Cap ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -850.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -2500.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": true,
+        "reason": "Meets minimum expected move.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the Polymarket probability move is corroborated by any newswire (Reuters/Bloomberg/AP) chatter on PLA movements, Beijing security activity, or leadership absence; verify FXI/KWEB pre-market or intraday tape for an actual gap.",
+        "1h": "Compare FXI move vs broad EM (EEM) to isolate China-specific repricing; watch USDCNH offshore for confirmation of capital flight.",
+        "2h": "Assess persistence \u2014 is the China-equity underperformance holding or reverting? Look for official Xinhua/CCTV appearances of top leadership that would defuse the signal.",
+        "6h": "Re-evaluate whether any mainstream outlet has used the word 'coup'; if not, treat as noise and expect mean reversion of FXI toward prior level.",
+        "12h": "Mark final FXI return vs entry; document whether the prediction-market signal led, lagged, or was unrelated to any realized price move."
+      },
+      "reasoning": "A sharp rise in the implied probability of a Chinese coup attempt would signal elite/military political instability at the top of the CCP. Political regime risk is the single largest tail risk for Chinese equities; US-listed China proxies (FXI, MCHI, KWEB) would gap down hard on any credible instability signal as foreign capital de-risks. US-listed ADRs/ETFs trade continuously and would absorb the shock faster than onshore A-shares, making FXI the most liquid first-mover proxy. The large negative skew in the interval reflects that a genuine coup confirmation could produce a 15-25% drop, while a mere speculative tick in a thin Polymarket question may produce little to no move."
+    },
+    {
+      "asset": "Offshore Chinese yuan weakness",
+      "ticker": "CNH",
+      "tradable_instrument_name": "Offshore Chinese Renminbi (USD/CNH)",
+      "asset_class": "fx_proxy",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 400.0,
+      "confidence": 0.28,
+      "confidence_interval_bps": [
+        -100.0,
+        1500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm whether USDCNH is actually moving and whether PBOC daily fix shows any stress; cross-check with Polymarket probability jump timing.",
+        "1h": "Check Hong Kong/HSI and Hang Seng futures for correlated risk-off; gauge whether move is China-idiosyncratic vs broad USD strength (DXY).",
+        "2h": "Watch for PBOC counter-cyclical signals or state-bank dollar selling that would cap USDCNH; assess momentum.",
+        "6h": "Determine if any independent reporting substantiates instability; absent that, expect yuan to stabilize.",
+        "12h": "Record final USDCNH move and whether it tracked the equity proxy and the prediction-market signal coherently."
+      },
+      "reasoning": "Political instability in China drives capital flight and a weaker renminbi; USDCNH (dollar strengthening vs offshore yuan) is the cleanest 24h-tradable FX expression of China regime risk since the offshore market is freely floating and liquid. A credible coup signal would spike USDCNH as money seeks dollar safety and the PBOC's ability to defend the peg is questioned. Magnitude is capped near-term by PBOC fixing intervention, hence a smaller central estimate than equities but a fat right tail. Direction expressed as 'up' = USDCNH higher = yuan weaker."
+    }
+  ],
+  "evidence_used": [
+    "Market question implies tail risk of a Chinese coup attempt through end-2026",
+    "Primary topic: military_conflict; region china_taiwan",
+    "General macro knowledge: Chinese political instability is a dominant tail risk for China equities and the renminbi",
+    "FXI/KWEB and offshore USDCNH are the most liquid continuously-traded proxies for China regime risk"
+  ],
+  "uncertainty_notes": [
+    "Base rate of an actual coup in China is extremely low; most probability moves in this thin market are speculative noise, not leaked information",
+    "Polymarket on this question is likely low-volume, so an implied-probability move may not reflect genuine information",
+    "If a move were real, the magnitude could vastly exceed estimates (regime change is a once-in-decades event), making point estimates unreliable",
+    "US-listed proxies may already have closed or be in illiquid hours depending on timing"
+  ],
+  "llm_justification": {
+    "summary": "A sharp increase in the implied probability of a Chinese coup attempt would, if informative, signal top-level CCP/military instability \u2014 the dominant tail risk for Chinese assets. The cleanest liquid expressions are a drop in US-listed China equity ETFs (FXI) and a weaker offshore renminbi (USDCNH higher). Both carry heavy negative skew: little-to-no move if the signal is Polymarket noise, but very large moves if any credible reporting materializes. Confidence is low because the base rate is tiny and the market is thin.",
+    "key_assumptions": [
+      "A material Polymarket probability move actually occurred and is the trigger",
+      "The move reflects some information rather than pure speculation or manipulation in a thin market",
+      "China equity ETFs and offshore CNH remain tradable/liquid during the window"
+    ],
+    "failure_modes": [
+      "The probability move is pure noise in an illiquid tail market with no real information, so no asset move occurs (most likely outcome)",
+      "The signal reverses quickly once leadership makes a public appearance, mean-reverting the proxies",
+      "FXI/CNH are only weakly exposed to a specific intra-elite event unless mainstream media corroborates, so the proxy under-reacts",
+      "The event may already be public/priced by the time the prediction-market anomaly is observable, eliminating edge",
+      "Broad USD or EM moves could dominate CNH, contaminating the China-specific read"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}
