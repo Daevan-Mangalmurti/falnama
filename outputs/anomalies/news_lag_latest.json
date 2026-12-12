@@ -5,7 +5,7 @@
     "anomaly_trigger_time_utc": "2026-12-07T04:00:00Z",
     "lookback_hours": 48.0,
     "public_information_score": 0.0,
-    "residual_anomaly_score": 97.9,
+    "residual_anomaly_score": 98.0,
     "information_state": "none",
     "evidence": [],
     "uncertainty_note": "No relevant pre-trigger coverage found \u2014 this is weak evidence (retrieval may be incomplete), not proof the move was non-public.",

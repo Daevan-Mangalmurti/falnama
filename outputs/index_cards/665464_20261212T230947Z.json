@@ -1,0 +1,98 @@
+{
+  "card_id": "665464_20261212T230947Z",
+  "card_version": "v1",
+  "card_hash": "1ba94a4c51574a72a62d58ab61b049783e0dd22d07166a0423391855e269a215",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-12T23:09:47Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665464",
+    "market_slug": "kim-jong-un-out-as-supreme-leader-of-north-korea-before-2027",
+    "market_name": "Kim Jong Un out as Supreme Leader of North Korea by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/kim-jong-un-out-as-supreme-leader-of-north-korea-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Kim Jong Un out as Supreme Leader of North Korea by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "South Korea equity risk",
+      "ticker": "EWY",
+      "tradable_instrument_name": "iShares MSCI South Korea ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -250.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -1200.0,
+        300.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability move is accompanied by any wire reports (Yonhap, Reuters) on NK leadership; if purely a thin-market Polymarket spike with no news, downgrade.",
+        "1h": "Re-check USD/KRW and KOSPI futures for confirmation of risk-off; look for KCNA/state-media silence or activity.",
+        "2h": "Assess whether South Korean/US official reaction (defense alerts, statements) corroborates; absence suggests noise.",
+        "6h": "Evaluate whether EWY/KRW moves persisted or reverted; measure against baseline Asia session volatility.",
+        "12h": "Final check: did a credible succession/removal story emerge publicly? If not, treat the signal as false positive and record reversion."
+      },
+      "reasoning": "A sharp jump in the implied probability that Kim Jong Un ceases to be Supreme Leader would most plausibly reflect regime instability, a coup, incapacitation, or sudden leadership vacuum in a nuclear-armed neighbor. Such events historically trigger risk-off in South Korean assets due to proximity, escalation risk, and uncertainty over succession and command-and-control of NK's arsenal. EWY is the most liquid single proxy for Korean equity risk. Note the signed move (-250bps) is below the 700bps tradable threshold under a modest probability shift; only a confirmed/near-confirmed event would push EWY toward the lower tail."
+    },
+    {
+      "asset": "Korean won (USD/KRW)",
+      "ticker": "KRW=X",
+      "tradable_instrument_name": "USD/KRW spot (won weakening)",
+      "asset_class": "fx_proxy",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 150.0,
+      "confidence": 0.28,
+      "confidence_interval_bps": [
+        -200.0,
+        800.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm whether the Polymarket move coincides with any credible NK reporting or is isolated liquidity noise.",
+        "1h": "Monitor USD/KRW offshore (NDF) and broader Asian FX for correlated risk-off vs idiosyncratic Korea move.",
+        "2h": "Check for Bank of Korea/MOF verbal intervention signals that could cap won weakness.",
+        "6h": "Reassess whether the geopolitical premium held or faded; compare to DXY to isolate Korea-specific component.",
+        "12h": "Final: verify if any public confirmation materialized; if none, mark as noise and note mean reversion."
+      },
+      "reasoning": "North Korean leadership instability is a classic trigger for won depreciation (USD/KRW higher) as capital seeks safety and geopolitical risk premium rises on the Korean peninsula. The won is among the most liquid EM Asian FX and reacts quickly to peninsula tail risk. Direction is up for USD/KRW (won weaker). Magnitude only reaches the 700bps tradable bar in an extreme confirmed-shock scenario; a probabilistic drift implies a smaller move."
+    }
+  ],
+  "evidence_used": [
+    "Market question framing: Kim Jong Un removal/incapacitation/detention as Supreme Leader by end-2026",
+    "Historical pattern: NK leadership scares (e.g., 2020 Kim health rumors) produced brief KOSPI/won risk-off that reverted quickly",
+    "Liquidity: EWY and USD/KRW are the most tradable public proxies for Korean peninsula geopolitical risk"
+  ],
+  "uncertainty_notes": [
+    "A probability shift on this long-dated (end-2026) market need not reflect imminent news \u2014 it could be slow repricing or thin-market noise, implying little immediate asset impact",
+    "Direction is genuinely ambiguous: an orderly succession or reformist signal could be read as de-escalatory and even positive for Korean assets",
+    "Prior NK health/leadership scares faded within hours, limiting durable 12h moves",
+    "The 700bps tradable threshold is unlikely to be met absent a confirmed, credible removal event"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability that Kim Jong Un ceases to be Supreme Leader points to Korean peninsula instability, which most plausibly maps to risk-off in South Korean equities (EWY down) and won depreciation (USD/KRW up). However, both the direction and magnitude are uncertain: prior NK leadership scares reverted quickly, the market is long-dated, and an orderly/reformist transition could flip the sign. We assign low confidence and note that only a confirmed shock would reach the 700bps tradable bar.",
+    "key_assumptions": [
+      "A meaningful probability jump reflects genuine new information about NK leadership rather than thin-market noise",
+      "Markets interpret NK leadership change primarily as instability/escalation risk rather than de-escalation",
+      "EWY and USD/KRW remain the dominant liquid proxies for peninsula geopolitical risk"
+    ],
+    "failure_modes": [
+      "The move is already public/priced \u2014 global markets react before or simultaneously with Polymarket, giving no edge",
+      "Reversal: scenario resolves as a health rumor or is denied, and Korean assets snap back within the 12h window",
+      "Wrong sign: an orderly succession or reform signal is read as positive, lifting EWY and strengthening the won",
+      "Weak proxy: NK leadership risk may be dominated in EWY/KRW by global macro (Fed, USD, semis cycle), swamping the geopolitical signal",
+      "Thin-market noise: Polymarket probability moves on low liquidity without any real-world information content"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "card_id": "666821_20261212T230947Z",
+  "card_version": "v1",
+  "card_hash": "5320ae06a8a769a9b064fab26c48e1965f4613746ceea586dab6c2274d80f968",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-12T23:09:47Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666821",
+    "market_slug": "us-agrees-to-a-new-trade-deal-with-japan-before-2027",
+    "market_name": "U.S. agrees to a new trade deal with \"Japan\" before 2027?",
+    "market_url": "https://polymarket.com/market/us-agrees-to-a-new-trade-deal-with-japan-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. agrees to a new trade deal with \"Japan\" before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Japanese equities",
+      "ticker": "EWJ",
+      "tradable_instrument_name": "iShares MSCI Japan ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 25.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -30.0,
+        90.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check for any Reuters/Nikkei/Bloomberg headline on U.S.-Japan trade talks; compare EWJ and Nikkei futures tick vs the probability jump.",
+        "1h": "Confirm whether the probability move is sustained or mean-reverting; scan Japanese MOF/USTR statements.",
+        "2h": "Re-evaluate whether EWJ and Japan ADRs (auto names) show any co-movement or noise.",
+        "6h": "Check Tokyo cash session open reaction (if within hours) for confirmation.",
+        "12h": "Assess total EWJ move vs baseline; log whether prediction-market move led any public reporting."
+      },
+      "reasoning": "A new U.S.-Japan trade agreement reducing tariffs/frictions would favor Japanese exporters (autos, machinery, electronics), supporting broad Japanese equity. A sharp jump in the market's implied probability could hint at progress not yet fully priced. However, tariff relief versus removal of threatened tariffs, and the multi-year 2026 horizon, dilute any near-term 12h impact. The move is far below the 700bps tradable threshold."
+    },
+    {
+      "asset": "Japanese yen (USD/JPY proxy)",
+      "ticker": "FXY",
+      "tradable_instrument_name": "Invesco CurrencyShares Japanese Yen Trust",
+      "asset_class": "fx_proxy",
+      "expected_direction": "unclear",
+      "expected_return_12h_bps": 0.0,
+      "confidence": 0.2,
+      "confidence_interval_bps": [
+        -60.0,
+        60.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Watch USD/JPY spot and FXY for any reaction to trade headlines.",
+        "1h": "Check whether rate-differential narrative (Fed/BOJ) is overwhelming any trade signal.",
+        "2h": "Reassess directionality; likely remains noise-dominated.",
+        "6h": "Compare FXY move to broad DXY to isolate any Japan-specific component.",
+        "12h": "Log whether FXY showed any trade-deal-attributable move; expect none."
+      },
+      "reasoning": "A trade deal's FX impact is ambiguous: improved trade relations could ease yen-weakening pressure, but deals that boost Japanese exports can also be yen-negative. With a 2026 resolution horizon, BOJ/Fed rate differentials dominate USD/JPY far more than any trade-deal probability shift, so the mapping is weak."
+    }
+  ],
+  "evidence_used": [
+    "Market question: U.S.-Japan free trade agreement becoming law before end-2026",
+    "Trade deals typically benefit exporter-heavy Japanese equity indices",
+    "USD/JPY is dominated by Fed/BOJ rate differentials, not trade-deal probabilities",
+    "12h window and far-off 2026 resolution limit near-term asset impact"
+  ],
+  "uncertainty_notes": [
+    "Resolution horizon is end-2026, so even a large probability jump has limited immediate asset impact",
+    "'New trade deal' is vague\u2014tariff relief vs comprehensive FTA have very different effects",
+    "Broad ETF proxies dilute any Japan-specific exporter signal",
+    "700bps threshold is implausible for these liquid broad proxies in 12h"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of a U.S.-Japan trade agreement would modestly favor Japanese equities (EWJ) via exporter tailwinds, with an ambiguous and likely negligible effect on the yen. Both mappings are weak given the multi-year resolution horizon and the dominance of monetary-policy drivers; expected moves fall well below the 700bps tradable threshold, so this is informational only, not tradable.",
+    "key_assumptions": [
+      "A probability jump reflects genuine new information about trade progress",
+      "Trade relief is net positive for Japanese exporter-heavy equity",
+      "FX impact remains dominated by rate differentials, not trade news"
+    ],
+    "failure_modes": [
+      "The probability move is already public/priced from existing reporting, so no edge",
+      "A 'deal' could involve concessions harmful to specific Japanese sectors, muting or reversing EWJ gains",
+      "EWJ and FXY are weakly exposed to a specific bilateral trade-deal probability over a 12h window",
+      "The move reverses as a noisy prediction-market blip with no underlying news",
+      "Macro factors (Fed, BOJ, global risk) swamp any trade-deal-attributable move"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

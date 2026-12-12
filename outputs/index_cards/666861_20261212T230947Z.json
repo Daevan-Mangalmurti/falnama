@@ -1,0 +1,100 @@
+{
+  "card_id": "666861_20261212T230947Z",
+  "card_version": "v1",
+  "card_hash": "736ea21467befac6bc5e0ed72bbeaa526de5fb3a4effdce3d6a3fd8561554de0",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-12T23:09:47Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666861",
+    "market_slug": "trump-out-as-president-before-2027",
+    "market_name": "Trump out as President before 2027?",
+    "market_url": "https://polymarket.com/market/trump-out-as-president-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Trump out as President before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "US large-cap equities",
+      "ticker": "SPY",
+      "tradable_instrument_name": "SPDR S&P 500 ETF Trust",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -120.0,
+      "confidence": 0.33,
+      "confidence_interval_bps": [
+        -600.0,
+        80.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether SPY/ES futures are actually ticking lower alongside the probability jump; confirm it is not idiosyncratic to the thin prediction market. Scan headlines for a concrete catalyst (health, legal, political).",
+        "1h": "Assess VIX and Treasury futures for corroborating risk-off; if equities are flat while the market spikes, downgrade the signal as noise.",
+        "2h": "Look for mainstream wire confirmation (Reuters/AP/Bloomberg). If no credible reporting, treat as unverified and expect mean-reversion.",
+        "6h": "Re-evaluate whether any move is policy-continuity (mild) vs chaotic (deeper). Check sector dispersion \u2014 defense, healthcare, financials.",
+        "12h": "Mark final SPY return vs entry; determine if the prediction-market move led, lagged, or decoupled from equities for the research log."
+      },
+      "reasoning": "A sharp rise in the implied probability of Trump ceasing to be President would signal acute political/constitutional instability (sudden health event triggering 25th Amendment, resignation under crisis, or removal). Succession uncertainty raises the equity risk premium, so broad US equities would likely sell off risk-off. The magnitude depends heavily on cause: an orderly, telegraphed transition to VP Vance (policy-continuity) is much milder than a chaotic shock. Because the market baseline is low-probability, any sharp jump would most likely reflect a genuine incremental shock, hence a negative but modest expected equity move within a 12h window."
+    },
+    {
+      "asset": "Gold (safe-haven)",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 90.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -120.0,
+        500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm gold spot/GLD is moving up concurrently and not just reacting to USD or rates moves unrelated to the event.",
+        "1h": "Cross-check DXY and real yields; if gold's move is fully explained by rates, discount the political attribution.",
+        "2h": "Wait for credible reporting; absent confirmation, expect reversal.",
+        "6h": "Reassess whether safe-haven bid persists or fades as succession clarity emerges.",
+        "12h": "Log final GLD return and whether it tracked the prediction-market signal."
+      },
+      "reasoning": "Political/constitutional instability in the US typically drives safe-haven demand. A credible jump in the probability of a disorderly presidential exit would support gold as a hedge against uncertainty and potential policy/dollar disruption. The effect is modest and conditional \u2014 a smooth succession would mute it \u2014 so expected magnitude is small and confidence low."
+    }
+  ],
+  "evidence_used": [
+    "Market resolves Yes only on permanent removal/resignation or sustained 25th Amendment Section 4 \u2014 a high-bar, low-base-rate event",
+    "Primary topic cabinet_government, US region \u2014 directly tied to executive continuity and policy risk",
+    "A sharp probability move would plausibly reflect a sudden shock (health, legal, political) with risk-off implications",
+    "VP succession (Vance) implies broad policy continuity, which tempers equity downside"
+  ],
+  "uncertainty_notes": [
+    "Prediction markets on presidential removal are thin and prone to speculative/manipulative spikes unrelated to real information",
+    "Direction depends critically on the CAUSE of removal, which the probability move alone does not reveal",
+    "Orderly succession to a same-party VP could be near-neutral or even mildly risk-on for some sectors",
+    "12h window may be too short for a political shock to fully propagate into asset prices"
+  ],
+  "llm_justification": {
+    "summary": "A sharp upward move in the implied probability that Trump ceases to be President before 2027 would most plausibly signal acute executive-branch instability, implying a risk-off tilt: modest downside in broad US equities (SPY) and a modest safe-haven bid in gold (GLD). However, the base rate is very low, the prediction market is thin and noisy, and the sign and size depend heavily on whether any transition would be orderly (policy continuity via VP) or chaotic. Expected magnitudes fall well below the 700bps tradable threshold, so this is a low-confidence, non-tradable research signal.",
+    "key_assumptions": [
+      "A sharp probability jump reflects genuine new information rather than thin-market noise or manipulation",
+      "Investors treat a disorderly presidential exit as net negative for US risk assets",
+      "Safe-haven flows would favor gold during US political instability",
+      "Policy continuity via the Vice President limits the severity of any equity selloff"
+    ],
+    "failure_modes": [
+      "The probability spike is speculative noise in a thin market with no real catalyst \u2014 assets do not move and the signal reverses",
+      "Information is already public/priced, so no incremental asset reaction occurs",
+      "Orderly succession to a same-party VP is read as policy-continuity, muting or reversing the equity-down thesis",
+      "SPY and GLD are broad proxies with many other drivers (rates, earnings, macro) that could swamp any political signal in a 12h window",
+      "Expected moves are below the 700bps tradable bar, so even a correct directional call is not actionable"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

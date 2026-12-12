@@ -1,0 +1,99 @@
+{
+  "card_id": "665472_20261212T230947Z",
+  "card_version": "v1",
+  "card_hash": "bf5887ba7d7cd197a265d845f36202f96f8b4b915a913cb68eaf2721517f6b98",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-12T23:09:47Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665472",
+    "market_slug": "will-syria-join-the-abraham-accords-before-2027",
+    "market_name": "Will Syria join the Abraham Accords before 2027?",
+    "market_url": "https://polymarket.com/market/will-syria-join-the-abraham-accords-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Syria join the Abraham Accords before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Israel equity (broad)",
+      "ticker": "EIS",
+      "tradable_instrument_name": "iShares MSCI Israel ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 60.0,
+      "confidence": 0.28,
+      "confidence_interval_bps": [
+        -120.0,
+        250.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether EIS and Israeli ADRs (e.g., TEVA) show any directional reaction; scan newswires for any official Syria/Israel statements confirming the probability move is informational, not noise.",
+        "1h": "Compare EIS move to broader EM/global equity beta to isolate idiosyncratic Israel component; verify no conflicting Middle East escalation headlines.",
+        "2h": "Reassess whether prediction-market move persisted or reverted; if reverted, treat as noise and stand down.",
+        "6h": "Review US session open reaction in Israeli ADRs and defense names; check Reuters/official channels for diplomatic confirmation.",
+        "12h": "Final check at window close: did any credible reporting corroborate normalization progress? Log whether EIS move materialized and magnitude vs. expectation."
+      },
+      "reasoning": "A sharp rise in the implied probability of Syria normalizing with Israel would signal regional de-escalation and reduced geopolitical risk premium on Israeli assets, modestly supportive for Israeli equities. However, Syria-Israel normalization is a low-base-rate, highly uncertain diplomatic event; even a large probability swing in a thin prediction market rarely produces a clean 12h equity move, and EIS is only loosely exposed to this specific headline versus broader macro, rates, and global risk sentiment. Expected move is well below the 700bps tradable threshold."
+    },
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "commodity",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -40.0,
+      "confidence": 0.22,
+      "confidence_interval_bps": [
+        -200.0,
+        180.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check WTI/Brent front-month tick reaction and whether any Middle East risk-premium narrative is moving in tandem.",
+        "1h": "Isolate oil move from USD and broad commodity beta; confirm no OPEC+ or inventory headlines dominating.",
+        "2h": "Assess persistence of prediction-market signal; if it was a thin-market blip, downgrade.",
+        "6h": "Re-check oil vol (OVX) and risk-premium commentary for any de-escalation pricing.",
+        "12h": "Close-of-window review: log realized oil move and whether diplomatic news corroborated; note weak-proxy caveat."
+      },
+      "reasoning": "Syrian normalization with Israel would represent broad Middle East de-escalation, which could trim the oil geopolitical risk premium. But Syria is not a major oil producer and does not sit on critical export chokepoints, so the direct supply linkage is weak; oil prices are dominated by OPEC+ decisions, inventories, and demand. Any effect is a diffuse sentiment channel, almost certainly far below the 700bps threshold and easily swamped by other drivers. Low confidence, weak proxy."
+    }
+  ],
+  "evidence_used": [
+    "Market question: probability Syria signs an Abraham Accords normalization agreement with Israel before 2027",
+    "Topic: diplomacy_treaty, Middle East region",
+    "General knowledge that Israeli equity risk premia and oil geopolitical premia respond to regional de-escalation/escalation",
+    "Syria is a minor oil producer with no major export chokepoint, limiting direct commodity transmission"
+  ],
+  "uncertainty_notes": [
+    "Syria-Israel normalization is a low-probability, long-horizon event; even large prediction-market swings may be noise in a thin market.",
+    "Mapping from diplomatic probability to liquid-asset returns is diffuse and easily dominated by macro factors.",
+    "Direction could invert if the probability move coincides with regional escalation framing rather than de-escalation.",
+    "If the normalization news were already public, assets would have pre-priced it, leaving no 12h edge."
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of Syria joining the Abraham Accords would be a regional de-escalation signal, modestly supportive for Israeli equities (EIS) and modestly bearish for oil's geopolitical risk premium. Both linkages are weak and diffuse: Syria is not an energy chokepoint and Israeli equity ETFs are dominated by global macro beta. Expected moves are well under the 700bps tradable threshold, so neither prediction is actionable; this is a low-confidence, noisy mapping.",
+    "key_assumptions": [
+      "A probability move reflects genuine new information about normalization progress, not thin-market noise.",
+      "Normalization is interpreted by markets as de-escalation rather than a precursor to conflict.",
+      "The move is not already fully public and priced into assets."
+    ],
+    "failure_modes": [
+      "The prediction-market move reverts as a thin-liquidity artifact with no asset impact.",
+      "News was already public; proxies pre-priced it, leaving no edge.",
+      "EIS and USO are weakly exposed to this specific Syria headline; macro drivers dominate the 12h window.",
+      "Direction reverses if the context is escalation (e.g., Syria normalization amid broader regional conflict) rather than peace.",
+      "Magnitude vastly overstated \u2014 realized moves likely near zero, far below 700bps."
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}
