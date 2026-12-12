@@ -1,0 +1,98 @@
+{
+  "card_id": "665727_20261212T003419Z",
+  "card_version": "v1",
+  "card_hash": "daab5f18c83a79f46fde7ed3dd0511930d0a0e2f7bdc040ef6ed423d48568efa",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-12T00:34:19Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665727",
+    "market_slug": "will-iran-withdraw-from-the-npt-before-2027",
+    "market_name": "Will Iran withdraw from the NPT before 2027?",
+    "market_url": "https://polymarket.com/market/will-iran-withdraw-from-the-npt-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Iran withdraw from the NPT before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 200.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -150.0,
+        800.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether crude futures and USO show any initial bid; scan newswires for any official Iranian NPT statement that may explain a probability jump.",
+        "1h": "Compare oil move against broad risk assets to isolate geopolitical-specific premium vs macro noise.",
+        "2h": "Reassess whether the prediction-market move is sustained or mean-reverting; check Brent-WTI spread and Hormuz shipping chatter.",
+        "6h": "Verify if any diplomatic/IAEA headline corroborates escalation; fade position if no public confirmation emerges.",
+        "12h": "Close window: evaluate whether oil retained risk premium or reverted, and whether the market signal preceded any public news."
+      },
+      "reasoning": "An Iranian NPT withdrawal would mark a sharp escalation of the nuclear standoff, raising the probability of Israeli/US military action and disruption to Gulf oil flows (Strait of Hormuz risk premium). A sudden rise in the implied probability of withdrawal would plausibly push crude higher via a geopolitical risk premium. Oil is the most direct, liquid proxy for Middle East escalation."
+    },
+    {
+      "asset": "Gold",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.38,
+      "confidence_interval_bps": [
+        -100.0,
+        500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check gold spot and GLD for a safe-haven bid alongside any VIX uptick.",
+        "1h": "Disentangle gold move from USD/DXY and real-yield moves to confirm it is haven-driven.",
+        "2h": "Assess persistence; gold often fades geopolitical spikes quickly absent sustained news.",
+        "6h": "Look for corroborating official statements or IAEA/UN reaction before relying on the signal.",
+        "12h": "Close window: determine if gold held gains and whether move correlated with the prediction-market shift."
+      },
+      "reasoning": "Gold is a classic safe-haven that benefits from rising geopolitical tail risk. An Iranian move to exit the NPT would heighten nuclear-crisis fears and could drive modest safe-haven demand. However, gold's response to single-region escalation is typically muted compared to oil, and it depends heavily on the dollar and rates backdrop."
+    }
+  ],
+  "evidence_used": [
+    "Market question: probability Iran formally withdraws from NPT under Article X before 2027",
+    "Topic: diplomacy_treaty, region: middle_east \u2014 directly tied to nuclear escalation risk",
+    "General mapping: Middle East nuclear escalation \u2192 oil risk premium and safe-haven gold demand"
+  ],
+  "uncertainty_notes": [
+    "A prediction-market probability shift is a noisy sensor and may reflect speculation rather than leaked information.",
+    "NPT withdrawal is a slow, telegraphed diplomatic process; a probability move may not translate to immediate asset moves.",
+    "Oil and gold are driven by many macro factors; isolating an Iran-specific signal within a 12h window is difficult.",
+    "The 700bps tradable threshold is unlikely to be met absent concrete confirming news, so these are directional-but-not-tradable calls."
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability that Iran withdraws from the NPT would signal escalating Middle East nuclear-crisis risk, most directly supporting a higher oil risk premium (USO up) and modest safe-haven demand (GLD up). Both mappings are plausible but weak on a 12h horizon: prediction markets are noisy, NPT withdrawal is a telegraphed process, and the proxies respond to many other drivers. Expected moves fall below the 700bps tradable bar, so these are low-confidence, directional research signals rather than actionable trades.",
+    "key_assumptions": [
+      "A probability jump reflects genuine escalation risk rather than pure speculation.",
+      "Markets interpret NPT withdrawal as a step toward weaponization and conflict, raising a geopolitical risk premium.",
+      "Oil and gold remain the most liquid, direct proxies for Middle East nuclear escalation."
+    ],
+    "failure_modes": [
+      "The signal is already public/priced \u2014 a diplomatic announcement widely reported would leave little edge.",
+      "NPT withdrawal is a symbolic/slow process that markets discount, producing no measurable asset move.",
+      "Oil could fall instead if escalation is read as posturing or if broader macro/demand factors dominate.",
+      "Gold's move may be swamped by USD and rate dynamics, making it a weak proxy.",
+      "Mean reversion: geopolitical risk premia often fade within hours absent confirming news."
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

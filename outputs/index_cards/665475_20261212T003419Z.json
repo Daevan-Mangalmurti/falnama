@@ -1,0 +1,99 @@
+{
+  "card_id": "665475_20261212T003419Z",
+  "card_version": "v1",
+  "card_hash": "2fef8cd318e567d5d27a8717c5bca1442dfbb2b0f8c96086134581073b9e7029",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-12T00:34:19Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665475",
+    "market_slug": "will-azerbaijan-join-the-abraham-accords-before-2027",
+    "market_name": "Will Azerbaijan join the Abraham Accords before 2027?",
+    "market_url": "https://polymarket.com/market/will-azerbaijan-join-the-abraham-accords-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Azerbaijan join the Abraham Accords before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Israel equity (broad Israeli stock market)",
+      "ticker": "EIS",
+      "tradable_instrument_name": "iShares MSCI Israel ETF",
+      "asset_class": "etf",
+      "expected_direction": "unclear",
+      "expected_return_12h_bps": 15.0,
+      "confidence": 0.2,
+      "confidence_interval_bps": [
+        -40.0,
+        80.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether EIS or Tel Aviv futures show any reaction and scan newswires for an actual diplomatic announcement vs. pure market speculation.",
+        "1h": "Compare EIS move to broad EM/global equity beta to isolate any Israel-specific component.",
+        "2h": "Look for confirming official statements from Baku or Jerusalem; if none, treat the market move as noise.",
+        "6h": "Reassess against regional risk headlines (Iran, Gaza) that dominate Israeli asset pricing.",
+        "12h": "Mark whether any diplomatic confirmation emerged; if not, conclude no durable asset signal."
+      },
+      "reasoning": "A sharp move in the implied probability of Azerbaijan formally joining the Abraham Accords would be a modest positive for Israeli diplomatic/regional-integration sentiment. However, Azerbaijan and Israel already have deep de facto ties (energy, defense, intelligence), so a formal accord would be largely symbolic and incremental. The Israeli equity market is driven far more by domestic macro, tech earnings, and the broader security situation (Gaza, Iran, Hezbollah) than by a normalization headline with a country that is already a close partner. Expected move is small and noisy."
+    },
+    {
+      "asset": "Crude oil (Azerbaijan is a BTC pipeline exporter and key Israel supplier)",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "commodity",
+      "expected_direction": "unclear",
+      "expected_return_12h_bps": 10.0,
+      "confidence": 0.12,
+      "confidence_interval_bps": [
+        -50.0,
+        60.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check if any oil-flow or pipeline headline accompanies the political move.",
+        "1h": "Compare USO to Brent/WTI spread and broader energy complex to rule out idiosyncratic noise.",
+        "2h": "Confirm no supply-disruption or OPEC news is actually driving crude.",
+        "6h": "Reassess; expect the political market to have no persistent oil effect.",
+        "12h": "Document that the energy linkage was symbolic, not price-moving."
+      },
+      "reasoning": "Azerbaijan supplies a large share of Israel's crude via the Baku-Tbilisi-Ceyhan pipeline, so an explicit normalization could be read as entrenching that energy relationship. But oil prices are set by global supply/demand, OPEC+, and macro \u2014 an Azerbaijan-Israel diplomatic formalization has negligible marginal impact on barrels. This is a very weak proxy and included only to flag that the direct energy link does not translate into a tradable oil signal."
+    }
+  ],
+  "evidence_used": [
+    "Market question on Azerbaijan formally joining the Abraham Accords by end-2026",
+    "Known pre-existing deep Azerbaijan-Israel ties: energy (BTC pipeline crude to Israel), defense procurement, intelligence cooperation",
+    "Israeli equity is dominated by domestic tech, macro, and regional security risk rather than incremental normalization headlines",
+    "No liquid, directly-exposed Azerbaijan-specific tradable instrument exists for US/global investors"
+  ],
+  "uncertainty_notes": [
+    "A formal accord would be largely symbolic given existing ties, limiting market impact",
+    "No clean liquid proxy for Azerbaijan risk exists",
+    "Israeli assets are far more sensitive to Iran/Gaza/Hezbollah news than to this diplomatic track",
+    "A probability move could reflect thin prediction-market liquidity rather than genuine information leakage"
+  ],
+  "llm_justification": {
+    "summary": "The market on Azerbaijan joining the Abraham Accords maps only weakly to liquid public assets. Azerbaijan and Israel already maintain deep energy, defense, and intelligence ties, so a formal normalization would be largely symbolic. The closest proxies \u2014 Israeli equity (EIS) and crude oil (USO, via Azerbaijan's role as an Israeli oil supplier) \u2014 have minimal expected sensitivity to this headline, which is dwarfed by domestic macro and regional security drivers. No prediction meets the 700bps tradability threshold; this is best characterized as a low-conviction, non-tradable signal.",
+    "key_assumptions": [
+      "Azerbaijan-Israel relations are already deep, making formalization incremental",
+      "Global/macro factors dominate both Israeli equity and oil pricing",
+      "Prediction-market probability moves may reflect noise or thin liquidity rather than leaked information"
+    ],
+    "failure_modes": [
+      "The relationship is already public and well-known, so any accord carries little new information",
+      "Chosen proxies (EIS, USO) are only weakly exposed to Azerbaijan-specific diplomacy",
+      "A probability spike could be driven by prediction-market noise, not real developments",
+      "Israeli asset moves over the window could be entirely attributable to unrelated regional security news, creating false attribution",
+      "Direction is genuinely unclear \u2014 normalization is mildly positive but could also signal regional realignment that cuts other ways"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

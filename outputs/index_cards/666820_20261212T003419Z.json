@@ -1,0 +1,99 @@
+{
+  "card_id": "666820_20261212T003419Z",
+  "card_version": "v1",
+  "card_hash": "c6b78da0feaae496684ab7e0487f5ecea159ed1331616742c87dd29ce75273bb",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-12T00:34:19Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666820",
+    "market_slug": "us-agrees-to-a-new-trade-deal-with-brazil-before-2027",
+    "market_name": "U.S. agrees to a new trade deal with \"Brazil\" before 2027?",
+    "market_url": "https://polymarket.com/market/us-agrees-to-a-new-trade-deal-with-brazil-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. agrees to a new trade deal with \"Brazil\" before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Brazil equity (broad)",
+      "ticker": "EWZ",
+      "tradable_instrument_name": "iShares MSCI Brazil ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.28,
+      "confidence_interval_bps": [
+        -150.0,
+        450.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether EWZ and USD/BRL are moving together with any Brazil trade headlines; confirm the Polymarket probability jump is real and not thin-book noise.",
+        "1h": "Compare EWZ move vs broad EM (EEM) to isolate Brazil-specific vs global beta.",
+        "2h": "Scan for official statements from USTR, Itamaraty, or White House on trade talks that could justify the probability move.",
+        "6h": "Reassess whether move persists into U.S. session liquidity; fade if no corroborating news.",
+        "12h": "Mark final EWZ return vs forecast; log whether probability move led, lagged, or decoupled from price."
+      },
+      "reasoning": "A sharp rise in the implied probability that the U.S. enacts a trade deal with Brazil would signal de-escalation of the 2025 U.S.-Brazil tariff/political friction and improved export access for Brazilian goods. That is directionally positive for Brazilian large-caps (commodity exporters, financials) that dominate EWZ. However, the resolution horizon runs to end-2026 and requires the deal to 'become law' (ratification/Congressional-Executive Agreement), an extremely high and slow bar that rarely shifts spot equity much over 12h. The leak-to-price channel is weak and diffuse."
+    },
+    {
+      "asset": "Brazilian real (FX proxy)",
+      "ticker": "BZF",
+      "tradable_instrument_name": "WisdomTree Brazilian Real Strategy Fund",
+      "asset_class": "fx_proxy",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 80.0,
+      "confidence": 0.25,
+      "confidence_interval_bps": [
+        -120.0,
+        300.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Verify USD/BRL direction and whether BZF tracks; confirm the prediction-market move magnitude.",
+        "1h": "Check DXY and broad risk tone to separate BRL-specific move from dollar flows.",
+        "2h": "Look for Brazilian central bank or fiscal headlines that could dominate FX.",
+        "6h": "Reassess persistence; if move is noise-driven, expect mean reversion.",
+        "12h": "Record final BZF return vs forecast and note correlation with EWZ."
+      },
+      "reasoning": "Improved odds of a U.S.-Brazil trade agreement imply stronger trade/investment flows and reduced tariff risk, modestly BRL-supportive. But BRL is dominated by domestic fiscal/rates policy, Selic, and global risk appetite; a long-dated trade-deal probability shift is a minor, low-signal driver over 12h. BZF is also relatively illiquid."
+    }
+  ],
+  "evidence_used": [
+    "Market question: U.S.-Brazil trade deal becoming law before 2027",
+    "Resolution requires formal enactment (Senate ratification or Congressional-Executive Agreement), a slow, high bar",
+    "2025 context of elevated U.S.-Brazil trade and political tension makes a near-term legal deal unlikely",
+    "EWZ and BZF as the most liquid Brazil-exposed public proxies"
+  ],
+  "uncertainty_notes": [
+    "Direction of the actual probability move is assumed (Yes rising); a drop in Yes odds would flip signs",
+    "12h window is far too short relative to the end-2026 resolution horizon for strong price transmission",
+    "Prediction-market liquidity on long-dated geopolitical questions is thin and prone to noise",
+    "Brazilian assets are driven far more by domestic fiscal/rates and global risk than by U.S. trade-deal legal status"
+  ],
+  "llm_justification": {
+    "summary": "A sharp increase in the implied probability of a U.S.-Brazil trade deal becoming law by 2026 would be mildly bullish for Brazilian equities (EWZ) and the real (BZF) via reduced tariff risk and improved trade access. But the mapping is weak: the resolution horizon is far-dated, the legal bar is high and slow, and Brazilian assets are dominated by domestic and global-risk factors. Expected 12h moves are well below the 700bps tradable threshold, so this is a low-confidence, non-tradable research mapping.",
+    "key_assumptions": [
+      "The prediction-market move reflects rising Yes probability (de-escalation)",
+      "EWZ and BZF are the relevant liquid proxies for Brazil trade sentiment",
+      "Any leaked information is genuine news rather than book noise"
+    ],
+    "failure_modes": [
+      "Move reverses as a thin, illiquid long-dated market mean-reverts",
+      "Direction assumption wrong \u2014 a falling Yes probability would invert the thesis",
+      "Information already public/priced, so no incremental equity/FX reaction",
+      "Proxy exposure too weak \u2014 Brazil asset moves dominated by Selic, fiscal, or global risk, swamping any trade-deal signal",
+      "Long resolution horizon (end-2026) means near-zero 12h price transmission"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

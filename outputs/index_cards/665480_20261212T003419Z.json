@@ -1,0 +1,99 @@
+{
+  "card_id": "665480_20261212T003419Z",
+  "card_version": "v1",
+  "card_hash": "01140df173bfa516042169356720c12df366403237ef2d9f79e5051c74311a30",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-12T00:34:19Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665480",
+    "market_slug": "will-us-withdraw-from-nato-before-2027-348-975-598-224-737",
+    "market_name": "Will US withdraw from NATO before 2027?",
+    "market_url": "https://polymarket.com/market/will-us-withdraw-from-nato-before-2027-348-975-598-224-737",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will US withdraw from NATO before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "European equities",
+      "ticker": "EZU",
+      "tradable_instrument_name": "iShares MSCI Eurozone ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -250.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -800.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the Polymarket probability move is corroborated by any headline/newswire (NATO, White House) or is isolated market noise; check EUR/USD and Bund futures for confirmation.",
+        "1h": "Compare EZU/VGK pre-market or live move vs US index move to isolate Europe-specific risk premium; watch German DAX and defense names for divergence.",
+        "2h": "Re-check if any official denunciation reporting has emerged; if purely speculative and reverting, downgrade conviction.",
+        "6h": "Assess whether European equity weakness persists into the session and whether safe-haven flows (gold, CHF, Bund) confirm a genuine risk event.",
+        "12h": "Evaluate total EZU move vs 700bps threshold; mark whether the prediction-market signal led or lagged any public confirmation."
+      },
+      "reasoning": "A sharp rise in the implied probability of a US NATO withdrawal would raise European security risk premia materially. The US security guarantee underpins European stability; a credible withdrawal signal would increase geopolitical tail risk, raise defense-spending fiscal burdens, and pressure broad eurozone equities lower as foreign and domestic capital reprices. EZU is a liquid, diversified proxy for the directly-exposed region."
+    },
+    {
+      "asset": "Gold",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "commodity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 180.0,
+      "confidence": 0.28,
+      "confidence_interval_bps": [
+        -100.0,
+        600.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm whether the probability move coincides with real news; check spot gold, DXY, and Treasury yields for safe-haven confirmation.",
+        "1h": "Watch whether gold's move is driven by this event vs unrelated macro (CPI, Fed, dollar); isolate the geopolitical component.",
+        "2h": "Reassess if the signal reverts\u2014gold often fades speculative-only shocks quickly.",
+        "6h": "Check persistence of safe-haven bid and correlation with equity weakness.",
+        "12h": "Measure total GLD move; note this is unlikely to clear 700bps absent actual official action."
+      },
+      "reasoning": "A credible shock to the Western alliance structure is a classic safe-haven catalyst. Elevated odds of US NATO withdrawal would increase geopolitical uncertainty and reserve-diversification pressure, supporting gold. GLD is the most liquid proxy. Magnitude is capped because gold reacts to realized escalation more than to prediction-market repricing alone."
+    }
+  ],
+  "evidence_used": [
+    "Market question resolves Yes only on formal Article 13 denunciation or official withdrawal notice by end-2026",
+    "Resolution explicitly ignores exit from integrated command\u2014so it tracks a hard legal/political act",
+    "US security guarantee is foundational to European equity and FX risk premia",
+    "Gold and European assets are standard proxies for alliance-structure and geopolitical shocks"
+  ],
+  "uncertainty_notes": [
+    "Prediction-market probability moving is not the same as the event occurring; most moves are noise or sentiment, not leaked information",
+    "A 12h window rarely captures a slow-moving diplomatic/legal process like NATO withdrawal",
+    "Expected magnitudes likely fall below the 700bps tradable threshold unless an actual official notice surfaces",
+    "European defense stocks could rise even as broad equities fall, muddying the equity signal"
+  ],
+  "llm_justification": {
+    "summary": "A sharp increase in the implied odds of a US NATO withdrawal would signal elevated European security tail risk. The cleanest liquid implications are broad eurozone equities lower (security premium repricing) and gold higher (safe-haven demand). However, the mapping is weak on a 12h horizon because this is a slow legal/political process and prediction-market repricing alone rarely drives large realized asset moves; confidence is low and magnitudes likely sub-threshold absent an actual official denunciation.",
+    "key_assumptions": [
+      "A notable probability move reflects some incremental information rather than pure noise",
+      "Market participants treat US NATO withdrawal as a material negative for European risk assets",
+      "Gold retains its safe-haven function during alliance-structure shocks"
+    ],
+    "failure_modes": [
+      "The probability spike reverses quickly or reflects low-liquidity Polymarket noise with no real catalyst",
+      "The event is already widely discussed/public, so public markets have pre-priced it and show no reaction",
+      "EZU is only partially exposed; European defense strength could offset broad weakness, flipping or muting the equity move",
+      "On a 12h window nothing official materializes, so realized moves stay well under 700bps and the signal is untradable",
+      "Macro drivers (Fed, dollar, data) dominate gold and equities, swamping the geopolitical component"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

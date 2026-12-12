@@ -1,0 +1,78 @@
+market_id,market_name,concentration_available,concentration_tier,concentration_red_flag,top1_wallet_share,top3_wallet_share,wallet_gini,concentration_reason
+667075,Consensys IPO closing market cap above $3B?,True,concentrated_thin,False,0.1544,0.361,0.8435,"concentrated, but market is thin where concentration is unremarkable"
+666821,"U.S. agrees to a new trade deal with ""Japan"" before 2027?",True,diffuse,False,0.0596,0.17,0.6922,wallet participation is diffuse
+665483,Will Trump cut long term capital gains tax before 2027?,True,diffuse,False,0.1358,0.2848,0.6129,wallet participation is diffuse
+677356,"Will India strike Pakistan by December 31, 2026?",True,red_flag,True,0.0665,0.1778,0.8386,"THICK market moved by a few wallets (top1=7%, top3=18%, gini=0.84)"
+665414,Israel and Lebanon normalize relations before 2027?,True,red_flag,True,0.0899,0.2189,0.8423,"THICK market moved by a few wallets (top1=9%, top3=22%, gini=0.84)"
+666819,"U.S. agrees to a new trade deal with ""Canada"" before 2027?",True,concentrated_thin,False,0.3927,0.5476,0.8679,"concentrated, but market is thin where concentration is unremarkable"
+665484,Israel x Turkey military clash before 2027?,True,red_flag,True,0.1359,0.3238,0.8632,"THICK market moved by a few wallets (top1=14%, top3=32%, gini=0.86)"
+665243,NATO article 5 before 2027?,True,red_flag,True,0.1265,0.3337,0.8773,"THICK market moved by a few wallets (top1=13%, top3=33%, gini=0.88)"
+666818,"U.S. agrees to a new trade deal with ""India"" before 2027?",True,red_flag,True,0.1313,0.2955,0.8088,"THICK market moved by a few wallets (top1=13%, top3=30%, gini=0.81)"
+653788,OpenAI announces it has achieved AGI before 2027?,True,red_flag,True,0.1524,0.2551,0.8359,"THICK market moved by a few wallets (top1=15%, top3=26%, gini=0.84)"
+665409,Will Trump cut corporate taxes before 2027?,True,diffuse,False,0.0905,0.2205,0.7457,wallet participation is diffuse
+676785,OpenAI IPO before 2027?,True,red_flag,True,0.2044,0.3241,0.8405,"THICK market moved by a few wallets (top1=20%, top3=32%, gini=0.84)"
+665224,"Ukraine signs peace deal with Russia by December 31, 2026?",True,red_flag,True,0.0892,0.2142,0.8475,"THICK market moved by a few wallets (top1=9%, top3=21%, gini=0.85)"
+665218,Israel and Saudi Arabia normalize relations before 2027?,True,red_flag,True,0.177,0.3243,0.8975,"THICK market moved by a few wallets (top1=18%, top3=32%, gini=0.90)"
+667073,Consensys IPO closing market cap above $1B?,True,red_flag,True,0.0321,0.0748,0.8014,"THICK market moved by a few wallets (top1=3%, top3=7%, gini=0.80)"
+665374,Will the U.S. invade Iran before 2027?,True,red_flag,True,0.1408,0.3562,0.9288,"THICK market moved by a few wallets (top1=14%, top3=36%, gini=0.93)"
+666820,"U.S. agrees to a new trade deal with ""Brazil"" before 2027?",True,diffuse,False,0.1491,0.3665,0.729,wallet participation is diffuse
+665475,Will Azerbaijan join the Abraham Accords before 2027?,True,diffuse,False,0.0336,0.0919,0.6495,wallet participation is diffuse
+665410,"Will Ukraine agree to give up the rest of Donbas by December 31, 2026?",True,diffuse,False,0.0657,0.1293,0.7307,wallet participation is diffuse
+667083,Will Zelenskyy and Putin meet next in US before 2027?,True,red_flag,True,0.1121,0.2763,0.8376,"THICK market moved by a few wallets (top1=11%, top3=28%, gini=0.84)"
+666822,"U.S. agrees to a new trade deal with ""Indonesia"" before 2027?",True,concentrated_thin,False,0.2821,0.4552,0.8231,"concentrated, but market is thin where concentration is unremarkable"
+560317,"Putin out as President of Russia by December 31, 2026?",True,red_flag,True,0.2875,0.4522,0.9383,"THICK market moved by a few wallets (top1=29%, top3=45%, gini=0.94)"
+677403,"US recognizes Russian sovereignty over Ukraine by December 31, 2026?",True,diffuse,False,0.02,0.051,0.7033,wallet participation is diffuse
+676827,OpenAI acquired before 2027?,True,concentrated_thin,False,0.6477,0.7263,0.8961,"concentrated, but market is thin where concentration is unremarkable"
+677404,"China x India military clash by December 31, 2026?",True,red_flag,True,0.1104,0.2395,0.8773,"THICK market moved by a few wallets (top1=11%, top3=24%, gini=0.88)"
+677367,China coup attempt before 2027?,True,red_flag,True,0.0562,0.1435,0.8446,"THICK market moved by a few wallets (top1=6%, top3=14%, gini=0.84)"
+665353,"Ukraine agrees not to join NATO by December 31, 2026?",True,red_flag,True,0.1226,0.3099,0.8934,"THICK market moved by a few wallets (top1=12%, top3=31%, gini=0.89)"
+677407,China x Taiwan military clash before 2027?,True,red_flag,True,0.1068,0.2149,0.8187,"THICK market moved by a few wallets (top1=11%, top3=21%, gini=0.82)"
+665738,"Ahmed al-Sharaa out as leader of Syria by December 31, 2026?",True,diffuse,False,0.0626,0.1653,0.7812,wallet participation is diffuse
+608368,"Will OpenAI not IPO by December 31, 2026?",True,red_flag,True,0.2964,0.453,0.9153,"THICK market moved by a few wallets (top1=30%, top3=45%, gini=0.92)"
+665485,U.S. forces in Gaza before 2027?,True,diffuse,False,0.0188,0.0502,0.5123,wallet participation is diffuse
+676802,Musk out as Tesla CEO before 2027?,True,concentrated_thin,False,0.0858,0.2254,0.8054,"concentrated, but market is thin where concentration is unremarkable"
+665727,Will Iran withdraw from the NPT before 2027?,True,red_flag,True,0.0704,0.19,0.8804,"THICK market moved by a few wallets (top1=7%, top3=19%, gini=0.88)"
+665474,Will Saudi Arabia join the Abraham Accords before 2027?,True,red_flag,True,0.0778,0.2277,0.8383,"THICK market moved by a few wallets (top1=8%, top3=23%, gini=0.84)"
+567690,"Erdoğan out by December 31, 2026?",True,red_flag,True,0.1215,0.2978,0.9097,"THICK market moved by a few wallets (top1=12%, top3=30%, gini=0.91)"
+676846,Anthropic acquired before 2027?,True,red_flag,True,0.1205,0.293,0.8299,"THICK market moved by a few wallets (top1=12%, top3=29%, gini=0.83)"
+665506,Lee Jae-myung impeached before 2027?,True,red_flag,True,0.1403,0.3232,0.8404,"THICK market moved by a few wallets (top1=14%, top3=32%, gini=0.84)"
+665515,Will Israel annex West Bank territory before 2027?,True,diffuse,False,0.0669,0.1473,0.7979,wallet participation is diffuse
+665419,Milei out as President of Argentina before 2027?,True,diffuse,False,0.0322,0.0802,0.7548,wallet participation is diffuse
+568116,"Will Trump be impeached by December 31, 2026?",True,red_flag,True,0.1183,0.2738,0.8542,"THICK market moved by a few wallets (top1=12%, top3=27%, gini=0.85)"
+616903,Will 1 Fed rate cut happen in 2026?,True,red_flag,True,0.1039,0.2236,0.8401,"THICK market moved by a few wallets (top1=10%, top3=22%, gini=0.84)"
+616905,Will 3 Fed rate cuts happen in 2026?,True,red_flag,True,0.227,0.394,0.917,"THICK market moved by a few wallets (top1=23%, top3=39%, gini=0.92)"
+665480,Will US withdraw from NATO before 2027?,True,red_flag,True,0.0929,0.2369,0.8445,"THICK market moved by a few wallets (top1=9%, top3=24%, gini=0.84)"
+665459,Will North Korea invade South Korea before 2027?,True,red_flag,True,0.2019,0.2612,0.8192,"THICK market moved by a few wallets (top1=20%, top3=26%, gini=0.82)"
+656312,Will OpenAI IPO by December 31 2026?,True,red_flag,True,0.0821,0.2418,0.821,"THICK market moved by a few wallets (top1=8%, top3=24%, gini=0.82)"
+616904,Will 2 Fed rate cuts happen in 2026?,True,red_flag,True,0.06,0.1661,0.8416,"THICK market moved by a few wallets (top1=6%, top3=17%, gini=0.84)"
+677394,"Modi out by December 31, 2026?",True,red_flag,True,0.1408,0.3719,0.8992,"THICK market moved by a few wallets (top1=14%, top3=37%, gini=0.90)"
+677375,Will Russia rejoin the G7 before 2027?,True,diffuse,False,0.0778,0.1345,0.8,wallet participation is diffuse
+667074,Consensys IPO closing market cap above $2B?,True,diffuse,False,0.0776,0.2064,0.7757,wallet participation is diffuse
+677147,Fed emergency rate cut before 2027?,True,red_flag,True,0.1543,0.2904,0.8617,"THICK market moved by a few wallets (top1=15%, top3=29%, gini=0.86)"
+667068,Will Trump resign before 2027?,True,red_flag,True,0.0877,0.2169,0.8248,"THICK market moved by a few wallets (top1=9%, top3=22%, gini=0.82)"
+568117,"Will Trump resign by December 31, 2026?",True,red_flag,True,0.1772,0.3915,0.9047,"THICK market moved by a few wallets (top1=18%, top3=39%, gini=0.90)"
+608367,Will OpenAI’s market cap be $1.5T or greater at market close on IPO day?,True,diffuse,False,0.0867,0.2034,0.7618,wallet participation is diffuse
+666861,Trump out as President before 2027?,True,red_flag,True,0.2294,0.4842,0.9377,"THICK market moved by a few wallets (top1=23%, top3=48%, gini=0.94)"
+608365,Will OpenAI’s market cap be between $1T and $1.25T at market close on IPO day?,True,diffuse,False,0.0548,0.138,0.7671,wallet participation is diffuse
+665420,Fed abolished before 2027?,True,diffuse,False,0.1689,0.2872,0.709,wallet participation is diffuse
+616914,Will 12 or more Fed rate cuts happen in 2026?,True,red_flag,True,0.3345,0.6303,0.9479,"THICK market moved by a few wallets (top1=33%, top3=63%, gini=0.95)"
+665514,"Nord Stream pipeline turned on by December 31, 2026?",True,diffuse,False,0.0141,0.0341,0.7151,wallet participation is diffuse
+667077,Will Zelenskyy and Putin meet next in Russia before 2027?,True,diffuse,False,0.268,0.4125,0.7925,wallet participation is diffuse
+665495,Ukraine joins NATO before 2027?,True,red_flag,True,0.1328,0.3093,0.837,"THICK market moved by a few wallets (top1=13%, top3=31%, gini=0.84)"
+677341,Major U.S. bank bailout before 2027?,True,diffuse,False,0.221,0.484,0.7656,wallet participation is diffuse
+567621,Will China invade Taiwan by end of 2026?,True,red_flag,True,0.1645,0.3525,0.9451,"THICK market moved by a few wallets (top1=16%, top3=35%, gini=0.95)"
+667081,Will Zelenskyy and Putin meet next in Qatar / UAE before 2027?,True,red_flag,True,0.1043,0.2694,0.8272,"THICK market moved by a few wallets (top1=10%, top3=27%, gini=0.83)"
+656313,OpenAI $1t+ IPO before 2027?,True,red_flag,True,0.1134,0.2263,0.8142,"THICK market moved by a few wallets (top1=11%, top3=23%, gini=0.81)"
+667076,Will Zelenskyy and Putin meet next in Turkey before 2027?,True,diffuse,False,0.0841,0.2376,0.7904,wallet participation is diffuse
+616908,Will 6 Fed rate cuts happen in 2026?,True,red_flag,True,0.4667,0.658,0.9207,"THICK market moved by a few wallets (top1=47%, top3=66%, gini=0.92)"
+616907,Will 5 Fed rate cuts happen in 2026?,True,red_flag,True,0.2799,0.5196,0.8915,"THICK market moved by a few wallets (top1=28%, top3=52%, gini=0.89)"
+616913,Will 11 Fed rate cuts happen in 2026?,True,red_flag,True,0.3056,0.5716,0.9384,"THICK market moved by a few wallets (top1=31%, top3=57%, gini=0.94)"
+616912,Will 10 Fed rate cuts happen in 2026?,True,red_flag,True,0.1561,0.3517,0.8941,"THICK market moved by a few wallets (top1=16%, top3=35%, gini=0.89)"
+616910,Will 8 Fed rate cuts happen in 2026?,True,red_flag,True,0.1434,0.3246,0.8572,"THICK market moved by a few wallets (top1=14%, top3=32%, gini=0.86)"
+616911,Will 9 Fed rate cuts happen in 2026?,True,red_flag,True,0.1949,0.4501,0.8861,"THICK market moved by a few wallets (top1=19%, top3=45%, gini=0.89)"
+667078,Will Zelenskyy and Putin meet next in Italy / Vatican before 2027?,True,red_flag,True,0.0846,0.2147,0.8187,"THICK market moved by a few wallets (top1=8%, top3=21%, gini=0.82)"
+667082,Will Zelenskyy and Putin meet next in Saudi Arabia before 2027?,True,diffuse,False,0.0878,0.2348,0.7408,wallet participation is diffuse
+667080,Will Zelenskyy and Putin meet next in China before 2027?,True,diffuse,False,0.0798,0.1968,0.6428,wallet participation is diffuse
+667079,Will Zelenskyy and Putin meet next in Ukraine before 2027?,True,diffuse,False,0.2961,0.4713,0.7771,wallet participation is diffuse
+608366,Will OpenAI’s market cap be between $1.25T and $1.5T at market close on IPO day?,True,diffuse,False,0.0658,0.1504,0.7562,wallet participation is diffuse
+608363,Will OpenAI’s market cap be between $500B and $750B at market close on IPO day?,True,diffuse,False,0.1018,0.1978,0.7438,wallet participation is diffuse
