@@ -1,0 +1,98 @@
+{
+  "card_id": "616907_20261213T225429Z",
+  "card_version": "v1",
+  "card_hash": "efb50f3c2b2e98bb079428301c112fa86bcd98082ad423bb7f927d330b3cdb00",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-13T22:54:29Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "616907",
+    "market_slug": "will-5-fed-rate-cuts-happen-in-2026",
+    "market_name": "Will 5 Fed rate cuts happen in 2026?",
+    "market_url": "https://polymarket.com/market/will-5-fed-rate-cuts-happen-in-2026",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will 5 Fed rate cuts happen in 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Long-dated US Treasuries",
+      "ticker": "TLT",
+      "tradable_instrument_name": "iShares 20+ Year Treasury Bond ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 60.0,
+      "confidence": 0.55,
+      "confidence_interval_bps": [
+        -40.0,
+        180.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the market probability move is corroborated by fed funds futures / SOFR curve repricing or is isolated to the Polymarket contract.",
+        "1h": "Compare TLT and 2s10s move vs the probability shift; confirm no competing macro print (CPI, jobs) is the real driver.",
+        "2h": "Reassess if move persisted; look at MOVE index and real yields to gauge whether dovish repricing is sustained.",
+        "6h": "Check Fed speaker headlines or data releases that could have caused or reversed the dovish shift.",
+        "12h": "Evaluate whether TLT held the direction into window close; mark whether signal was noise or a real leak."
+      },
+      "reasoning": "A sharp rise in the implied probability of 5 Fed cuts in 2026 signals a markedly more dovish rate path than currently priced. More cumulative cuts means lower expected policy rates and lower discount rates, which pushes Treasury prices up (yields down). TLT is the most rate-sensitive liquid proxy, so it should rally on a dovish repricing. Direction is reasonably clean, but magnitude over 12h is modest and far below the 700bps tradable threshold."
+    },
+    {
+      "asset": "US Dollar",
+      "ticker": "UUP",
+      "tradable_instrument_name": "Invesco DB US Dollar Index Bullish Fund",
+      "asset_class": "fx_proxy",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -35.0,
+      "confidence": 0.48,
+      "confidence_interval_bps": [
+        -120.0,
+        50.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm DXY move aligns with the rate-cut repricing rather than a risk-off haven bid.",
+        "1h": "Check EURUSD and USDJPY for consistency with a pure differential-driven dollar move.",
+        "2h": "Reassess whether dollar weakness persists or reverses on safe-haven flows.",
+        "6h": "Scan for intervening macro/geopolitical news affecting the dollar independently.",
+        "12h": "Mark final dollar direction vs the signal; note weak-proxy caveat if inconsistent."
+      },
+      "reasoning": "More expected Fed cuts narrows US rate differentials versus other currencies, which is typically dollar-negative. A dovish repricing toward 5 cuts would weigh on the DXY/UUP. However, the dollar also behaves as a risk-haven, so the relationship is weaker and noisier than the rates link; confidence is lower and magnitude is small, well below the tradable threshold."
+    }
+  ],
+  "evidence_used": [
+    "Market question ties resolution to cumulative number of 25bp Fed cuts in 2026",
+    "Dovish rate-path repricing lowers discount rates and benefits long-duration bonds",
+    "Narrower rate differentials from more cuts are generally dollar-negative",
+    "Long-end Treasuries and the dollar index are the most liquid, direct proxies for Fed path expectations"
+  ],
+  "uncertainty_notes": [
+    "A 5-cut strike is a tail outcome; a probability move there may reflect thin liquidity rather than genuine information",
+    "12h asset moves from a single prediction-market shift are typically tiny (tens of bps), nowhere near the 700bps tradable bar",
+    "Mislabeled primary topic ('military_conflict') suggests metadata is unreliable; the question is purely monetary-policy",
+    "Scheduled macro data or Fed communications, not the prediction market, usually drive rates \u2014 reverse causality risk"
+  ],
+  "llm_justification": {
+    "summary": "This is a monetary-policy market: a sharp rise in the implied probability of 5 Fed cuts in 2026 implies a more dovish rate path than priced. The cleanest liquid implications are a rally in long-dated Treasuries (TLT up, yields down) and a modest decline in the US dollar (UUP down) on narrower rate differentials. Both are directionally plausible but small over a 12h window and far below the 700bps tradable threshold, so this is a research observation, not a trade signal.",
+    "key_assumptions": [
+      "A probability move toward 5 cuts reflects genuine dovish expectations, not contract-specific noise",
+      "Treasury and FX markets have not already fully priced the same dovish shift",
+      "No overriding risk-off or geopolitical shock dominates the dollar in the window"
+    ],
+    "failure_modes": [
+      "The prediction-market move reverses or is illiquid noise, with no asset follow-through",
+      "The dovish information is already public (priced into SOFR futures), so TLT/UUP do not move",
+      "Dollar acts as a haven and rises despite more expected cuts, breaking the FX mapping",
+      "Causality runs from rates data to the prediction market, not vice versa, so there is no leak to exploit"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

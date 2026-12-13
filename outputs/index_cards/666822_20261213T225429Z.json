@@ -1,0 +1,99 @@
+{
+  "card_id": "666822_20261213T225429Z",
+  "card_version": "v1",
+  "card_hash": "a526b4cef6e7968755a973be69ba8070dbb4772684dc737bf34164d35eb773b5",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-13T22:54:29Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "666822",
+    "market_slug": "us-agrees-to-a-new-trade-deal-with-indonesia-before-2027",
+    "market_name": "U.S. agrees to a new trade deal with \"Indonesia\" before 2027?",
+    "market_url": "https://polymarket.com/market/us-agrees-to-a-new-trade-deal-with-indonesia-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "U.S. agrees to a new trade deal with \"Indonesia\" before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Indonesia equity risk",
+      "ticker": "EIDO",
+      "tradable_instrument_name": "iShares MSCI Indonesia ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 40.0,
+      "confidence": 0.28,
+      "confidence_interval_bps": [
+        -60.0,
+        180.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check for any Reuters/Bloomberg headline on US-Indonesia trade negotiations or a USTR statement that could explain a probability move.",
+        "1h": "Compare EIDO premarket/intraday against broader EM ETF (EEM) to isolate Indonesia-specific vs. beta moves.",
+        "2h": "Monitor USD/IDR (rupiah) for confirming currency strength; divergence would weaken the thesis.",
+        "6h": "Reassess whether news flow is substantive (binding agreement text) or just rhetoric; fade if purely speculative.",
+        "12h": "Evaluate whether EIDO sustained any move or reverted to EM beta; log realized vs. expected."
+      },
+      "reasoning": "A sharp rise in the implied odds of a US-Indonesia trade deal would modestly improve the outlook for Indonesian exporters and broad market sentiment, benefiting the most liquid US-listed Indonesia proxy (EIDO). However, the market resolution window extends to end-2026, so any single-day probability jump maps only weakly into a 12-hour equity move. Trade deals are typically telegraphed well in advance via diplomatic channels and partial framework announcements, limiting surprise. The magnitude is far below the 700bps tradable threshold."
+    },
+    {
+      "asset": "Indonesian rupiah (FX proxy)",
+      "ticker": "CEW",
+      "tradable_instrument_name": "WisdomTree Emerging Currency Strategy Fund",
+      "asset_class": "fx_proxy",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 15.0,
+      "confidence": 0.2,
+      "confidence_interval_bps": [
+        -40.0,
+        90.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Scan for USD/IDR spot move and any Bank Indonesia or Treasury commentary.",
+        "1h": "Check whether broad USD (DXY) is driving CEW rather than Indonesia-specific news.",
+        "2h": "Confirm directional consistency between EIDO and USD/IDR.",
+        "6h": "Reassess if trade headline is concrete; otherwise treat as noise.",
+        "12h": "Log realized CEW move and note weak-proxy caveat for calibration."
+      },
+      "reasoning": "A credible US-Indonesia trade deal would be mildly supportive of the rupiah via improved trade/capital flows, but there is no clean, liquid single-currency IDR instrument in US markets, so a broad EM currency basket (CEW) is a very weak proxy that dilutes any Indonesia-specific signal. This is a low-conviction, low-magnitude mapping included only for completeness."
+    }
+  ],
+  "evidence_used": [
+    "Market question text: FTA with Indonesia becoming US law before Dec 31 2026",
+    "Primary topic trade_policy, region united_states",
+    "Most liquid Indonesia public-market proxies are EIDO (equity) and USD/IDR (FX)",
+    "Long resolution horizon (end-2026) dilutes 12h impact"
+  ],
+  "uncertainty_notes": [
+    "Resolution window is >1 year out, so single-day probability moves have minimal near-term asset impact",
+    "Trade negotiations are usually publicly telegraphed, reducing information leakage edge",
+    "No liquid US-listed pure-IDR instrument; FX proxy is a basket",
+    "EIDO is thinly traded relative to major ETFs, adding idiosyncratic noise"
+  ],
+  "llm_justification": {
+    "summary": "A US-Indonesia trade deal market maps most directly to Indonesian equity (EIDO) and secondarily to the rupiah, both with an upward bias on rising deal odds. But the long resolution horizon, the typically public nature of trade negotiations, and weak/thin proxies make this a low-confidence, sub-threshold signal. Neither prediction clears the 700bps tradable bar; this is best treated as research-only.",
+    "key_assumptions": [
+      "A higher implied deal probability is net positive for Indonesian assets",
+      "EIDO and USD/IDR are the cleanest available liquid proxies",
+      "Any probability move reflects genuine new information rather than noise"
+    ],
+    "failure_modes": [
+      "The move reverses as a speculative headline fails to materialize into binding agreement",
+      "Deal progress was already public (framework announcements), so no asset reaction",
+      "EIDO/CEW are weakly or diffusely exposed, swamped by EM beta and USD moves",
+      "A trade deal could hurt specific Indonesian import-competing sectors, making net equity direction ambiguous",
+      "12h window too short for a 2026-resolution event to show meaningful price impact"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}
