@@ -1,0 +1,96 @@
+{
+  "card_id": "616905_20261215T034345Z",
+  "card_version": "v1",
+  "card_hash": "830149d1a6b035adc97dc14411f9c4de6336bb6afc80df1084e755db4e69fe34",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-15T03:43:45Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "616905",
+    "market_slug": "will-3-fed-rate-cuts-happen-in-2026",
+    "market_name": "Will 3 Fed rate cuts happen in 2026?",
+    "market_url": "https://polymarket.com/market/will-3-fed-rate-cuts-happen-in-2026",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will 3 Fed rate cuts happen in 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "US long-duration Treasuries",
+      "ticker": "TLT",
+      "tradable_instrument_name": "iShares 20+ Year Treasury Bond ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 40.0,
+      "confidence": 0.5,
+      "confidence_interval_bps": [
+        -60.0,
+        140.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the implied cut probability move persists and whether 2y/10y yields are moving consistently with the signal.",
+        "1h": "Compare TLT move vs fed funds futures (SOFR/ZQ) to confirm a genuine rate-path repricing rather than noise.",
+        "2h": "Look for a catalyst (CPI, jobs, Fed speak) that could explain the shift; if none, treat as low-conviction.",
+        "6h": "Reassess whether the TLT move tracked the futures-implied path; fade if divergence appears.",
+        "12h": "Mark final TLT return vs the probability change and log calibration."
+      },
+      "reasoning": "A sharp rise in the implied probability of three 2026 Fed cuts signals a more dovish rate path. Markets price easing by lowering the expected policy rate, pulling Treasury yields down and bond prices up. TLT is the most rate-sensitive liquid proxy, so a dovish repricing flows most cleanly here. Direction is conditional on the probability RISING; if it fell, TLT would fall."
+    },
+    {
+      "asset": "US dollar",
+      "ticker": "UUP",
+      "tradable_instrument_name": "Invesco DB US Dollar Index Bullish Fund",
+      "asset_class": "fx_proxy",
+      "expected_direction": "down",
+      "expected_return_12h_bps": 20.0,
+      "confidence": 0.42,
+      "confidence_interval_bps": [
+        -50.0,
+        90.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm DXY direction aligns with the dovish repricing and isn't being driven by non-US events.",
+        "1h": "Check EURUSD and front-end rate spreads for corroboration.",
+        "2h": "Evaluate whether other central banks' expectations shifted simultaneously, muddying the signal.",
+        "6h": "Reassess dollar move magnitude relative to rate differential changes.",
+        "12h": "Record final UUP return and note whether the FX channel added signal over bonds."
+      },
+      "reasoning": "More expected Fed cuts narrow US rate differentials, which is typically dollar-negative. UUP is a liquid DXY proxy. The effect is smaller and noisier than the bond channel because FX reflects relative central-bank paths, not just the Fed, so confidence is lower."
+    }
+  ],
+  "evidence_used": [
+    "Market resolves on count of 25bp Fed cuts in 2026, a direct monetary-policy expectation gauge",
+    "Standard transmission: dovish Fed repricing lowers yields (bonds up), weakens USD, supports gold and equities",
+    "Mislabeled primary topic 'military_conflict' is ignored; content is clearly rates"
+  ],
+  "uncertainty_notes": [
+    "Direction entirely depends on WHICH way the implied probability moved; a drop reverses all signs",
+    "A 12h window on broad macro ETFs rarely produces 700bps moves, so nothing here meets the tradable threshold",
+    "Prediction-market probability shifts for 2026 cuts often lag, not lead, Treasury/futures repricing \u2014 limited information edge"
+  ],
+  "llm_justification": {
+    "summary": "This is a Fed monetary-policy expectation market. A sharp rise in the implied probability of three 2026 rate cuts implies a more dovish path, which maps to higher long-Treasury prices (TLT up) and a weaker dollar (UUP down); a fall reverses these. The transmission is well-understood but the move is likely already reflected in rates futures, and broad ETFs will not move 700bps in 12h, so these are low-conviction, non-tradable research signals.",
+    "key_assumptions": [
+      "The probability shift reflects genuine new Fed-path information, not noise or liquidity",
+      "Transmission from policy expectations to bonds/FX operates in the standard dovish direction",
+      "No offsetting shock (inflation surprise, risk event) dominates the window"
+    ],
+    "failure_modes": [
+      "The dovish repricing was already public via FOMC communications or data, so assets already moved \u2014 no edge",
+      "Prediction-market move is noise/thin liquidity and bond futures do not confirm",
+      "Direction misread: an increase in '3 cuts' probability could coincide with fewer-than-3 pricing if it crowds out a 4-cut scenario, muddying the rate signal",
+      "Broad ETF proxies are too slow/diffuse to show a 12h move, failing the 700bps tradability bar"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

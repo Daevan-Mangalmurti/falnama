@@ -1,0 +1,98 @@
+{
+  "card_id": "616913_20261215T034345Z",
+  "card_version": "v1",
+  "card_hash": "64e2f84f31952f5a0a18c11a2040fb6167fb9593258acf6fc04bbfda21d1f8c8",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-15T03:43:45Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "616913",
+    "market_slug": "will-11-fed-rate-cuts-happen-in-2026",
+    "market_name": "Will 11 Fed rate cuts happen in 2026?",
+    "market_url": "https://polymarket.com/market/will-11-fed-rate-cuts-happen-in-2026",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will 11 Fed rate cuts happen in 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "US long-duration Treasuries",
+      "ticker": "TLT",
+      "tradable_instrument_name": "iShares 20+ Year Treasury Bond ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 40.0,
+      "confidence": 0.25,
+      "confidence_interval_bps": [
+        -60.0,
+        180.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check fed funds futures (SOFR/Fed funds strip) for a parallel dovish shift; confirm the probability move isn't a thin-liquidity Polymarket artifact.",
+        "1h": "Compare 2Y Treasury yield move vs 10Y to see if the signal is genuine easing expectations vs idiosyncratic noise.",
+        "2h": "Look for a macro catalyst (data surprise, Fed speak, stress headline) that would justify tail-cut repricing; absent one, fade conviction.",
+        "6h": "Reassess whether TLT move persisted or mean-reverted; check MOVE index for rate-vol confirmation.",
+        "12h": "Final check: did real rates and curve shape move in a recession-consistent way, or was this isolated prediction-market noise?"
+      },
+      "reasoning": "A market on 11 Fed cuts (275bps) in a single year is a deep-tail recession/crisis scenario. If its implied probability spiked sharply, it would signal expectations of aggressive, possibly emergency, easing \u2014 consistent with a hard-landing or financial-stress narrative. That pushes front-end yields down and generally bid long-duration Treasuries. However, an easing-driven steepener could also cap long-bond gains, so the duration proxy is imperfect."
+    },
+    {
+      "asset": "US large-cap equities",
+      "ticker": "SPY",
+      "tradable_instrument_name": "SPDR S&P 500 ETF Trust",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -30.0,
+      "confidence": 0.2,
+      "confidence_interval_bps": [
+        -150.0,
+        90.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check VIX and equity futures for a risk-off tone coincident with the probability move.",
+        "1h": "Cross-check credit spreads (HYG/LQD) for corroborating stress signal.",
+        "2h": "Determine whether any headline (bank stress, labor shock) is driving both the market and equities.",
+        "6h": "Evaluate if equity weakness held; distinguish discount-rate relief rally from growth-scare selloff.",
+        "12h": "Final assessment of whether equities confirmed a recession read or the prediction-market move was noise."
+      },
+      "reasoning": "Eleven cuts in one year implies the Fed responding to a severe downturn, which historically coincides with falling equity prices even as rates fall (growth-scare dominates the discount-rate relief). A spike in this tail probability would, at the margin, signal rising recession odds and be equity-negative. But the link is weak and ambiguous \u2014 aggressive easing can also be read as supportive, and equities may ignore a low-base-rate Polymarket tail entirely."
+    }
+  ],
+  "evidence_used": [
+    "Market question implies 275bps (11x25bps) of cuts in 2026, a deep-tail easing scenario including emergency cuts",
+    "Historical pattern: rapid/emergency Fed easing cycles coincide with recessions or financial crises",
+    "Standard macro mapping: crisis easing \u2192 Treasuries bid, risk assets pressured, USD mixed"
+  ],
+  "uncertainty_notes": [
+    "Polymarket tail markets are thin and prone to noise; an implied-probability move may not reflect real information",
+    "The 700bps tradable threshold is far above any plausible 12h move from this signal \u2014 neither prediction is tradable",
+    "Easing can be equity-supportive (discount-rate relief) rather than negative, making direction ambiguous",
+    "The 'military_conflict' topic tag is inconsistent with a Fed-cuts market, suggesting metadata is unreliable"
+  ],
+  "llm_justification": {
+    "summary": "This is a deep-tail market on 11 Fed cuts (275bps) in 2026, effectively a crisis/hard-landing scenario. If its implied probability spiked, the cleanest macro read is rising recession/emergency-easing odds: a bid for long-duration Treasuries (TLT up) and pressure on equities (SPY down). But the base rate is tiny, Polymarket liquidity is thin, and the easing-vs-growth-scare interaction makes both mappings weak. Confidence is low and neither expected move approaches the 700bps tradable bar.",
+    "key_assumptions": [
+      "A sharp rise in this market's implied probability reflects genuine shifts in recession/easing expectations rather than thin-market noise",
+      "Crisis-driven aggressive easing is net-positive for Treasuries and net-negative for equities over a 12h window",
+      "The information is not already fully reflected in rates futures and equity prices"
+    ],
+    "failure_modes": [
+      "The probability move is Polymarket liquidity noise with no macro content, so proxies don't move",
+      "Aggressive-easing expectations are read as risk-positive, rallying equities and inverting the equity thesis",
+      "Any genuine macro catalyst is already public and priced, so no residual 12h move remains",
+      "Long-duration Treasuries underperform if the move is a bull steepener concentrated in the front end",
+      "The move reverses as the tail probability mean-reverts toward its near-zero base rate"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "card_id": "665484_20261215T034345Z",
+  "card_version": "v1",
+  "card_hash": "463dda6ad6c987abc3423fbbfd64a428f803db58ead851344fbb45abb97ddb06",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-15T03:43:45Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665484",
+    "market_slug": "israel-x-turkey-military-clash-before-2027",
+    "market_name": "Israel x Turkey military clash before 2027?",
+    "market_url": "https://polymarket.com/market/israel-x-turkey-military-clash-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Israel x Turkey military clash before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Turkish equity risk",
+      "ticker": "TUR",
+      "tradable_instrument_name": "iShares MSCI Turkey ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -250.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -900.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check newswires for any reported Israel-Turkey incident (Syria airspace, eastern Med naval); confirm whether the market move coincides with a concrete headline or is pure speculation.",
+        "1h": "Watch USD/TRY and TUR premarket/intraday price action for confirmation; compare to broader EM ETF (EEM) to isolate Turkey-specific risk.",
+        "2h": "Reassess whether move is persisting or mean-reverting; check Israeli (EIS) and regional assets for corroborating stress.",
+        "6h": "Evaluate official statements from Ankara/Jerusalem; fade position if no escalation materializes.",
+        "12h": "Close research window: tally whether TUR moved materially and whether it tracked the prediction-market signal or diverged."
+      },
+      "reasoning": "A sharp rise in the implied probability of a direct Israel-Turkey military clash would raise Turkey's geopolitical risk premium, pressuring the lira and Turkish equities via the dollar-denominated TUR ETF. Turkish assets are highly sensitive to escalation and capital-flight dynamics. However, absent an actual kinetic event, a mere probability shift in a long-dated (through 2026) market is a weak, noisy trigger; a full clash would be needed for a 700bp+ move, which is a tail event over any given 12h window."
+    },
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "commodity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 180.0,
+      "confidence": 0.25,
+      "confidence_interval_bps": [
+        -250.0,
+        800.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Scan for any confirmed military incident or oil-infrastructure threat; check Brent/WTI futures reaction.",
+        "1h": "Compare oil move to gold (GLD) and VIX to gauge whether it reflects genuine war-risk bid vs noise.",
+        "2h": "Reassess persistence; check tanker/shipping headlines in eastern Med.",
+        "6h": "Review whether escalation narrative is building or fading in credible reporting.",
+        "12h": "Close window: assess whether oil tracked the signal or the move was unrelated macro noise."
+      },
+      "reasoning": "Direct conflict between two significant Middle East militaries would raise regional war-risk premia and threaten shipping/energy flows, typically bidding crude higher. But Turkey and Israel are not oil producers, and the transmission to oil is indirect (regional spillover fears). Only an actual clash would plausibly push oil 700bp+ in 12h; a probability move alone is a faint signal, so confidence is low and direction uncertain."
+    }
+  ],
+  "evidence_used": [
+    "Market question defines a direct kinetic Israel-Turkey military encounter through Dec 31 2026",
+    "Long-dated horizon (through 2026) versus short 12h prediction window",
+    "Turkish assets (lira, TUR ETF) are historically high-beta to geopolitical and capital-flight shocks",
+    "Middle East conflict risk is a known driver of oil and gold risk premia"
+  ],
+  "uncertainty_notes": [
+    "A probability shift in a long-dated market rarely implies an imminent 12h asset move absent an actual event",
+    "Turkish lira is already structurally weak and driven more by domestic monetary policy than this specific tail risk",
+    "Oil/gold transmission is indirect since neither country is a major producer",
+    "Signal could already be public (any real clash would be headline news instantly)"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied odds of a direct Israel-Turkey military clash would raise regional geopolitical risk premia, most cleanly pressuring Turkish dollar assets (TUR/lira) lower and modestly bidding oil and safe havens higher. But this is a long-dated tail market, and over any given 12h window the base rate of an actual kinetic event is very low, so a mere probability move is a weak, noisy trigger. Both mappings are low-confidence and unlikely to reach the 700bp tradable threshold without a confirmed incident.",
+    "key_assumptions": [
+      "A rising clash probability reflects genuine escalation risk, not market noise or illiquidity",
+      "Turkish assets remain sensitive to geopolitical risk premia on the day",
+      "Any real military encounter would propagate to oil/FX within the 12h window"
+    ],
+    "failure_modes": [
+      "No actual event occurs \u2014 the probability move mean-reverts and proxies do not move",
+      "Any genuine clash is already public, so the asset move precedes or coincides with the signal rather than leaking",
+      "TUR and oil are weakly/indirectly exposed; domestic Turkish monetary policy or global macro dominates the move",
+      "Prediction-market move is driven by thin liquidity or a single large bettor, not information"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

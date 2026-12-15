@@ -1,0 +1,99 @@
+{
+  "card_id": "665427_20261215T034345Z",
+  "card_version": "v1",
+  "card_hash": "b4a9908b41baaaf449a31a763ee2c422493870c9069e59a1b6abb5eacdfb12a1",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-15T03:43:45Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665427",
+    "market_slug": "will-a-new-country-join-the-abraham-accords-before-2027",
+    "market_name": "Will a new country join the Abraham Accords before 2027?",
+    "market_url": "https://polymarket.com/market/will-a-new-country-join-the-abraham-accords-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will a new country join the Abraham Accords before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Israeli equities",
+      "ticker": "EIS",
+      "tradable_instrument_name": "iShares MSCI Israel ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -150.0,
+        450.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability shift coincides with concrete headlines (e.g., Saudi/Israeli officials, US brokering news) or is pure market noise; note EIS premarket/intraday move vs. broad EM.",
+        "1h": "Compare EIS move to global risk tone (SPY, EEM) to isolate idiosyncratic Israel signal from beta.",
+        "2h": "Look for Reuters/Bloomberg confirmation or denial of any normalization progress; reassess if move is fading.",
+        "6h": "Re-evaluate whether oil (USO) and defense names corroborate a de-escalation narrative; downgrade if inconsistent.",
+        "12h": "Assess net EIS return vs. prediction; log whether the market-implied move preceded any public diplomatic news."
+      },
+      "reasoning": "A sharp rise in the implied probability that a new country (most plausibly Saudi Arabia, or another Gulf/African state) normalizes with Israel under the Abraham Accords framework would signal reduced regional geopolitical risk and expanded trade/investment access for Israel. That is modestly positive for Israeli equities. However, normalization is a slow diplomatic process with a long (end-2026) horizon, so any single 12h probability jump is a weak, noisy input for liquid assets and unlikely to drive a large immediate move."
+    },
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "commodity",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -80.0,
+      "confidence": 0.22,
+      "confidence_interval_bps": [
+        -350.0,
+        250.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check if any oil move aligns with diplomacy headlines versus inventory/OPEC news dominating the tape.",
+        "1h": "Isolate oil move from DXY and broad commodities; treat as noise if no specific catalyst.",
+        "2h": "Scan for Gulf-state statements; normalization chatter vs. unrelated supply news.",
+        "6h": "Reassess whether risk-premium compression thesis holds or is swamped by fundamentals.",
+        "12h": "Log net USO move; conclude mapping strength given diffuse drivers."
+      },
+      "reasoning": "Broader Middle East normalization tends to compress the geopolitical risk premium in oil, implying mild downward pressure if the Accords-expansion probability rises sharply. But oil is driven overwhelmingly by supply/demand, OPEC+, and dollar dynamics; a diplomatic prediction-market move is a very weak and indirect driver over 12h, and normalization involving Saudi Arabia could even be bundled with production/defense deals that cut both ways."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns a new country joining the Abraham Accords by end-2026, a long-horizon diplomacy outcome",
+    "Most market-relevant candidate is Saudi Arabia, whose normalization would be a major regional de-escalation signal",
+    "Israeli equity ETF (EIS) is the most direct liquid proxy for Israel-specific geopolitical sentiment",
+    "Oil carries a Middle East geopolitical risk premium sensitive to regional normalization"
+  ],
+  "uncertainty_notes": [
+    "The resolution horizon is end-2026; a 12h probability move maps very weakly to immediate asset moves",
+    "Normalization could be bundled with arms/nuclear/oil deals that complicate directional reads",
+    "EIS is thinly traded relative to major ETFs, adding idiosyncratic noise",
+    "Oil is dominated by supply/demand fundamentals, overwhelming any diplomacy signal"
+  ],
+  "llm_justification": {
+    "summary": "A sharp upward move in the implied probability of a new Abraham Accords member (likely Saudi Arabia) would mildly favor Israeli equities (EIS up) via reduced regional risk and expanded trade, and could slightly compress oil's geopolitical risk premium (USO down). But this is a long-horizon diplomatic outcome, so the 12h linkage to liquid assets is weak and noisy; expected moves are well below the 700bps tradable threshold with low confidence.",
+    "key_assumptions": [
+      "A probability jump reflects genuine new information about imminent normalization rather than noise",
+      "The candidate country is economically/geopolitically significant enough to move Israel sentiment",
+      "Markets interpret expansion as net de-escalatory"
+    ],
+    "failure_modes": [
+      "The move is already public (normalization talks are widely reported), so no asset reaction",
+      "The probability shift is noise/thin-market mispricing with no real catalyst",
+      "EIS move is dominated by broad EM beta or local factors unrelated to the Accords",
+      "Oil ignores the diplomacy signal entirely due to supply/demand dominance",
+      "Normalization could be perceived as destabilizing (e.g., triggering Iranian reaction), inverting the risk-premium sign"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

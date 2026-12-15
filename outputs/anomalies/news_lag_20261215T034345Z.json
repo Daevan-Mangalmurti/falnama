@@ -1,0 +1,16 @@
+[
+  {
+    "market_name": "Will a new country join the Abraham Accords before 2027?",
+    "market_id": "665427",
+    "anomaly_trigger_time_utc": "2026-12-07T04:00:00Z",
+    "lookback_hours": 48.0,
+    "public_information_score": 0.0,
+    "residual_anomaly_score": 97.7,
+    "information_state": "none",
+    "evidence": [],
+    "uncertainty_note": "No relevant pre-trigger coverage found \u2014 this is weak evidence (retrieval may be incomplete), not proof the move was non-public.",
+    "mode": "live",
+    "news_source_status": "ok",
+    "reused_from_run_id": "20261209T223040Z"
+  }
+]
