@@ -1,0 +1,99 @@
+{
+  "card_id": "560317_20261216T180041Z",
+  "card_version": "v1",
+  "card_hash": "b57201a3d30d705a749491375e1e77f70b7944e62dc50f450f37182e80ff660c",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-16T18:00:41Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "560317",
+    "market_slug": "putin-out-before-2027-346",
+    "market_name": "Putin out as President of Russia by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/putin-out-before-2027-346",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Putin out as President of Russia by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 450.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -300.0,
+        1200.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the Polymarket probability move is corroborated by any credible newswire (Reuters/Bloomberg) on Putin's status; check Brent/WTI tick reaction and headline tape.",
+        "1h": "Assess whether oil has broken out of prior range on volume; distinguish instability-premium (up) vs de-escalation (down) narrative in reporting.",
+        "2h": "Re-evaluate direction: if official Kremlin denial appears, expect mean reversion; if corroborated, size risk premium.",
+        "6h": "Check European gas (TTF) and defense names for confirmation; watch for sanctions/supply commentary.",
+        "12h": "Mark whether the move persisted or faded; log realized vs expected and whether the signal was already public."
+      },
+      "reasoning": "A sharp jump in the implied probability that Putin ceases to be President would signal acute political instability in a top-3 oil/gas exporter. Sudden leadership uncertainty in Russia typically injects a geopolitical risk premium into crude as markets price supply/sanctions/succession uncertainty. USO is a liquid proxy. However the sign is genuinely ambiguous: a succession that opens a path to war de-escalation and sanctions relief could instead pressure oil lower, which widens the interval and caps confidence."
+    },
+    {
+      "asset": "European equities",
+      "ticker": "EZU",
+      "tradable_instrument_name": "iShares MSCI Eurozone ETF",
+      "asset_class": "etf",
+      "expected_direction": "unclear",
+      "expected_return_12h_bps": 0.0,
+      "confidence": 0.2,
+      "confidence_interval_bps": [
+        -500.0,
+        500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Verify any corroborating news; check EURO STOXX 50 futures and EUR/USD reaction.",
+        "1h": "Determine whether tape reads de-escalation (risk-on) or chaos (risk-off).",
+        "2h": "Check energy-sensitive sectors (utilities, industrials) for directional clue.",
+        "6h": "Reassess whether a coherent narrative has formed; downgrade if still noise.",
+        "12h": "Record realized move and whether any directional edge existed."
+      },
+      "reasoning": "Russian leadership change is highly salient to European equities via energy prices, war risk, and sanctions. A credible path to de-escalation would be risk-on for Eurozone equities (lower energy costs, reduced war premium), but a chaotic/hardliner transition would be risk-off. Direction is fundamentally two-sided, so this is a weak, unclear mapping rather than a tradable directional call."
+    }
+  ],
+  "evidence_used": [
+    "Market question on Putin ceasing to be President by end-2026",
+    "Russia's role as a major oil/gas exporter and party to the Ukraine war",
+    "General mapping: leadership instability in energy exporters raises geopolitical risk premium",
+    "Sanctions and war-risk linkages between Russia and European energy/equities"
+  ],
+  "uncertainty_notes": [
+    "Direction of oil is genuinely two-sided: instability premium (up) vs de-escalation/sanctions relief (down)",
+    "Prediction markets on leader removal are chronically noisy and prone to false rumors and thin liquidity",
+    "If a probability spike is driven by speculation rather than real news, moves in liquid assets may be negligible",
+    "Russian-specific equity proxies (e.g., RSX) are no longer tradable post-sanctions, so clean proxies are limited"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of Putin leaving office would most plausibly transmit to crude oil via a geopolitical risk premium, given Russia's role as a major energy exporter. The sign is ambiguous because the same event could presage war de-escalation and sanctions relief, which would push oil and European risk the other way. We offer crude oil (up, low confidence) as the primary mapping and European equities as an explicitly unclear secondary mapping. Neither clears a high-confidence tradable bar.",
+    "key_assumptions": [
+      "A probability move reflects real new information about Putin's status, not pure speculation",
+      "Markets would initially price Russian leadership uncertainty as a supply/geopolitical risk premium in oil",
+      "USO and EZU are liquid, broadly-traded proxies with real (if imperfect) exposure"
+    ],
+    "failure_modes": [
+      "The move is a rumor that is quickly denied by the Kremlin, causing mean reversion with little asset impact",
+      "The event is interpreted as de-escalation, flipping oil lower and European equities higher \u2014 opposite of the base case",
+      "The information is already public/priced by the time the market moves, leaving no tradable edge",
+      "Weak proxy exposure: USO tracks front-month WTI with roll drag and may underreact to a Russia-specific shock",
+      "Thin prediction-market liquidity generates false signals unrelated to any real-world event"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

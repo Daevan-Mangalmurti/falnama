@@ -1,0 +1,99 @@
+{
+  "card_id": "663583_20261216T180041Z",
+  "card_version": "v1",
+  "card_hash": "49794ebd62d6bf9e8d4fe477fb39f4a2e50a0ddc8c258edd73bea44c1ab7a68b",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-16T18:00:41Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "663583",
+    "market_slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+    "market_name": "Will the Iranian regime fall before 2027?",
+    "market_url": "https://polymarket.com/market/will-the-iranian-regime-fall-by-the-end-of-2026",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will the Iranian regime fall before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 650.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -200.0,
+        1800.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check Brent/WTI spot and USO against the probability move; confirm whether a conflict headline (strikes, Hormuz) is driving it vs. political-succession chatter.",
+        "1h": "Look for corroborating wire reports (Reuters/Bloomberg) on actual military action or shipping disruption; gauge whether the oil move is holding or fading.",
+        "2h": "Reassess whether the narrative is escalation (oil bid) or orderly transition/sanctions-relief (oil offered); watch tanker-tracking and OPEC spare-capacity commentary.",
+        "6h": "Evaluate persistence of the premium; check if risk assets (equities, gold) corroborate a geopolitical-shock regime or if oil is retracing on no follow-through.",
+        "12h": "Mark final move vs. 700bp tradable threshold; note whether the signal decayed (suggesting noise/already-public) or compounded (genuine leak of escalation)."
+      },
+      "reasoning": "A sharp upward move in the implied probability of Iranian regime fall within a 12h window would most plausibly coincide with acute escalation (military strikes, internal collapse, civil war) rather than a peaceful transition. Iran is a major oil producer and sits astride the Strait of Hormuz; instability raises a supply-disruption premium, pushing crude higher near-term. The direction is genuinely two-sided, though: a credible, orderly regime change implying eventual sanctions relief and more barrels would pressure oil DOWN over longer horizons. For a 12h shock, the fear/supply-risk channel usually dominates, so up is the base case but with wide, asymmetric uncertainty."
+    },
+    {
+      "asset": "Gold",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 250.0,
+      "confidence": 0.38,
+      "confidence_interval_bps": [
+        -150.0,
+        700.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Compare GLD/spot gold move to USD and real-yield moves; confirm haven bid vs. dollar-driven noise.",
+        "1h": "Check whether VIX and Treasuries corroborate risk-off; separate Iran-specific flow from macro drivers.",
+        "2h": "Reassess if gold holds gains as conflict narrative develops or fades.",
+        "6h": "Watch for mean-reversion if no escalation confirmed; compare against oil's path.",
+        "12h": "Record final move and whether haven bid persisted; flag if sub-700bp (likely non-tradable)."
+      },
+      "reasoning": "Escalation in Iran associated with a rising regime-fall probability is a classic safe-haven catalyst; gold typically catches a bid on Middle East conflict risk. The magnitude is smaller than oil because gold is a diffuse haven, not a direct Iran-exposed commodity, so it is unlikely to clear the 700bp tradable bar in 12h absent a severe shock."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns overthrow/collapse of the Islamic Republic by end-2026",
+    "Primary topic military_conflict, region middle_east",
+    "Iran's role as major oil producer and Strait of Hormuz chokepoint",
+    "General behavior of oil and gold during Middle East geopolitical shocks"
+  ],
+  "uncertainty_notes": [
+    "Oil direction is genuinely two-sided: supply-fear (up) vs. sanctions-relief/normalization (down)",
+    "A probability move could reflect peaceful succession/reform chatter that does NOT spike oil",
+    "The 12h proxy exposure to a long-dated (end-2026) resolution question is weak; near-term market moves may not react at all to shifts in a far-horizon probability",
+    "Prediction markets are noisy; a 'sharp move' may be low-liquidity noise rather than information"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of Iranian regime fall most plausibly accompanies acute Middle East escalation, which near-term drives crude oil up on supply-disruption risk and gold up on haven demand. Oil is the higher-conviction, higher-magnitude channel but is directionally two-sided over longer horizons (sanctions relief could lower oil). Because the market resolves on a far-off end-2026 horizon, the 12h asset response to a probability shift is uncertain and may be muted; confidence is moderate at best.",
+    "key_assumptions": [
+      "A sharp probability move coincides with escalation/conflict news rather than orderly political change",
+      "Near-term supply-risk premium dominates the sanctions-relief channel for oil",
+      "Liquid ETF proxies reflect global crude and haven flows within 12h"
+    ],
+    "failure_modes": [
+      "The move is driven by an orderly-transition narrative implying future sanctions relief, pushing oil DOWN instead of up",
+      "The information is already public/priced, so no fresh 12h move occurs",
+      "Far-horizon (end-2026) question has weak linkage to any 12h spot move, producing noise, not signal",
+      "Gold/oil move is dominated by unrelated macro drivers (USD, Fed, growth) swamping the Iran channel",
+      "Low-liquidity prediction-market print is a false signal"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

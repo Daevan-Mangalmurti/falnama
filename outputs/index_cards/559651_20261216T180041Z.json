@@ -1,0 +1,98 @@
+{
+  "card_id": "559651_20261216T180041Z",
+  "card_version": "v1",
+  "card_hash": "39c2303b0850c361eff9b9eaccb76d94e79d4fd50cbc6aa7dc1f0cc48816004f",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-16T18:00:41Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "559651",
+    "market_slug": "xi-jinping-out-before-2027",
+    "market_name": "Xi Jinping out before 2027?",
+    "market_url": "https://polymarket.com/market/xi-jinping-out-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Xi Jinping out before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "China large-cap equities",
+      "ticker": "FXI",
+      "tradable_instrument_name": "iShares China Large-Cap ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -600.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -1500.0,
+        200.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check if the Polymarket probability spike is sustained and whether any credible wire reporting (Reuters/Bloomberg/SCMP) corroborates leadership news; check FXI/KWEB pre-market and Hong Kong futures.",
+        "1h": "Compare FXI move vs broad EM (EEM) to isolate China-specific risk; watch CNH and HSI futures for confirmation.",
+        "2h": "Assess whether move is reversing (fading rumor) or extending; check Chinese ADR breadth (BABA, PDD, JD).",
+        "6h": "Reassess with Asian cash session open; look for official Xinhua/state-media signals or denials.",
+        "12h": "Evaluate whether the thesis held; mark the realized FXI return and whether any public confirmation emerged."
+      },
+      "reasoning": "A sharp rise in the implied probability of Xi being removed would signal acute political instability at the top of the CCP. Chinese equities are highly sensitive to leadership/policy uncertainty; an unexpected succession crisis would trigger risk-off selling, capital flight, and a repricing of governance risk. FXI is the most liquid, broadly-traded proxy for Chinese large-cap risk. Magnitude depends on whether the probability spike reflects a credible, imminent event versus noise."
+    },
+    {
+      "asset": "Chinese yuan (offshore)",
+      "ticker": "CNH",
+      "tradable_instrument_name": "USD/CNH offshore yuan (proxy via CYB)",
+      "asset_class": "fx_proxy",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -300.0,
+      "confidence": 0.38,
+      "confidence_interval_bps": [
+        -900.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check USD/CNH spot and whether PBOC fixing signals intervention; confirm the market move is corroborated.",
+        "1h": "Compare CNH vs CNY onshore spread (offshore stress indicator) and DXY to isolate China-specific move.",
+        "2h": "Watch for PBOC liquidity/stability statements that could cap depreciation.",
+        "6h": "Reassess at Asia open; monitor dim-sum bond and HK rates stress.",
+        "12h": "Mark realized CNH move and whether political news materialized publicly."
+      },
+      "reasoning": "Political instability in China typically triggers capital outflows and yuan depreciation as investors de-risk. A credible threat to Xi's position would raise policy-continuity and capital-controls uncertainty, pressuring CNH weaker (USD/CNH higher). FX moves are usually smaller in percentage terms than equities, so a 700bps bar is unlikely to be met for the currency itself, keeping this below tradable threshold but directionally informative."
+    }
+  ],
+  "evidence_used": [
+    "Market question on Xi Jinping removal probability (Polymarket)",
+    "General sensitivity of Chinese equities and the yuan to CCP leadership/policy continuity risk",
+    "FXI and CNH as the most liquid Western-accessible China risk proxies"
+  ],
+  "uncertainty_notes": [
+    "Prediction markets on low-base-rate political events are noisy and prone to rumor-driven spikes that reverse quickly.",
+    "A probability move may already reflect public reporting, meaning no leakage edge.",
+    "Chinese authorities could issue swift denials or stability measures, muting or reversing moves.",
+    "Paradoxically, markets might interpret some leadership scenarios as reform-positive, creating mixed equity reactions."
+  ],
+  "llm_justification": {
+    "summary": "A sharp increase in the implied probability of Xi Jinping being removed before 2027 would most plausibly map to risk-off moves in Chinese assets: lower China equities (FXI) and a weaker offshore yuan (CNH), driven by political-continuity and capital-flight fears. The equity proxy is the only candidate that could plausibly clear the 700bps bar, and only if the probability spike reflects a credible, imminent event rather than noise. Confidence is low-to-moderate given the noisy sensor and base-rate skepticism.",
+    "key_assumptions": [
+      "A probability spike reflects genuine, not-yet-fully-public information about leadership instability.",
+      "Markets price Chinese leadership instability as risk-negative for equities and the yuan.",
+      "FXI and CNH remain liquid and tradable during the window."
+    ],
+    "failure_modes": [
+      "The probability move is a rumor/noise and fully reverses within hours, with no asset follow-through.",
+      "The news is already public and priced, so no anomalous leak edge exists.",
+      "State-media denial or capital-control signaling reverses the risk-off move.",
+      "Equities interpret the scenario ambiguously (reform optimism), making FXI a weak/mixed proxy.",
+      "Base rate of Xi removal is extremely low, so even a large percentage move in the market implies little absolute probability and minimal asset reaction."
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

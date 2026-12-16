@@ -1,0 +1,96 @@
+{
+  "card_id": "616904_20261216T180041Z",
+  "card_version": "v1",
+  "card_hash": "1597b055f5518f98357fbbbbee9b4ccd9c3c3357c1e3bc5cc1b96aa71ee24a71",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-16T18:00:41Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "616904",
+    "market_slug": "will-2-fed-rate-cuts-happen-in-2026",
+    "market_name": "Will 2 Fed rate cuts happen in 2026?",
+    "market_url": "https://polymarket.com/market/will-2-fed-rate-cuts-happen-in-2026",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will 2 Fed rate cuts happen in 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Long-dated US Treasuries",
+      "ticker": "TLT",
+      "tradable_instrument_name": "iShares 20+ Year Treasury Bond ETF",
+      "asset_class": "etf",
+      "expected_direction": "unclear",
+      "expected_return_12h_bps": 40.0,
+      "confidence": 0.25,
+      "confidence_interval_bps": [
+        -120.0,
+        180.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the implied-probability move is toward more or fewer cuts (look at adjacent strikes 1,3,4 cuts) to infer dovish vs hawkish; cross-check with Fed funds futures (SOFR/ZQ) direction.",
+        "1h": "Compare TLT and 2y/10y yields move vs the prediction-market shift; confirm consistency and whether any Fedspeak/CPI headline already explains it.",
+        "2h": "Assess whether move persists or mean-reverts; look for news that made it public.",
+        "6h": "Re-evaluate against intraday rates close; note cumulative move vs noise band.",
+        "12h": "Final check of TLT return vs expectation; log whether the market led or lagged public rate repricing."
+      },
+      "reasoning": "A Fed-rate-cut-count market maps directly to monetary policy expectations. A rise in implied probability of MORE cuts (dovish shift) would push rate expectations lower, lifting long-duration Treasury prices (TLT up); a hawkish re-pricing does the opposite. However, this specific strike ('exactly 2 cuts') is directionally ambiguous \u2014 its probability can rise either because the market moves away from 3+ cuts (hawkish) or away from 0-1 cuts (dovish), so the sign of any anomaly is not determinable from the question alone. Over a 12h window the realized move in a liquid rates ETF from a single Polymarket repricing is tiny, far below the 700bps tradable threshold."
+    },
+    {
+      "asset": "Gold",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "etf",
+      "expected_direction": "unclear",
+      "expected_return_12h_bps": 30.0,
+      "confidence": 0.22,
+      "confidence_interval_bps": [
+        -90.0,
+        140.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Determine dovish vs hawkish direction from adjacent strikes and SOFR futures; check DXY reaction.",
+        "1h": "Verify gold move is consistent with inferred rate direction and not driven by independent geopolitical/risk flows.",
+        "2h": "Check persistence vs reversal; scan for public catalysts (CPI, Fed speakers).",
+        "6h": "Reassess vs real-yield moves (TIPS) and USD.",
+        "12h": "Log final GLD return vs expectation and whether signal led public data."
+      },
+      "reasoning": "Gold is sensitive to real-rate and USD expectations: a dovish shift in cut expectations tends to weaken the dollar and lower real yields, supporting gold, while a hawkish shift pressures it. Because the strike is directionally ambiguous and gold is only a second-order proxy, the mapping is weak and the expected 12h magnitude is small. Not tradable under the 700bps rule."
+    }
+  ],
+  "evidence_used": [
+    "Market resolves on count of 2026 FOMC 25bp cuts \u2014 a pure monetary-policy expectations instrument",
+    "Rate expectations drive Treasuries, USD, gold, and equities via discount-rate channel",
+    "12h prediction window and 700bps tradability threshold"
+  ],
+  "uncertainty_notes": [
+    "The question provides no direction of any anomaly; a probability move in 'exactly 2 cuts' is directionally ambiguous",
+    "Rate expectations are heavily influenced by scheduled public data (CPI, NFP, Fedspeak), so Polymarket is unlikely to lead public markets here",
+    "Topic tag 'military_conflict' appears mislabeled; this is a macro/monetary market"
+  ],
+  "llm_justification": {
+    "summary": "This is a Fed rate-cut-count market that maps cleanly to monetary-policy expectations and thus to rates (TLT), USD, and gold. But the 'exactly 2 cuts' strike is directionally ambiguous \u2014 a rising probability could reflect either a dovish or hawkish repricing \u2014 so the sign of any implied asset move is indeterminate from the question alone. Rate expectations are also dominated by scheduled public data, making Polymarket a weak leading sensor. Expected 12h magnitudes in liquid proxies are tens of bps, far below the 700bps tradable threshold, so neither mapping is tradable.",
+    "key_assumptions": [
+      "Any sharp move in this market reflects genuine shifts in Fed-cut expectations rather than thin-market noise",
+      "Standard transmission: dovish \u2192 bonds/gold up, USD down; hawkish \u2192 reverse",
+      "Liquid ETF proxies (TLT, GLD) respond modestly and with lag to such repricing"
+    ],
+    "failure_modes": [
+      "Direction indeterminate: 'exactly 2' can rise from either dovish or hawkish moves, so the proxy sign is unknowable without adjacent-strike data",
+      "Already public: Fed expectations driven by scheduled CPI/jobs/Fedspeak that public markets price simultaneously or first \u2014 no information leak",
+      "Weak/second-order proxy: gold responds to many factors beyond rate expectations",
+      "Magnitude far below 700bps threshold \u2014 not tradable even if direction is correct"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}
