@@ -1,0 +1,99 @@
+{
+  "card_id": "677404_20261216T025843Z",
+  "card_version": "v1",
+  "card_hash": "a923356300c745d03c32f41c937a88d862ac33b6efb9b34af6e37d1ed5a2cf75",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-16T02:58:43Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "677404",
+    "market_slug": "china-x-india-military-clash-by-december-31-2026",
+    "market_name": "China x India military clash by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/china-x-india-military-clash-by-december-31-2026",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "China x India military clash by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "India equity risk",
+      "ticker": "INDA",
+      "tradable_instrument_name": "iShares MSCI India ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -120.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -500.0,
+        80.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability spike is corroborated by any LAC/border newswire reports or MEA/PLA statements; if purely market-driven with no news, treat as noise.",
+        "1h": "Compare INDA/EPI and Nifty futures move vs broad EM (EEM) to isolate India-specific risk premium.",
+        "2h": "Reassess USD/INR (via INR NDF) and gold for corroborating risk-off; divergence weakens thesis.",
+        "6h": "Look for official diplomatic confirmation or denial; a denial likely reverses any move.",
+        "12h": "Evaluate whether any realized price move exceeded noise band; log outcome and whether market led public reporting."
+      },
+      "reasoning": "A sharp upward move in the implied probability of a China-India military clash would signal rising border-escalation risk along the LAC. Indian equities are the more sensitive of the two markets because India's weaker external balance and FII-dependent flows make it reactive to geopolitical risk-off. Historically, however, LAC skirmishes (Galwan 2020, Yangtse 2022) produced only modest and short-lived equity reactions, so the expected 12h move is small and far below the 700bps tradable threshold."
+    },
+    {
+      "asset": "Safe-haven gold",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "commodity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 40.0,
+      "confidence": 0.25,
+      "confidence_interval_bps": [
+        -60.0,
+        250.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Verify whether gold is already moving on unrelated macro (rates, dollar) before attributing to this market.",
+        "1h": "Check correlation of gold move with VIX and Treasury bid to confirm genuine risk-off.",
+        "2h": "Reassess whether border-specific news is emerging to justify a haven bid.",
+        "6h": "Monitor for de-escalation signals that would unwind haven premium.",
+        "12h": "Record realized move and whether gold response was distinguishable from macro noise."
+      },
+      "reasoning": "Escalation between two nuclear-armed Asian powers is a classic safe-haven catalyst that could lift gold. But gold is driven by many global factors (rates, USD, other geopolitics), so a single regional border-risk repricing is a weak, diluted proxy. Expected move is small and non-tradable."
+    }
+  ],
+  "evidence_used": [
+    "Market question defines a broad bar for a China-India 'military encounter' including melee clashes along the LAC",
+    "Historical precedents cited (Galwan 2020, Yangtse 2022) produced limited and transient financial-market reactions",
+    "India equities (INDA/EPI) are FII-flow-sensitive and reactive to geopolitical risk-off",
+    "Gold and USD/INR are standard risk-off proxies but diluted by global macro drivers"
+  ],
+  "uncertainty_notes": [
+    "A probability spike may reflect rumor or thin-market noise rather than real escalation",
+    "Even actual LAC clashes historically caused sub-1% equity moves, well under the 700bps tradable threshold",
+    "Proxies (INDA, GLD) are only weakly and indirectly exposed to a localized border incident",
+    "Could already be public if driven by a newswire headline, erasing any information edge"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of a China-India military clash would modestly pressure India-focused equities (INDA/EPI) and offer a small bid to safe havens like gold. However, historical LAC skirmishes generated only minor, short-lived market moves, the chosen proxies are diluted by global macro factors, and the expected 12h magnitude is far below the 700bps tradable bar. This is a weak, non-tradable mapping best treated as low-confidence research.",
+    "key_assumptions": [
+      "A probability move reflects genuine escalation risk rather than thin-market noise",
+      "India equities react more than Chinese equities due to flow sensitivity",
+      "No major offsetting macro catalyst dominates the 12h window"
+    ],
+    "failure_modes": [
+      "The spike is already public via headlines, so no informational edge remains",
+      "Border incidents historically move markets <1%, so expected magnitude never reaches tradable threshold",
+      "INDA and GLD are weak, diluted proxies that may not respond to a localized incident",
+      "A quick diplomatic de-escalation reverses any initial move within the window",
+      "The probability move is pure noise in an illiquid long-dated prediction market"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

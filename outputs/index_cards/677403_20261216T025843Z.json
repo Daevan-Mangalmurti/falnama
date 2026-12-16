@@ -1,0 +1,98 @@
+{
+  "card_id": "677403_20261216T025843Z",
+  "card_version": "v1",
+  "card_hash": "305da6418ddf9cffa68bec3604c5bb1f2f6dd309987df21937fe6c6b27d4722a",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-16T02:58:43Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "677403",
+    "market_slug": "us-recognizes-russian-sovereignty-over-ukraine-before-2027",
+    "market_name": "US recognizes Russian sovereignty over Ukraine by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/us-recognizes-russian-sovereignty-over-ukraine-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "US recognizes Russian sovereignty over Ukraine by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "US aerospace & defense equities",
+      "ticker": "ITA",
+      "tradable_instrument_name": "iShares U.S. Aerospace & Defense ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -150.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -600.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether ITA and peers (LMT, RTX, GD) show any directional break vs. SPX; confirm the prediction-market move is real and not thin-book noise.",
+        "1h": "Look for corroborating headlines (White House, State Dept, major wire reports) on any US-Russia diplomatic shift; absence suggests pure market noise.",
+        "2h": "Reassess European defense proxies (Rheinmetall, EU defense) in their session for confirmation of the de-escalation read.",
+        "6h": "Evaluate whether defense underperformance persists or mean-reverts; check VIX and broad risk tone.",
+        "12h": "Final check: did a concrete recognition/peace signal emerge publicly? If not, treat as non-event and expect reversion."
+      },
+      "reasoning": "A sharp rise in the implied probability that the US formally recognizes Russian sovereignty over Ukrainian territory would signal a dramatic US-Russia rapprochement and movement toward ending the war. Reduced conflict intensity and a diplomatic settlement lower the forward expectation of elevated Western defense procurement, pressuring defense names. However, structural multi-year defense spending (NATO rearmament) is already priced and sticky, so the 12h reaction to a probability move alone would be modest and well below the 700bps tradable threshold."
+    },
+    {
+      "asset": "European natural gas / energy risk premium",
+      "ticker": "UNG",
+      "tradable_instrument_name": "United States Natural Gas Fund",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -100.0,
+      "confidence": 0.22,
+      "confidence_interval_bps": [
+        -500.0,
+        250.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check European TTF futures and US gas for any immediate reaction; note UNG is a poor proxy for the European risk premium.",
+        "1h": "Scan for sanctions-easing or pipeline-related headlines accompanying the recognition narrative.",
+        "2h": "Reassess whether energy complex (crude, European gas) reflects de-escalation vs. idiosyncratic drivers.",
+        "6h": "Review persistence of any risk-premium compression; distinguish from weather/inventory noise.",
+        "12h": "Final read: no public energy-relevant policy shift means revert to baseline; mark proxy as weak."
+      },
+      "reasoning": "Recognition of Russian territorial claims would likely accompany sanctions easing and a path to restored Russian energy flows into Europe, lowering the geopolitical risk premium in gas. But the cleanest exposure is European TTF, not US Henry Hub (UNG is a weak, poorly-correlated proxy), and any supply normalization is a multi-quarter process, so a 12h move would be small and the proxy mapping is weak. Flagging as low-confidence."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns formal US recognition of Russian sovereignty over Ukrainian territory, a major diplomatic/geopolitical shift",
+    "Primary topic military_conflict, region united_states",
+    "Recognition would imply US-Russia rapprochement, likely paired with war settlement and potential sanctions relief",
+    "Defense equities and energy risk premia are the most direct liquid channels for Ukraine-war de-escalation signals"
+  ],
+  "uncertainty_notes": [
+    "A prediction-market probability move is a noisy sensor and may reflect thin liquidity rather than real information",
+    "Recognition by end-2026 is a long-dated event; near-term asset reactions to a probability shift are likely small",
+    "Defense spending is driven by multi-year NATO rearmament already priced, dampening reaction",
+    "UNG (Henry Hub) is a weak proxy for the European gas risk premium that would actually move"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of US recognition of Russian sovereignty over Ukrainian territory would signal US-Russia rapprochement and movement toward ending the war, which would modestly pressure defense equities (ITA) lower and compress energy geopolitical risk premia (best seen in European TTF, weakly proxied by UNG). Both effects are directionally plausible but small over 12h and below the 700bps tradable threshold, so neither is a tradable signal at reasonable confidence.",
+    "key_assumptions": [
+      "A probability increase genuinely reflects rising odds of a US-Russia diplomatic settlement",
+      "Recognition would be accompanied by broader de-escalation and sanctions easing",
+      "Markets react to the geopolitical narrative shift rather than ignoring a long-dated prediction market"
+    ],
+    "failure_modes": [
+      "The prediction-market move is noise/thin-book and no public policy shift follows, so assets do not move or revert",
+      "De-escalation expectation is already partly public and priced, muting any incremental reaction",
+      "Chosen proxies are weakly exposed: ITA is buoyed by sticky NATO spending; UNG tracks US not European gas",
+      "Direction could reverse if recognition is read as destabilizing (emboldening Russia, fracturing NATO), raising rather than lowering risk premia"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "card_id": "677407_20261216T025843Z",
+  "card_version": "v1",
+  "card_hash": "4153aa50669ac3f1df867fc3ea6031be101a2adcbf7e3f5244b0a456a0bbb449",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-16T02:58:43Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "677407",
+    "market_slug": "china-x-taiwan-military-clash-before-2027",
+    "market_name": "China x Taiwan military clash before 2027?",
+    "market_url": "https://polymarket.com/market/china-x-taiwan-military-clash-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "China x Taiwan military clash before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Taiwan equity risk",
+      "ticker": "EWT",
+      "tradable_instrument_name": "iShares MSCI Taiwan ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -900.0,
+      "confidence": 0.55,
+      "confidence_interval_bps": [
+        -2500.0,
+        200.0
+      ],
+      "trade_eligibility": {
+        "eligible": true,
+        "reason": "Meets minimum expected move.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the Polymarket implied probability jump is corroborated by news flow (PLA activity, incursions, official statements) or is isolated/thin-liquidity noise. Confirm EWT/TSM pre-market or intraday reaction.",
+        "1h": "Compare EWT move vs TWD (USD/TWD) and VIX; a genuine war-risk signal should show correlated safe-haven bid and TWD weakness, not an idiosyncratic ETF move.",
+        "2h": "Assess whether Taiwan/China official channels or US State Dept have commented; look for Reuters/Bloomberg confirmation versus market-only move.",
+        "6h": "Re-evaluate whether the probability spike has held or mean-reverted; check Asian session cash equity open (TAIEX) for confirmation.",
+        "12h": "Mark final EWT return vs entry; determine if the prediction-market move led or lagged public reporting, and whether the thesis (leak vs noise) is supported."
+      },
+      "reasoning": "A sharp rise in the implied probability of a China-Taiwan military clash is a direct cross-strait war-risk signal. EWT is the most liquid, direct proxy for Taiwan equity risk and is dominated by semiconductor names (TSMC) whose fabs sit on the island. Kinetic escalation risk would trigger capital flight, FX depreciation and a sharp equity repricing. Only a large probability jump (not drift) would produce a 700bps+ move; absent that, moves are smaller and noisier."
+    },
+    {
+      "asset": "Semiconductor supply-chain / TSMC",
+      "ticker": "TSM",
+      "tradable_instrument_name": "Taiwan Semiconductor Manufacturing Co. ADR",
+      "asset_class": "equity",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -850.0,
+      "confidence": 0.5,
+      "confidence_interval_bps": [
+        -2800.0,
+        250.0
+      ],
+      "trade_eligibility": {
+        "eligible": true,
+        "reason": "Meets minimum expected move.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Verify the clash-probability move is not thin-market noise; check TSM ADR and SOX reaction and any corroborating headlines.",
+        "1h": "Cross-check against EWT and broad semis (SMH) \u2014 a real Taiwan-specific shock should hit TSM more than diversified US semis.",
+        "2h": "Look for official/defense sourcing confirming escalation vs market-only move; reassess if move is fading.",
+        "6h": "Check Asian session TSMC local listing (2330.TW) open for confirmation of direction and magnitude.",
+        "12h": "Mark final return, evaluate lead/lag vs public reporting, and whether supply-chain repricing persisted or reversed."
+      },
+      "reasoning": "TSMC is the single most war-risk-sensitive globally-traded name because its critical fabs are physically in Taiwan. A credible escalation in clash probability threatens the entire advanced-chip supply chain and would hit TSM ADR hard. Liquid, single-name but globally traded, so it reflects a clean read on perceived Taiwan physical risk. Requires a genuine probability spike to clear the 700bps bar."
+    }
+  ],
+  "evidence_used": [
+    "Market question maps a discrete cross-strait kinetic-conflict probability over 2025-2026",
+    "Taiwan equity and semiconductor assets are the most directly exposed liquid instruments to cross-strait war risk",
+    "EWT and TSM are highly liquid, globally traded proxies with concentrated Taiwan physical exposure",
+    "War-risk episodes historically produce safe-haven bids and EM/Asia equity selloffs"
+  ],
+  "uncertainty_notes": [
+    "Prediction-market probability moves are often thin-liquidity noise, not information leakage",
+    "A 12h window rarely captures a full war-risk repricing unless the spike is large and news-corroborated",
+    "If the probability move is already reflected in public news, no edge remains",
+    "Direction could reverse quickly if escalation fears are denied or de-escalated"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability of a China-Taiwan military clash is a cross-strait war-risk signal whose cleanest liquid expressions are short Taiwan equities (EWT) and short TSMC (TSM), both physically concentrated in the conflict zone. The thesis only clears the 700bps tradable bar if the probability move is a genuine, news-corroborated spike rather than thin-market drift; otherwise moves are smaller and noisier. Confidence is moderate because prediction markets are noisy sensors and 12h may be too short for full repricing.",
+    "key_assumptions": [
+      "The probability move is a sharp spike, not gradual drift or thin-liquidity noise",
+      "War-risk escalation would trigger risk-off flows in Taiwan/semiconductor assets",
+      "The move is not already fully public and priced",
+      "EWT and TSM remain liquid and tradable over the window"
+    ],
+    "failure_modes": [
+      "The clash-probability move is thin-market noise with no public-market follow-through",
+      "Escalation fears are quickly denied/de-escalated and the move reverses",
+      "The information is already public and fully priced into EWT/TSM, leaving no edge",
+      "Broad risk-on macro flows overwhelm the Taiwan-specific signal, muting or reversing the proxy move",
+      "12h window too short to capture a repricing that unfolds over days"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

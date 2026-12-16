@@ -1,0 +1,99 @@
+{
+  "card_id": "677394_20261216T025843Z",
+  "card_version": "v1",
+  "card_hash": "f1018d23204a3d2c09c5c5f5b225925710fb65755a30eb65d340cd26d9fdb055",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-16T02:58:43Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "677394",
+    "market_slug": "modi-out-before-2027",
+    "market_name": "Modi out by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/modi-out-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Modi out by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "India equity (large-cap)",
+      "ticker": "INDA",
+      "tradable_instrument_name": "iShares MSCI India ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -450.0,
+      "confidence": 0.5,
+      "confidence_interval_bps": [
+        -1200.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the Polymarket probability jump is matched by any wire/credible reporting; confirm INDA pre/after-hours quote and volume vs baseline.",
+        "1h": "Compare INDA move to EEM/emerging-market beta to isolate India-specific stress versus broad EM risk-off.",
+        "2h": "Scan Indian-language and global news for corroboration (official govt statements, PMO); reassess if the market move is reverting.",
+        "6h": "Check NSE/BSE futures and USD/INR offshore (NDF) for confirmation of a genuine political-risk repricing.",
+        "12h": "Evaluate whether INDA sustained the move into/through the US session or faded as noise; log realized vs expected return."
+      },
+      "reasoning": "A sharp rise in the implied probability that Modi exits office would signal unexpected political instability in India. Modi is associated with market-friendly, continuity-oriented policy and a strong reform narrative; an abrupt departure (resignation, removal, detention) would inject regime/policy uncertainty and likely trigger a risk-off move in Indian equities. INDA is the most liquid US-listed proxy for broad Indian large-cap exposure and would sell off on a credible destabilization signal."
+    },
+    {
+      "asset": "Indian rupee (weakness vs USD)",
+      "ticker": "INR=X",
+      "tradable_instrument_name": "USD/INR spot (offshore NDF proxy)",
+      "asset_class": "fx_proxy",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -250.0,
+      "confidence": 0.45,
+      "confidence_interval_bps": [
+        -800.0,
+        100.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm offshore INR NDF reaction and whether the prediction-market move has any news corroboration.",
+        "1h": "Compare INR move to other Asian EM FX to separate India-specific stress from broad USD strength.",
+        "2h": "Watch for RBI intervention signals or official denials that could reverse the move.",
+        "6h": "Reassess INR vs equity/bond moves for internal consistency of a political-risk repricing.",
+        "12h": "Log realized USD/INR move and whether it persisted; flag if purely noise."
+      },
+      "reasoning": "Political leadership shock typically pressures the local currency via capital-outflow fears and heightened risk premium; the rupee would likely weaken (USD/INR up, i.e., INR down) on a credible signal of Modi's exit. FX tends to move less than equities in percent terms given RBI management, so magnitude is modest and below the tradable threshold."
+    }
+  ],
+  "evidence_used": [
+    "Market question: probability Modi ceases to be PM by Dec 31, 2026",
+    "Modi's association with policy continuity and reform-friendly market sentiment",
+    "INDA as the most liquid broad Indian equity proxy; USD/INR as FX proxy",
+    "Historical pattern of EM equity/currency risk-off on sudden leadership instability"
+  ],
+  "uncertainty_notes": [
+    "Base rate of Modi exiting is very low; most probability moves may be noise or speculative rather than informed.",
+    "A 12h window may not capture a slow-developing political story that resolves over months to end-2026.",
+    "Markets could interpret some transitions as orderly (continuity within the ruling party), muting the sell-off.",
+    "700bps tradable threshold is unlikely to be met absent a hard confirmed shock."
+  ],
+  "llm_justification": {
+    "summary": "A sharp upward move in the probability that Modi leaves office would most plausibly map to a risk-off repricing of Indian assets: Indian large-cap equities (INDA) lower and the rupee weaker (USD/INR higher), driven by policy-continuity and political-stability premia unwinding. Both expected magnitudes sit below the 700bps tradable bar in the 12h window, so this is a research signal rather than a high-conviction tradable call, with meaningful chance the prediction-market move is noise.",
+    "key_assumptions": [
+      "A probability spike reflects some genuine information about political instability rather than pure speculation.",
+      "Investors view a Modi exit as destabilizing/policy-negative in the short term.",
+      "INDA and USD/INR are adequately liquid and responsive during the relevant session."
+    ],
+    "failure_modes": [
+      "The prediction-market move is noise/thin liquidity with no real news, so assets do not move.",
+      "The information is already public and priced before the card is acted on.",
+      "Markets treat the transition as orderly or even reform-positive, producing no decline or a rally.",
+      "Broad USD/EM moves dominate, making the India-specific proxy attribution wrong.",
+      "12h window too short for a 2026-dated political outcome to produce any measurable asset move."
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

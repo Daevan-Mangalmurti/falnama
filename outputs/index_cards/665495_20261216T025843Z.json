@@ -1,0 +1,97 @@
+{
+  "card_id": "665495_20261216T025843Z",
+  "card_version": "v1",
+  "card_hash": "53fb0025f505992c9bc6386b2a38bdffd8f96601e7e57b84085b682d2d0d5ca1",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-16T02:58:43Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665495",
+    "market_slug": "ukraine-joins-nato-before-2027",
+    "market_name": "Ukraine joins NATO before 2027?",
+    "market_url": "https://polymarket.com/market/ukraine-joins-nato-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Ukraine joins NATO before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "European natural gas / energy risk",
+      "ticker": "UNG",
+      "tradable_instrument_name": "United States Natural Gas Fund",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 300.0,
+      "confidence": 0.28,
+      "confidence_interval_bps": [
+        -400.0,
+        1200.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability move is a genuine repricing or thin-market noise; confirm against newswires for any NATO/Ukraine summit or escalation headline.",
+        "1h": "Compare UNG and European gas futures (TTF) reaction; verify move is not idiosyncratic to US gas weather.",
+        "2h": "Reassess if any official NATO statement emerged; fade if no corroborating news.",
+        "6h": "Check whether risk-off spread to broader energy and European equities; evaluate persistence.",
+        "12h": "Close window: confirm whether the prediction-market move held and whether energy proxies followed; log outcome."
+      },
+      "reasoning": "A sharp rise in the implied probability of Ukraine joining NATO would most plausibly reflect a dramatic geopolitical escalation (direct NATO-Russia alignment during active war), which would raise European energy supply-disruption fears and lift gas-linked proxies. The base rate is near zero, so any upward move signals escalation risk rather than orderly accession. UNG is only a weak proxy for European TTF gas, so exposure is imperfect."
+    },
+    {
+      "asset": "Defense sector equity",
+      "ticker": "ITA",
+      "tradable_instrument_name": "iShares U.S. Aerospace & Defense ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 150.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -300.0,
+        700.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Verify the probability shift is tied to real escalation news, not market microstructure noise.",
+        "1h": "Check whether defense names (LMT, RTX, NOC) are moving pre/after-hours consistent with ITA.",
+        "2h": "Reassess for any NATO communique; distinguish accession narrative from general escalation.",
+        "6h": "Evaluate whether broad market risk tone reinforces or offsets defense bid.",
+        "12h": "Close window: record ITA move vs baseline and whether thesis held."
+      },
+      "reasoning": "An upward repricing of Ukraine-NATO probability implies heightened Western military commitment and escalation, historically supportive of defense contractor valuations via elevated procurement expectations. The link is indirect and slow-moving relative to a 12h window, so magnitude is modest and confidence limited."
+    }
+  ],
+  "evidence_used": [
+    "Market question on Ukraine full NATO membership before 2027, base rate near zero during active conflict",
+    "Primary topic military_conflict, region russia_ukraine",
+    "Historical pattern that Ukraine-NATO escalation raises European energy and defense risk premia"
+  ],
+  "uncertainty_notes": [
+    "Base probability is extremely low; any move is more likely noise or thin-market distortion than real information",
+    "Full NATO accession during active war is near-impossible, so 'Yes' spikes may be speculative rather than informational",
+    "Proxies (UNG, ITA) are weakly and indirectly exposed to this specific event"
+  ],
+  "llm_justification": {
+    "summary": "The market asks whether Ukraine fully joins NATO before 2027, an outcome with a near-zero base rate during active war. A sharp upward repricing would most plausibly signal geopolitical escalation and deeper NATO-Russia confrontation, which maps loosely to higher European energy risk (UNG) and a modest defense-sector bid (ITA). Both mappings are weak and indirect, so confidence is low and neither clears the 700bps tradable threshold with high conviction.",
+    "key_assumptions": [
+      "A probability move reflects genuine escalation news rather than illiquid-market noise",
+      "Escalation raises energy supply-disruption fears and defense procurement expectations",
+      "Chosen ETF proxies respond within a 12h window"
+    ],
+    "failure_modes": [
+      "The probability move is thin-market noise with no real information, and proxies do not move",
+      "Any escalation news is already public and priced, so no residual 12h move",
+      "UNG tracks US gas, not European TTF, making it a poor proxy for Russia-Ukraine supply risk",
+      "A 'Yes' spike could paradoxically reflect de-escalation/peace framing, inverting the risk-off read",
+      "Defense response may already be saturated by prior war-driven repricing"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}
