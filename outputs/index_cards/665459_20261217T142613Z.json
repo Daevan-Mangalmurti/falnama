@@ -1,0 +1,102 @@
+{
+  "card_id": "665459_20261217T142613Z",
+  "card_version": "v1",
+  "card_hash": "fb90b59d1c0a1a7fb2f9eee9eb7cdc25b187ba93dfd8cd0d0e8a86785fe13e5f",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-17T14:26:13Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665459",
+    "market_slug": "will-north-korea-invade-south-korea-before-2027",
+    "market_name": "Will North Korea invade South Korea before 2027?",
+    "market_url": "https://polymarket.com/market/will-north-korea-invade-south-korea-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will North Korea invade South Korea before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "South Korea equity",
+      "ticker": "EWY",
+      "tradable_instrument_name": "iShares MSCI South Korea ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -900.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -3000.0,
+        200.0
+      ],
+      "trade_eligibility": {
+        "eligible": true,
+        "reason": "Meets minimum expected move.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the market probability move is corroborated by newswire headlines (Yonhap, Reuters) on DMZ/artillery/military activity; distinguish genuine escalation from thin-market noise or a single large bettor.",
+        "1h": "Compare EWY and KRW (USD/KRW) moves against the Nikkei/JPY and gold to confirm a coherent peninsula-risk pattern rather than idiosyncratic ETF flow.",
+        "2h": "Reassess whether South Korean officials, US DoD, or UN have made statements; check KOSPI futures and credit (Korea CDS) for confirmation.",
+        "6h": "Evaluate whether the move has persisted or mean-reverted; if no hard news surfaced, treat as false signal and expect retracement.",
+        "12h": "Mark final EWY return vs entry; log whether any public confirmation of escalation emerged and whether the prediction-market move led, coincided with, or lagged public reporting."
+      },
+      "reasoning": "A sharp rise in the implied probability of a North Korean invasion of South Korea would be an acute war-risk shock centered on the Korean peninsula. The most directly exposed liquid US-listed proxy is EWY, which holds large-cap Korean names (Samsung, SK Hynix) and reflects both equity and KRW risk. Geopolitical conflict escalation on the peninsula historically triggers sharp drawdowns in Korean risk assets and KRW weakness, compounded in a USD-denominated ETF. Only a genuinely large probability move (toward actual conflict) would clear the 700bps bar; small probability jiggles would not."
+    },
+    {
+      "asset": "Gold (safe haven)",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "commodity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 250.0,
+      "confidence": 0.25,
+      "confidence_interval_bps": [
+        -100.0,
+        900.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm whether a broad risk-off tone is present (USD up, Treasuries bid, VIX up) rather than gold moving on unrelated macro (rates, CPI).",
+        "1h": "Check correlation between the probability jump and gold/JPY; verify the move is geopolitics-driven, not dollar- or Fed-driven.",
+        "2h": "Reassess if escalation is corroborated; if not, fade the safe-haven premium expectation.",
+        "6h": "Evaluate persistence of the safe-haven bid and whether equity weakness and gold strength remain jointly intact.",
+        "12h": "Record gold's net move; note whether the magnitude stayed well below the 700bps bar (likely non-tradable) and document lead/lag vs public news."
+      },
+      "reasoning": "An abrupt rise in Korean-peninsula war probability would drive a classic flight-to-safety bid into gold alongside USD and JPY. Gold is a liquid, broadly-traded hedge that typically rallies on acute geopolitical tail risk. However, gold's response to regional-conflict scares is usually far smaller in magnitude than the hit to the directly affected equity market, so it is unlikely to clear the 700bps tradable threshold except in an extreme, near-certain-conflict scenario."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns a low-probability but high-severity military-conflict tail event on the Korean peninsula",
+    "Primary topic: military_conflict; region: korea",
+    "EWY is the most liquid US-listed proxy for South Korean equity and KRW risk",
+    "Historical pattern of risk-off/safe-haven flows (gold, USD, JPY) during acute geopolitical scares",
+    "Tradable threshold of 700bps requires a large, genuine escalation, not minor probability noise"
+  ],
+  "uncertainty_notes": [
+    "Base rate of actual NK invasion is extremely low; most probability movement in this market is likely thin-market noise or sentiment, not leaked information",
+    "A probability move need not reflect imminent conflict \u2014 it could be driven by rhetoric, drills, or a single large trader",
+    "If escalation is already public (headlines), the asset move may already be priced, nullifying any edge",
+    "EWY also reflects semiconductor cycle and USD/KRW dynamics unrelated to geopolitics, diluting the signal",
+    "Gold response to regional scares is typically modest and may be swamped by macro drivers"
+  ],
+  "llm_justification": {
+    "summary": "A sharp increase in the implied probability of a North Korean invasion of South Korea would represent an acute peninsula war-risk shock. The cleanest liquid mappings are a sharp drop in South Korean equity (EWY, via equity and KRW weakness) and a smaller safe-haven bid in gold (GLD). Only a genuinely large escalation-driven probability move would clear the 700bps tradable bar \u2014 EWY is the more plausible candidate; gold's move would likely remain below threshold. Both mappings are low-confidence because this market is dominated by noise and a tiny base rate, and any true escalation would probably be public simultaneously.",
+    "key_assumptions": [
+      "A material probability move reflects rising genuine conflict risk rather than pure market noise",
+      "EWY remains the dominant liquid proxy for Korean peninsula equity/FX risk during the window",
+      "Safe-haven flows behave conventionally (gold/USD/JPY up) on acute geopolitical risk",
+      "The move is not already fully reflected in public headlines and prices"
+    ],
+    "failure_modes": [
+      "The probability move is thin-market noise or a single bettor, with no real-world escalation, so assets do not move",
+      "Any genuine escalation is already public via newswires, so EWY/gold have already repriced before the signal is actionable",
+      "EWY moves for unrelated reasons (semiconductors, USD, Fed) swamping the geopolitical signal",
+      "The event stays a tail risk and probability mean-reverts within hours, producing a reversal",
+      "Gold magnitude stays well below 700bps, making it non-tradable despite correct direction"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

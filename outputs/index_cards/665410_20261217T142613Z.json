@@ -1,0 +1,97 @@
+{
+  "card_id": "665410_20261217T142613Z",
+  "card_version": "v1",
+  "card_hash": "1962945e5a6113e0c64f1e1c959e1620d8c092efbf4fe37c8c31968242a3aca8",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-17T14:26:13Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665410",
+    "market_slug": "will-ukraine-agree-to-give-up-the-rest-of-donbas-before-2027",
+    "market_name": "Will Ukraine agree to give up the rest of Donbas by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/will-ukraine-agree-to-give-up-the-rest-of-donbas-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Ukraine agree to give up the rest of Donbas by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Poland equity (frontline-economy risk proxy)",
+      "ticker": "EPOL",
+      "tradable_instrument_name": "iShares MSCI Poland ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 250.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -150.0,
+        800.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the prediction-market move is corroborated by any newswire (Reuters/Bloomberg) peace-talk headlines; verify EPOL pre-market/intraday tick and PLN FX move for confirmation.",
+        "1h": "Compare EPOL move versus broad EM (EEM) to isolate Ukraine-specific signal from global beta; watch for official Kyiv/Moscow statements.",
+        "2h": "Reassess whether the probability shift held or reverted; check European natural gas and defense names for consistent risk-on pattern.",
+        "6h": "Evaluate whether US/European cash session confirmed the move; look for volume spike in EPOL and PLN appreciation as validation.",
+        "12h": "Final check: did a credible deal report materialize? If the market probability reverted, treat as noise and flatten thesis; log realized EPOL return versus prediction."
+      },
+      "reasoning": "A sharp jump in the implied probability that Ukraine cedes de facto control of Donbas signals an imminent Russia-Ukraine settlement. Poland is the most directly exposed liquid equity market: a ceasefire/peace deal lowers regional geopolitical risk premia, reduces refugee/defense fiscal burden fears, improves cross-border trade and reconstruction prospects, and triggers risk-on inflows into CEE equities. EPOL has historically rallied on peace-deal headlines and sold off on escalation, making it a cleaner directional proxy than pan-European indices which are diluted by many unrelated factors."
+    },
+    {
+      "asset": "European natural gas risk premium",
+      "ticker": "UNG",
+      "tradable_instrument_name": "United States Natural Gas Fund",
+      "asset_class": "commodity",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -150.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -600.0,
+        250.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Verify any gas-market reaction in European TTF futures as the cleaner read; note UNG only as a tradable but weak US proxy.",
+        "1h": "Check whether oil (Brent) is also softening, which would confirm a broad energy risk-premium unwind rather than idiosyncratic gas moves.",
+        "2h": "Reassess whether the prediction-market signal persisted; distinguish US weather-driven Henry Hub moves from any geopolitical signal.",
+        "6h": "Evaluate European gas vs US gas divergence to judge whether the war premium is genuinely unwinding.",
+        "12h": "Final check on realized UNG move; if driven by US storage/weather rather than Ukraine news, discard as unrelated."
+      },
+      "reasoning": "A credible Russia-Ukraine settlement reduces the war-driven energy risk premium, especially for European gas (TTF), as expectations of eventual pipeline-flow normalization and reduced supply-disruption tail risk build. UNG is a weaker, US-centric proxy (Henry Hub is driven more by US weather/storage than the Ukraine war), so exposure is diluted \u2014 I flag this explicitly as a weak proxy and assign low confidence. The directional sign (down) is correct in theory but magnitude is unlikely to reach the 700bps tradable threshold in 12h on a US gas instrument."
+    }
+  ],
+  "evidence_used": [
+    "Market question implies a near-term diplomatic settlement over Donbas, a core driver of Russia-Ukraine war risk premia",
+    "Historical pattern of CEE equities (Poland) and European gas reacting to Ukraine escalation/de-escalation news",
+    "Polymarket implied probability as a potential early sensor of deal likelihood"
+  ],
+  "uncertainty_notes": [
+    "A probability move in this market may reflect speculative positioning or a single ambiguous headline, not genuine information leakage",
+    "Most proxies are unlikely to move 700bps in 12h purely on a prediction-market shift absent confirmed news",
+    "UNG is a poor proxy for the European/Ukraine-specific gas premium; TTF would be cleaner but less accessible"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability that Ukraine cedes de facto Donbas control would signal an imminent Russia-Ukraine settlement, which is risk-on for frontline European economies (Poland/EPOL up) and bearish for war-driven energy risk premia (European gas down). EPOL is the strongest liquid proxy; the gas leg is directionally right but diluted through a US-centric instrument. Confidence is modest because the prediction market is a noisy sensor and a 700bps move in 12h would require corroborated hard news.",
+    "key_assumptions": [
+      "A sharp probability increase reflects genuine new information about an imminent deal, not noise",
+      "Peace proximity is net risk-on for Polish equities and net bearish for European energy risk premium",
+      "The move is not already fully priced into public markets at the time of the signal"
+    ],
+    "failure_modes": [
+      "The prediction-market spike reverses as a false alarm or thin-liquidity blip, and proxies do not move",
+      "The information is already public and fully priced, leaving no tradable edge",
+      "EPOL is driven by global EM beta or domestic Polish politics rather than the Ukraine signal",
+      "A 'deal' perceived as forced capitulation could be read as destabilizing (escalation risk), reversing the risk-on thesis",
+      "UNG moves on US weather/storage, swamping any Ukraine-related gas-premium signal"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

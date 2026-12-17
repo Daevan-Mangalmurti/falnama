@@ -1,0 +1,21 @@
+{
+  "mode": "live",
+  "screened": 158,
+  "kept": 70,
+  "dropped": 88,
+  "min_economic_salience": 60.0,
+  "min_information_asymmetry": 45.0,
+  "dropped_by_topic": {
+    "elections": 20,
+    "diplomacy_treaty": 19,
+    "corporate_action": 14,
+    "cabinet_government": 10,
+    "other": 7,
+    "legal_judicial": 6,
+    "central_bank_macro": 5,
+    "regulatory_policy": 3,
+    "entertainment": 3,
+    "civil_unrest": 1
+  },
+  "error": ""
+}

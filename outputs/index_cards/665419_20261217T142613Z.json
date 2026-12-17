@@ -1,0 +1,98 @@
+{
+  "card_id": "665419_20261217T142613Z",
+  "card_version": "v1",
+  "card_hash": "cf6eece7a4928e57d09fdb1a738f5bfb17479304d9bac053b0a9fdd32baa9eb4",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-17T14:26:13Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665419",
+    "market_slug": "milei-out-as-president-of-argentina-before-2027",
+    "market_name": "Milei out as President of Argentina before 2027?",
+    "market_url": "https://polymarket.com/market/milei-out-as-president-of-argentina-before-2027",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Milei out as President of Argentina before 2027?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Argentina equity risk",
+      "ticker": "ARGT",
+      "tradable_instrument_name": "Global X MSCI Argentina ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -1000.0,
+      "confidence": 0.6,
+      "confidence_interval_bps": [
+        -2000.0,
+        -200.0
+      ],
+      "trade_eligibility": {
+        "eligible": true,
+        "reason": "Meets minimum expected move.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether Polymarket probability spike is corroborated by any wire headlines (Reuters/Bloomberg/local Argentine press). If no news, treat as noise.",
+        "1h": "Compare ARGT pre/post move versus broad EM (EEM) and LatAm (ILF) to isolate Argentina-specific risk versus regional beta.",
+        "2h": "Watch peso blue-chip swap / ADR-implied FX and YPF/BBAR/GGAL ADRs for confirmation of a coordinated risk-off repricing.",
+        "6h": "Reassess whether the political event is confirmed or denied; a formal government denial would likely retrace the move.",
+        "12h": "Evaluate net ARGT move at window close; mark whether the market signal led public reporting or merely tracked it."
+      },
+      "reasoning": "Milei is viewed by markets as a pro-market reformer whose fiscal austerity, deregulation and dollarization agenda underpins the recent Argentine asset rally. A sharp rise in the implied probability that he leaves office before 2027 (resignation, removal, impeachment, or incapacity) would signal political instability and reform reversal risk, pressuring the broad Argentine equity complex. ARGT is the most liquid, diversified US-listed proxy for Argentine equity risk and would sell off on credible leadership-crisis news."
+    },
+    {
+      "asset": "Argentine bank / sovereign-sensitive single name",
+      "ticker": "GGAL",
+      "tradable_instrument_name": "Grupo Financiero Galicia ADR",
+      "asset_class": "equity",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -1300.0,
+      "confidence": 0.5,
+      "confidence_interval_bps": [
+        -2800.0,
+        -200.0
+      ],
+      "trade_eligibility": {
+        "eligible": true,
+        "reason": "Meets minimum expected move.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm the probability move is event-driven, not thin-market noise; scan for any resignation/health/impeachment headlines.",
+        "1h": "Check GGAL versus ARGT and peso proxies to gauge whether financials are leading the de-rating.",
+        "2h": "Monitor local Merval futures and ADR volume spikes for conviction.",
+        "6h": "Reassess after any official statements; denials or stabilization would prompt mean reversion.",
+        "12h": "Record final move and whether the single-name amplified or diverged from the ETF signal."
+      },
+      "reasoning": "Argentine financials are high-beta to domestic political and sovereign risk. A credible threat to Milei's tenure raises fears of policy reversal, renewed capital controls, and sovereign stress, which hits bank ADRs harder than the diversified ETF. GGAL is liquid and a clean read on Argentina-specific political risk, but it carries more idiosyncratic noise than ARGT."
+    }
+  ],
+  "evidence_used": [
+    "Market question implies Milei's departure (resignation/removal) before end-2026",
+    "Milei's administration is closely associated with market-friendly reform, fiscal austerity, and the recent Argentine asset rally",
+    "ARGT and Argentine bank ADRs (GGAL, BBAR) are the most liquid US-listed proxies for Argentine political/economic risk"
+  ],
+  "uncertainty_notes": [
+    "Polymarket on a long-dated political question can move on thin liquidity or speculation without new information",
+    "If any probability spike merely reflects already-public news, assets will have pre-moved and there is no edge",
+    "A government denial or routine political noise can reverse the move quickly",
+    "Magnitude depends entirely on how credible/severe the implied departure scenario is; most probability drift will not meet the 700bps tradable bar"
+  ],
+  "llm_justification": {
+    "summary": "The market tracks the probability that Javier Milei leaves Argentina's presidency before 2027. Because Milei is perceived as the architect of a market-friendly reform program driving the Argentine rally, a sharp increase in his implied departure probability maps to risk-off in Argentine assets: the diversified ARGT ETF lower and higher-beta bank ADRs (GGAL) lower by more. Confidence is moderate because the prediction market is a noisy, potentially thin sensor and only genuine, credible leadership-crisis news would produce a tradable (>700bps) move.",
+    "key_assumptions": [
+      "A sharp move in this market means rising probability Milei leaves office (the risk-negative direction)",
+      "Milei's tenure is a key driver of current Argentine asset valuations",
+      "ARGT and GGAL remain liquid and representative proxies during the window"
+    ],
+    "failure_modes": [
+      "The probability move is driven by thin-market noise or speculation, not real information, and assets do not move",
+      "The information was already public and ARGT/GGAL have already repriced, leaving no 12h edge",
+      "Direction could invert if the market actually moves toward 'No' (Milei staying), which would be risk-positive",
+      "Broad EM/LatAm or USD moves swamp the Argentina-specific signal, weakening the proxy",
+      "A quick official denial retraces the move within the window"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

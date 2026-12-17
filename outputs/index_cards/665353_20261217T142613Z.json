@@ -1,0 +1,99 @@
+{
+  "card_id": "665353_20261217T142613Z",
+  "card_version": "v1",
+  "card_hash": "48f1e2e93b424437ecfb327cd5a8bbffd5b9c61469b4be202dbca07321c70913",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-17T14:26:13Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "665353",
+    "market_slug": "ukraine-agrees-not-to-join-nato-by-december-31-2026",
+    "market_name": "Ukraine agrees not to join NATO by December 31, 2026?",
+    "market_url": "https://polymarket.com/market/ukraine-agrees-not-to-join-nato-by-december-31-2026",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Ukraine agrees not to join NATO by December 31, 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "European natural gas / European energy risk",
+      "ticker": "UNG",
+      "tradable_instrument_name": "United States Natural Gas Fund",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -250.0,
+      "confidence": 0.33,
+      "confidence_interval_bps": [
+        -800.0,
+        150.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the market probability jump is corroborated by any newswire (Reuters/Bloomberg) de-escalation headline or is isolated noise.",
+        "1h": "Compare UNG move to European TTF front-month and EU utility stocks to see if the energy channel is actually responding.",
+        "2h": "Assess whether the probability shift holds or mean-reverts; fade if it was a single large order with no follow-through.",
+        "6h": "Re-evaluate against official Ukrainian/Kremlin statements; confirm whether any pledge language has emerged.",
+        "12h": "Close the window: mark realized UNG/TTF move vs expectation and note whether the market anticipated public confirmation."
+      },
+      "reasoning": "A sharp rise in the implied probability that Ukraine pledges not to join NATO would be read as a concrete step toward a Russia-Ukraine settlement. De-escalation reduces the war-risk premium embedded in European energy, pressuring gas prices lower. European TTF gas is the cleanest fundamental channel; UNG is an imperfect US-centric proxy, so exposure is diluted (European gas, not US Henry Hub, is what carries the Ukraine premium). Move only reaches the 700bps tradable bar in the event of a genuine, credible breakthrough rather than incremental repricing."
+    },
+    {
+      "asset": "European defense equities",
+      "ticker": "ITA",
+      "tradable_instrument_name": "iShares U.S. Aerospace & Defense ETF",
+      "asset_class": "etf",
+      "expected_direction": "down",
+      "expected_return_12h_bps": -150.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -600.0,
+        200.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Verify the probability spike is real and tied to credible de-escalation reporting rather than market microstructure.",
+        "1h": "Watch European defense names (Rheinmetall, BAE) in cash/ADR trade for confirmation; ITA alone is unreliable.",
+        "2h": "Check if the peace narrative is strengthening or fading; defense dips often reverse within hours.",
+        "6h": "Reassess against official statements and whether other peace-sensitive assets (EUR, Polish equities) corroborate.",
+        "12h": "Mark realized move; note whether backlog-driven resilience limited downside as expected."
+      },
+      "reasoning": "A Ukraine NATO-renunciation pledge signals movement toward peace, which compresses the elevated defense-spending narrative that has supported defense names since 2022. European defense primes (Rheinmetall, BAE, Leonardo) are the most sensitive; ITA is a US proxy and therefore weakly exposed to the European rearmament theme, so the signal is heavily diluted. Defense selloffs on peace headlines are typically modest and quickly bought back given multi-year order backlogs, so a 700bps 12h move is unlikely absent a full ceasefire."
+    }
+  ],
+  "evidence_used": [
+    "Market question ties directly to a potential Russia-Ukraine peace/settlement precondition",
+    "War-risk premium historically embedded in European natural gas since 2022 invasion",
+    "Defense equities have rallied on sustained European rearmament expectations",
+    "Long resolution horizon (end-2026) implies gradual repricing rather than a single binary catalyst"
+  ],
+  "uncertainty_notes": [
+    "Market is long-dated (2026), so probability moves may reflect slow sentiment drift, not an imminent public event",
+    "Best fundamental proxies (European TTF gas, European defense primes) lack clean liquid US-listed instruments; chosen ETFs are weakly exposed",
+    "A NATO pledge is only one component of peace; it may not translate into actual ceasefire or sanctions relief",
+    "12h window is short for geopolitical repricing to propagate into these assets"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability that Ukraine pledges not to join NATO would be interpreted as progress toward a Russia-Ukraine settlement, lowering the war-risk premium in European energy (gas down) and softening the defense-spending narrative (defense equities down). Both mappings are directionally plausible but the cleanest proxies are European instruments; the available liquid US-listed ETFs (UNG, ITA) are only weakly exposed, diluting magnitude. Given a long 2026 horizon and a noisy single-market sensor, confidence is low and moves likely fall short of the 700bps tradable threshold except in a genuine breakthrough.",
+    "key_assumptions": [
+      "A probability spike reflects real de-escalation information, not microstructure noise",
+      "Peace progress compresses energy war-risk premium and defense-spending expectations",
+      "Markets partially anticipate public confirmation (information leakage hypothesis)"
+    ],
+    "failure_modes": [
+      "The pledge is interpreted as a Russian-imposed concession signaling prolonged conflict, not peace \u2014 reversing the sign",
+      "Move was already public/priced via mainstream peace-talk headlines, leaving no residual asset reaction",
+      "UNG (US gas) and ITA (US defense) are poorly correlated to the European Ukraine-risk premium, so even a correct thesis produces little tradable move",
+      "Defense backlogs and structural rearmament limit downside; dips get bought",
+      "Long 2026 horizon means probability drift carries no near-term 12h catalyst"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}
