@@ -1,0 +1,98 @@
+{
+  "card_id": "678751_20261218T135752Z",
+  "card_version": "v1",
+  "card_hash": "64ad20a785f9c8a68a7a07674d5ecdeaa72f5adaccdc3a28854e9235b62a3257",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-18T13:57:52Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "678751",
+    "market_slug": "will-israel-strike-8-countries-in-2026",
+    "market_name": "Will Israel strike 8 countries in 2026?",
+    "market_url": "https://polymarket.com/market/will-israel-strike-8-countries-in-2026",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Israel strike 8 countries in 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "commodity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 180.0,
+      "confidence": 0.42,
+      "confidence_interval_bps": [
+        -150.0,
+        700.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the prob move coincides with a concrete headline (actual strike or credible threat) vs pure speculative repricing; confirm Brent/WTI futures ticking in same direction.",
+        "1h": "Re-check USO and front-month WTI/Brent spread; look for tanker-rate or Hormuz-related news corroboration.",
+        "2h": "Assess whether move is holding or fading; compare to gold and VIX to see if a broad risk-off is confirming the oil bid.",
+        "6h": "Reassess during next liquid session overlap; check for official Israeli/Iranian statements that validate or deny escalation.",
+        "12h": "Mark final USO return vs the 700bps tradable threshold; note whether oil retained premium or mean-reverted as intraday noise."
+      },
+      "reasoning": "A sharp upward move in the implied probability that Israel strikes 8 different countries in 2026 signals markets pricing a broader regional escalation across the Middle East (potentially Iran, Iraq, Syria, Yemen, Lebanon, etc.). Widening the geographic footprint of strikes raises the tail risk to Gulf oil infrastructure and shipping chokepoints (Strait of Hormuz, Bab-el-Mandeb), which is the cleanest, most liquid transmission channel into public markets via a crude-oil risk premium. Oil carries the geopolitical premium more reliably than equities over a 12h window."
+    },
+    {
+      "asset": "Gold",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 90.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -120.0,
+        400.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm whether gold spot/GLD is moving with the probability shift; separate from any concurrent USD or rates news.",
+        "1h": "Check DXY and real yields to gauge how much of any gold move is genuine haven demand vs macro.",
+        "2h": "Compare gold vs oil vs VIX to confirm a coherent risk-off signal rather than idiosyncratic noise.",
+        "6h": "Reassess for follow-through into the next session; look for corroborating conflict headlines.",
+        "12h": "Mark final GLD return; conclude whether the haven bid materialized and whether the signal was tradable."
+      },
+      "reasoning": "Rising odds of a wide multi-country Israeli strike campaign is a classic geopolitical risk-off catalyst, which supports safe-haven gold bids. Gold is deep and liquid and responds to conflict escalation, though its reaction is typically more muted than oil and heavily contaminated by rates/USD moves, so a 700bps 12h move is unlikely."
+    }
+  ],
+  "evidence_used": [
+    "Market question tracks the number of distinct countries Israel strikes in 2026, a direct proxy for breadth of Middle East military escalation",
+    "Middle East conflict escalation historically transmits to oil via a geopolitical risk premium and to gold via safe-haven demand",
+    "12h prediction window with a high 700bps tradability threshold"
+  ],
+  "uncertainty_notes": [
+    "A probability move may reflect slow drift or speculative repricing rather than new, non-public information",
+    "Oil and gold 12h moves rarely reach 700bps absent an actual infrastructure hit or chokepoint disruption",
+    "If the implied repricing is driven by already-public headlines, the asset move is already priced and no edge remains",
+    "Direction could reverse if escalation is seen as contained or if diplomatic de-escalation follows"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in the implied probability that Israel strikes 8 countries in 2026 is best read as markets pricing broader Middle East escalation. The cleanest liquid public-market transmission is a crude-oil geopolitical risk premium (USO up), with a secondary safe-haven bid in gold (GLD up). Both mappings are directionally plausible but noisy over a 12h window, and reaching the 700bps tradable threshold is unlikely without a concrete infrastructure or chokepoint event, so confidence is moderate at best.",
+    "key_assumptions": [
+      "An upward probability move reflects genuine escalation risk, not just thin-market speculation",
+      "Broader Israeli strike geography raises perceived threat to Gulf oil supply/shipping",
+      "No offsetting demand shock or coordinated supply release dampens the oil reaction"
+    ],
+    "failure_modes": [
+      "The probability move is driven by already-public reporting, so oil/gold have already repriced",
+      "Escalation stays confined to non-oil-producing countries, breaking the oil link (weak proxy exposure)",
+      "Intraday mean reversion: geopolitical premium fades within 12h as no physical disruption occurs",
+      "USD strength or rising real yields overwhelms the gold haven bid, flipping its sign",
+      "A given annual-resolution market has little bearing on 12h spot asset moves, making the whole mapping weak"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

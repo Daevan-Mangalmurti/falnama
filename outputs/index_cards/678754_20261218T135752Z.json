@@ -1,0 +1,98 @@
+{
+  "card_id": "678754_20261218T135752Z",
+  "card_version": "v1",
+  "card_hash": "7390c5a2047a2e10890760073cdf66d6ae8e210d1c8cdf4067f4d052fd089f4e",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-18T13:57:52Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "678754",
+    "market_slug": "will-israel-strike-11-countries-in-2026",
+    "market_name": "Will Israel strike 11 countries in 2026?",
+    "market_url": "https://polymarket.com/market/will-israel-strike-11-countries-in-2026",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Israel strike 11 countries in 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 180.0,
+      "confidence": 0.3,
+      "confidence_interval_bps": [
+        -150.0,
+        600.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability jump coincides with a concrete headline (actual strike, Iran threat) or is pure market drift; cross-check Brent and WTI futures intraday.",
+        "1h": "Confirm whether oil has begun moving in tandem; watch for official Israeli/Iranian statements and tanker/Hormuz headlines.",
+        "2h": "Assess persistence \u2014 is the risk premium holding or fading? Compare with gold and VIX to gauge genuine risk-off.",
+        "6h": "Re-evaluate whether an actual kinetic event has materialized; if not, expect mean reversion in oil.",
+        "12h": "Close window: compare realized oil move vs 700bps threshold; log whether the market led or lagged public reporting."
+      },
+      "reasoning": "A sharp jump in the implied probability that Israel strikes many different countries in 2026 signals expectations of a widening Middle East conflict spilling beyond Gaza/Lebanon into other sovereign territories (Iran, Yemen, Syria, Iraq). Broader regional war raises the geopolitical risk premium on crude via threats to supply routes (Strait of Hormuz, Gulf infrastructure). Oil is the most direct and liquid channel for Middle East escalation fears."
+    },
+    {
+      "asset": "Defense sector equity",
+      "ticker": "ITA",
+      "tradable_instrument_name": "iShares U.S. Aerospace & Defense ETF",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 90.0,
+      "confidence": 0.25,
+      "confidence_interval_bps": [
+        -120.0,
+        350.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check if any defense-specific news (contracts, escalation) accompanies the market move.",
+        "1h": "Compare ITA move vs broad equity index to isolate sector signal.",
+        "2h": "Gauge whether risk-off is dragging broad equities down, offsetting defense gains.",
+        "6h": "Reassess sector relative strength; defense often lags headline reaction.",
+        "12h": "Close window: record realized move; note weak proxy exposure to a 2026-count market."
+      },
+      "reasoning": "Expectations of expanded multi-country Israeli strikes imply sustained elevated defense demand and regional conflict, a mild tailwind for aerospace/defense names. However this is a slow-moving fundamental driver poorly matched to a 12h window, so magnitude is small."
+    }
+  ],
+  "evidence_used": [
+    "Market resolves on count of distinct countries Israel strikes in 2026 \u2014 a proxy for regional war breadth",
+    "Primary topic military_conflict, region middle_east",
+    "Oil and defense are the canonical liquid channels for Middle East escalation",
+    "12h window and 700bps tradable threshold are demanding for a year-long probabilistic market"
+  ],
+  "uncertainty_notes": [
+    "This is a full-year 2026 count market; its probability can drift without any 12h public-market catalyst, breaking the link to intraday asset moves",
+    "Oil's reaction depends on whether strikes threaten supply (Hormuz, Gulf) vs minor-country strikes with no energy exposure",
+    "A probability move may simply reflect already-public news, offering no leak/edge"
+  ],
+  "llm_justification": {
+    "summary": "A sharp rise in this market's implied probability signals expectations of a broadening Middle East conflict in which Israel strikes many sovereign territories. The cleanest liquid proxies are crude oil (geopolitical risk premium, up) and defense equities (mild up). But the market tracks a full-year count, not an imminent event, so the link to any 12h public-market move is weak; expected magnitudes fall short of the 700bps tradable bar and confidence is low.",
+    "key_assumptions": [
+      "A probability jump reflects genuinely new escalation expectations rather than noise or already-public headlines",
+      "Broader Israeli strike activity correlates with energy-supply risk premium",
+      "Markets react within the 12h window rather than days later"
+    ],
+    "failure_modes": [
+      "The move reverses as a false signal in a thinly-traded year-long market",
+      "Escalation was already public, so assets have already repriced",
+      "Strikes implied are on non-energy minor countries, leaving oil barely exposed",
+      "Broad risk-off from unrelated macro swamps the geopolitical channel",
+      "12h window too short for a 2026-count market to produce any measurable asset move"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

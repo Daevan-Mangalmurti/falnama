@@ -1,0 +1,99 @@
+{
+  "card_id": "678758_20261218T135752Z",
+  "card_version": "v1",
+  "card_hash": "061cf1068255e4e13a87a3321eca3a072b1fdeebbe36e758922a29d1e8828e6d",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-18T13:57:52Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "678758",
+    "market_slug": "will-israel-strike-15-or-more-countries-in-2026",
+    "market_name": "Will Israel strike 15 or more countries in 2026?",
+    "market_url": "https://polymarket.com/market/will-israel-strike-15-or-more-countries-in-2026",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Israel strike 15 or more countries in 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "commodity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 250.0,
+      "confidence": 0.4,
+      "confidence_interval_bps": [
+        -150.0,
+        900.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether crude futures and headline newswires confirm any fresh escalation event; verify the probability move is not noise/thin liquidity.",
+        "1h": "Compare Brent vs WTI spread and any OPEC/Gulf supply commentary; look for tanker/shipping disruption reports.",
+        "2h": "Reassess whether move is sustained or mean-reverting; check VIX and broad risk sentiment for corroboration.",
+        "6h": "Evaluate overnight Asian session oil pricing and any official Israeli/US statements.",
+        "12h": "Net the full window move against baseline oil volatility; log whether the signal led or lagged public news."
+      },
+      "reasoning": "A sharp rise in the implied probability of Israel striking 15+ countries signals a broadening Middle East conflict spanning multiple states, which raises the geopolitical risk premium on crude via threats to Gulf production, shipping chokepoints (Strait of Hormuz, Red Sea), and regional infrastructure. Oil is the most direct and liquid macro channel for Middle East escalation risk."
+    },
+    {
+      "asset": "Gold",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "commodity",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.38,
+      "confidence_interval_bps": [
+        -120.0,
+        450.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm whether gold spot is reacting alongside oil; check real-yield and dollar moves that could offset the safe-haven bid.",
+        "1h": "Watch DXY and Treasuries \u2014 a competing dollar haven bid can mute gold's response.",
+        "2h": "Assess persistence vs fade; cross-check with VIX and equity futures direction.",
+        "6h": "Review whether escalation narrative is confirmed by credible reporting or walked back.",
+        "12h": "Measure cumulative move against normal gold vol; record lead/lag versus public headlines."
+      },
+      "reasoning": "Broadening regional war risk drives safe-haven demand, typically lifting gold as investors hedge geopolitical tail risk and seek non-sovereign stores of value. Gold is highly liquid and a classic risk-off beneficiary, though its reaction to geopolitics is often smaller and less reliable than oil's."
+    }
+  ],
+  "evidence_used": [
+    "Market question concerns extreme multi-country Israeli strike scenario (15+ countries), implying severe regional escalation",
+    "Middle East conflict escalation historically transmits to oil via supply/chokepoint risk premium",
+    "Safe-haven flows to gold during geopolitical stress",
+    "12h window and 700bps tradability threshold are demanding for macro probability shifts"
+  ],
+  "uncertainty_notes": [
+    "A probability move in this market may reflect slow-building sentiment rather than a discrete, market-moving event",
+    "Both oil and gold reactions to geopolitical headlines frequently fade within hours (sell-the-news / already-priced)",
+    "The 15-country threshold is extreme and may move on speculative flow unrelated to new information",
+    "Dollar strength during risk-off can offset gold's safe-haven bid"
+  ],
+  "llm_justification": {
+    "summary": "A sharp increase in the implied probability of Israel striking 15+ countries in 2026 signals a broadening, multi-front Middle East war. The cleanest liquid public-market channels are crude oil (higher geopolitical risk premium) and gold (safe-haven demand). However, 12h magnitudes on a probability shift are typically modest and prone to reversal, so neither clears the 700bps tradable bar with confidence; both are low-confidence, moderate-magnitude mappings.",
+    "key_assumptions": [
+      "A move in this market reflects genuine new escalation information rather than thin-market noise",
+      "Escalation across multiple countries would threaten regional oil supply/shipping",
+      "Risk-off dynamics would favor gold over the same window"
+    ],
+    "failure_modes": [
+      "The escalation is already public/priced, so assets do not move on the probability shift",
+      "Oil and gold spike then mean-revert within the 12h window (sell-the-news)",
+      "Dollar/Treasury haven bid dominates, muting gold",
+      "Proxy is weakly exposed: a far-dated 2026 cumulative-count market may be driven by speculation, not imminent events, giving near-zero 12h asset impact",
+      "Move reverses as diplomatic de-escalation headlines emerge"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

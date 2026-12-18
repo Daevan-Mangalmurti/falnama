@@ -1,0 +1,98 @@
+{
+  "card_id": "678753_20261218T135752Z",
+  "card_version": "v1",
+  "card_hash": "8269d93a9167f3659bdb7f289b520b551d4305d330f3777b9f2b6430a091cce0",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-18T13:57:52Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "678753",
+    "market_slug": "will-israel-strike-10-countries-in-2026",
+    "market_name": "Will Israel strike 10 countries in 2026?",
+    "market_url": "https://polymarket.com/market/will-israel-strike-10-countries-in-2026",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Israel strike 10 countries in 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.28,
+      "confidence_interval_bps": [
+        -200.0,
+        500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether the probability move coincides with a specific breaking strike headline; if purely market-internal with no news, discount.",
+        "1h": "Compare Brent/WTI front-month and USO against the move; look for corroboration in energy tape and OVX.",
+        "2h": "Reassess whether oil has moved at all; if flat, treat signal as noise and lower conviction.",
+        "6h": "Check for official Israeli acknowledgement or credible reporting of new strikes; monitor Gulf/Red Sea shipping news.",
+        "12h": "Evaluate net oil move vs baseline; log whether the market led, lagged, or was unrelated to price action."
+      },
+      "reasoning": "A sharp rise in the implied probability that Israel strikes 10 different countries in 2026 signals expectations of a sprawling, multi-front regional conflict. The Middle East supplies a large share of global crude and hosts chokepoints (Strait of Hormuz, Red Sea). Broader Israeli strike activity raises the geopolitical risk premium in oil. However, this is a full-year, high-threshold (10 countries) market, so a probability shift maps only weakly to any 12h oil move absent a concrete same-day strike headline."
+    },
+    {
+      "asset": "Gold",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 60.0,
+      "confidence": 0.25,
+      "confidence_interval_bps": [
+        -150.0,
+        300.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Confirm whether a discrete escalation headline accompanies the probability move or it is market-internal.",
+        "1h": "Check gold spot, GLD, and DXY; isolate whether any move is risk-driven versus rates-driven.",
+        "2h": "If gold is flat or down, attribute to dominant macro/rates drivers and cut conviction.",
+        "6h": "Scan for confirmed strike reports or regional military mobilization; reassess haven demand.",
+        "12h": "Log net gold move and whether the haven thesis held; note correlation with oil move."
+      },
+      "reasoning": "Escalating expectations of wide Israeli military action across multiple countries is a classic safe-haven catalyst; gold tends to bid on rising geopolitical tail risk. But gold is also driven by rates and the dollar, and a year-long aggregate-count market is a diffuse signal, so any 12h reaction is likely small and easily swamped by macro factors."
+    }
+  ],
+  "evidence_used": [
+    "Market question framing a broad, multi-country Israeli strike campaign in 2026 (regional escalation proxy)",
+    "Middle East centrality to global crude supply and shipping chokepoints",
+    "Historical safe-haven behavior of gold during geopolitical escalation",
+    "High resolution threshold (10 countries) and full-year window implying a slow-burn, diffuse signal"
+  ],
+  "uncertainty_notes": [
+    "A year-long aggregate-count market maps very weakly to any 12h asset move; timing linkage is poor.",
+    "Without a concrete same-day strike headline, a probability shift may be pure market noise or thin-liquidity repricing.",
+    "Oil and gold are dominated by inventory, rates, and dollar dynamics that can swamp a geopolitical premium.",
+    "700bps tradable threshold is unlikely to be met absent a major discrete escalation event."
+  ],
+  "llm_justification": {
+    "summary": "The market is a diffuse proxy for expectations of a widening, multi-country Israeli strike campaign. A sharp upward move in its implied probability would modestly favor higher crude oil (geopolitical risk premium) and gold (safe haven). But the full-year, 10-country threshold makes the signal slow-moving and only weakly tied to 12h public-market action, so both mappings are low-confidence and below the tradable magnitude bar.",
+    "key_assumptions": [
+      "A probability spike reflects genuine escalation expectations rather than thin-market noise.",
+      "Broader Israeli strike activity raises the oil geopolitical risk premium and haven demand.",
+      "No offsetting macro surprise (rates, dollar, inventories) dominates the window."
+    ],
+    "failure_modes": [
+      "The escalation is already public and fully priced into oil and gold, leaving no residual 12h move.",
+      "The market move is thin-liquidity noise with no real-world catalyst, so assets do not react.",
+      "Oil/gold are weakly exposed over 12h; macro drivers dominate and the move reverses.",
+      "Strikes, even if expected, do not disrupt actual supply (interceptions, limited scope), so the risk premium fades."
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}

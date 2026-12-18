@@ -1,0 +1,37 @@
+{
+  "selected_count": 169,
+  "rejected_count": 331,
+  "by_primary_topic": {
+    "elections": 88,
+    "military_conflict": 34,
+    "corporate_action": 14,
+    "cabinet_government": 12,
+    "trade_policy": 11,
+    "diplomacy_treaty": 7,
+    "central_bank_macro": 2,
+    "energy": 1
+  },
+  "by_country_or_region": {
+    "unknown": 66,
+    "united_states": 51,
+    "middle_east": 20,
+    "russia_ukraine": 16,
+    "china_taiwan": 6,
+    "korea": 5,
+    "europe": 4,
+    "latin_america": 1
+  },
+  "rejection_reasons": {
+    "diversity cap: country_or_region=united_states": 117,
+    "relevance score 20.0 < 60.0": 84,
+    "diversity cap: country_or_region=unknown": 82,
+    "hard reject (keyword or topic)": 27,
+    "diversity cap: country_or_region=middle_east": 8,
+    "relevance score 0.0 < 60.0": 4,
+    "diversity cap: event_family=how-many-fed-rate-cuts-in-2026": 3,
+    "diversity cap: country_or_region=russia_ukraine": 3,
+    "volume 908.417 < 1000": 1,
+    "volume 979.561 < 1000": 1,
+    "diversity cap: event_family=where-will-zelenskyy-and-putin-meet-next": 1
+  }
+}

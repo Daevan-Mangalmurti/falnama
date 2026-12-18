@@ -1,0 +1,98 @@
+{
+  "card_id": "678752_20261218T135752Z",
+  "card_version": "v1",
+  "card_hash": "37b6884522829ef68bf0caf0176d286341efc9f1befb0d6704a9720385cff766",
+  "do_not_revise": true,
+  "created_time_utc": "2026-12-18T13:57:52Z",
+  "mock_mode": false,
+  "source": {
+    "market_id": "678752",
+    "market_slug": "will-israel-strike-9-countries-in-2026",
+    "market_name": "Will Israel strike 9 countries in 2026?",
+    "market_url": "https://polymarket.com/market/will-israel-strike-9-countries-in-2026",
+    "source_market_file": "screened_markets_latest.csv"
+  },
+  "market_name": "Will Israel strike 9 countries in 2026?",
+  "prediction_window": "12h",
+  "predictions": [
+    {
+      "asset": "Crude oil",
+      "ticker": "USO",
+      "tradable_instrument_name": "United States Oil Fund",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 120.0,
+      "confidence": 0.34,
+      "confidence_interval_bps": [
+        -150.0,
+        500.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check whether oil futures (Brent/WTI) show an initial bid and whether any breaking headline (strike on a new country, Iran tensions) accompanies the market move.",
+        "1h": "Compare USO/Brent move vs. baseline; confirm whether news flow corroborates escalation or whether the probability shift is speculative repositioning.",
+        "2h": "Assess persistence of any oil bid; watch gold and defense names for confirmation of a genuine risk-premium repricing.",
+        "6h": "Re-evaluate whether oil has held gains into the next session; check tanker/shipping and OPEC commentary for supply-side confirmation.",
+        "12h": "Mark final 12h return vs. prediction; note whether the move reversed (false signal) or built (leaked escalation)."
+      },
+      "reasoning": "A sharp rise in the implied probability of Israel striking 9 different countries in 2026 signals expectations of broad Middle East military escalation beyond Gaza/Lebanon \u2014 potentially Iran, Yemen, Iraq, Syria. Wider regional conflict raises the risk premium on crude via threats to Gulf supply and the Strait of Hormuz. Oil is the most direct liquid proxy for Middle East escalation. However, a longer-horizon year-count market is a weak, slow-moving sensor for a 12h window, so magnitude is modest and uncertain."
+    },
+    {
+      "asset": "Gold",
+      "ticker": "GLD",
+      "tradable_instrument_name": "SPDR Gold Shares",
+      "asset_class": "etf",
+      "expected_direction": "up",
+      "expected_return_12h_bps": 60.0,
+      "confidence": 0.33,
+      "confidence_interval_bps": [
+        -120.0,
+        320.0
+      ],
+      "trade_eligibility": {
+        "eligible": false,
+        "reason": "Below minimum expected move or unclear direction.",
+        "minimum_expected_move_bps": 700.0
+      },
+      "time_plan": {
+        "30m": "Check gold spot/GLD for an initial safe-haven bid alongside the market move and any corroborating headlines.",
+        "1h": "Confirm whether DXY and Treasuries also show risk-off; isolate geopolitical driver from macro/rates noise.",
+        "2h": "Evaluate whether gold's move is holding and whether it correlates with the oil move for a consistent escalation narrative.",
+        "6h": "Reassess gold vs. real yields; determine if the risk-off bid persists or fades as the news cycle digests.",
+        "12h": "Record final 12h return; judge whether safe-haven thesis held or the market move was noise."
+      },
+      "reasoning": "Expanded Israeli military action across many countries is a geopolitical risk-off catalyst that typically supports safe havens like gold. Gold is deep and liquid and responds to Middle East escalation. The effect is secondary and diluted over 12h because the market measures a full-year outcome rather than an imminent event."
+    }
+  ],
+  "evidence_used": [
+    "Market resolves on Israel striking 9 distinct countries in 2026, implying broad regional escalation",
+    "Middle East topic/region designation",
+    "Historical link between Middle East conflict escalation and oil risk premium and safe-haven gold demand"
+  ],
+  "uncertainty_notes": [
+    "A full-year count market is a slow, low-information sensor for a 12h asset window",
+    "Probability shifts can be speculative rebalancing rather than information leakage",
+    "Oil already prices substantial Middle East risk; incremental escalation may have muted effect",
+    "Direction of causality unclear: public headlines often move both the market and assets simultaneously"
+  ],
+  "llm_justification": {
+    "summary": "A sharp upward move in the probability that Israel strikes 9 countries in 2026 reads as expectations of broad Middle East military escalation. The cleanest liquid proxies are crude oil (supply/risk-premium up) and gold (safe-haven up). Both mappings are plausible but weak over a 12h window given the market's year-long horizon, so confidence and magnitudes are modest and below the 700bps tradable threshold.",
+    "key_assumptions": [
+      "A rising probability reflects genuine escalation expectations, not idiosyncratic market mechanics",
+      "Escalation across more countries threatens oil supply chains and heightens geopolitical risk",
+      "Assets have not already fully priced the implied escalation"
+    ],
+    "failure_modes": [
+      "The probability move is already-public news, so assets have priced it before the signal",
+      "Year-count framing means no imminent event, producing no 12h asset reaction",
+      "Oil/gold moves are driven by unrelated macro (rates, dollar, inventories), swamping the geopolitical signal",
+      "Move reverses as speculative positioning unwinds",
+      "Proxies are only weakly exposed to a diffuse multi-country strike count that lacks a single supply-disrupting event"
+    ],
+    "why_not_ex_post": "The card is timestamped, content-hashed, and never overwritten. Execution must reject any card created after an anomaly's trigger time."
+  }
+}
